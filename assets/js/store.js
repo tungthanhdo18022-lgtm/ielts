@@ -56,7 +56,7 @@
   function summary(t) {
     var count = function (s) { return s && s.parts && s.parts.length ? global.P.parseSection(s).reduce(function (a, p) { return a + p.count; }, 0) : 0; };
     return { id: t.id, title: t.title || 'Untitled test', kind: t.kind || 'academic', desc: t.desc || '', updatedAt: t.updatedAt || 0, createdAt: t.createdAt || t.updatedAt || 0,
-      listening: count(t.listening), reading: count(t.reading) };
+      listening: count(t.listening), reading: count(t.reading), practice: t.practice || 0, types: t.types || [] };
   }
   /* Published and local tests in one list; for the same id the newer copy wins. */
   function list() {

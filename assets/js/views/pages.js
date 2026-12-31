@@ -9,7 +9,7 @@
     U.clear(root);
     var link = function (href, label, key) { return h('a', { href: href, 'aria-current': active === key ? 'page' : null }, label); };
     root.appendChild(h('header.site-head', h('div.wrap', h('a.brand', { href: '#/' }, h('b', APP.siteName.split(' ')[0]), ' ' + APP.siteName.split(' ').slice(1).join(' ')),
-      h('nav', { 'aria-label': 'Main' }, link('#/reading', 'Reading', 'reading'), link('#/listening', 'Listening', 'listening'), link('#/history', 'My results', 'history'), link('#/admin', 'Quản lý đề', 'admin')))));
+      h('nav', { 'aria-label': 'Main' }, link('#/reading', 'Reading', 'reading'), link('#/listening', 'Listening', 'listening'), link('#/practice', 'Practice', 'practice'), link('#/history', 'My results', 'history'), link('#/admin', 'Quản lý đề', 'admin')))));
     var main = h('main.wrap.page', { id: 'main' }); root.appendChild(main);
     root.appendChild(h('footer.site-foot', h('div.wrap', 'An independent practice site. IELTS is a registered trademark of its owners, who have no connection with this site.')));
     return main;
@@ -60,8 +60,9 @@
   function load() {
     return Promise.all([Store.list(), Store.attempts().catch(function () { return []; }), Store.persistent()]).then(function (r) {
       var done = {};
-      r[1].forEach(function (a) { if (a.status !== 'done') return; var best = done[a.testId] = done[a.testId] || {}; SKILLS.forEach(function (s) { var x = a.score && a.score[s]; if (x && x.band != null) best[s] = Math.max(best[s] || 0, x.band); }); });
-      return { sets: group(r[0].filter(function (t) { return t.listening || t.reading; })), done: done, open: r[1].filter(function (a) { return a.status === 'open'; }), offline: r[0].offline, stored: r[2] };
+      r[1].forEach(function (a) { if (a.status !== 'done') return; var best = done[a.testId] = done[a.testId] || {}; SKILLS.forEach(function (s) { var x = a.score && a.score[s]; if (x && (x.band != null || x.total)) best[s] = Math.max(best[s] || 0, x.band != null ? x.band : x.right); }); });
+      var all = r[0].filter(function (t) { return t.listening || t.reading; });
+      return { sets: group(all.filter(function (t) { return !t.practice; })), practice: all.filter(function (t) { return t.practice; }).sort(function (a, b) { return a.practice - b.practice; }), done: done, open: r[1].filter(function (a) { return a.status === 'open'; }), offline: r[0].offline, stored: r[2] };
     });
   }
   function nothing(d, what) {
@@ -87,10 +88,45 @@
       if (gone) return; U.clear(body); if (!skill) resume(body, d);
       var cards = function (l) { return h('div.cards', l.map(function (g) { return card(g, d.done); })); };
       if (skill) { var l = d.sets.filter(function (g) { return g.has.indexOf(skill) >= 0; }); body.appendChild(l.length ? cards(l) : nothing(d, NAMES[skill] + ' tests')); return; }
-      if (!d.sets.length) { body.appendChild(nothing(d, 'tests')); return; }
+      if (!d.sets.length && !d.practice.length) { body.appendChild(nothing(d, 'tests')); return; }
       var only = function (s) { return d.sets.filter(function (g) { return g.has.length === 1 && g.has[0] === s; }); };
       [['Full tests', d.sets.filter(function (g) { return g.has.length > 1; })], ['Reading', only('reading')], ['Listening', only('listening')]].forEach(function (x) { if (x[1].length) body.appendChild(h('section.shelf', h('h2', x[0]), cards(x[1]))); });
+      if (d.practice.length) body.appendChild(h('section.shelf', h('h2', 'Practice'), h('div.cards', practiceCard(d))));
     }).catch(function (e) { console.error(e); if (!gone) failed(body, 'The test list could not be loaded.'); });
+    return function () { gone = true; };
+  }
+
+  /* ---------- practice: single passages of about 20 minutes ---------- */
+  function practiceCard(d) {
+    var n = d.practice.length;
+    return h('a.card.practice-card', { href: '#/practice' }, h('div.cover-art.practice', { 'aria-hidden': 'true' }, h('span', 'Reading'), h('b.long', 'Practice'), h('div.art', { html: '<svg viewBox="0 0 160 100">' + LINES.map(function (w, i) { return '<rect x="0" y="' + i * 13 + '" width="' + w * 1.6 + '" height="5"/>' + (i === 4 ? '<rect class="hot" x="10" y="' + (i * 13 - 3) + '" width="62" height="11"/>' : ''); }).join('') + '</svg>' })),
+      h('h3', 'Single passages'), h('p', plural(n, 'passage') + ', about 20 minutes each'), progress({ tests: d.practice }, d.done), h('span.more', 'View passages', U.icon('right')));
+  }
+  function practice(root) {
+    var main = frame(root, 'practice'), gone = false, want = Store.get('ielts.practice') || {}, plain = function (s) { return String(s).toLowerCase().replace(/[\u2018\u2019]/g, "'"); };
+    main.appendChild(h('div.lead', h('h1', 'Practice'), h('p', 'One reading passage at a time, with about 13 questions and 20 minutes.')));
+    var body = h('div', h('p.muted', 'Loading passages\u2026')); main.appendChild(body);
+    load().then(function (d) {
+      if (gone) return; U.clear(body); if (!d.practice.length) { body.appendChild(nothing(d, 'passages')); return; }
+      var types = Object.keys(P.TYPES).filter(function (k) { return d.practice.some(function (t) { return t.types.indexOf(k) >= 0; }); }), list = h('div.tests'), info = h('p.muted', { role: 'status' });
+      var find = h('input', { type: 'search', placeholder: 'Title or number', value: want.q || '', oninput: draw });
+      var type = h('select', { onchange: draw }, h('option', { value: '' }, 'All question types'), types.map(function (k) { return h('option', { value: k }, P.TYPES[k]); })); type.value = types.indexOf(want.type) >= 0 ? want.type : '';
+      var state = h('select', { onchange: draw }, [['', 'All passages'], ['new', 'Not done yet'], ['done', 'Done']].map(function (x) { return h('option', { value: x[0] }, x[1]); })); state.value = want.state || '';
+      function draw() {
+        var q = plain(find.value.trim()); Store.set('ielts.practice', { q: find.value, type: type.value, state: state.value });
+        var l = d.practice.filter(function (t) { return (!q || (/^\d+$/.test(q) ? String(t.practice) === String(+q) : plain(t.title).indexOf(q) >= 0)) && (!type.value || t.types.indexOf(type.value) >= 0) && (!state.value || !!d.done[t.id] === (state.value === 'done')); });
+        info.textContent = l.length === d.practice.length ? plural(l.length, 'passage') : l.length + ' of ' + plural(d.practice.length, 'passage'); U.clear(list);
+        l.forEach(function (t) {
+          var best = d.done[t.id], open = d.open.filter(function (a) { return a.testId === t.id; })[0];
+          list.appendChild(h('a.row.prow', { href: open ? '#/exam/' + open.id : '#/test/' + encodeURIComponent(t.id) }, h('span.prow-no', t.practice), h('b.row-name', t.title, tag(t)), h('span.row-info', t.types.map(function (k) { return P.TYPES[k]; }).join(', ')),
+            h('span.row-band', best ? h('b', best.reading + ' of ' + t.reading) : null), h('span.row-go', open ? 'Continue' : best ? 'Do it again' : 'Start', U.icon('right'))));
+        });
+        if (!l.length) list.appendChild(h('div.empty', h('p', 'No passage matches your search.'), h('button.btn', { type: 'button', onclick: function () { find.value = type.value = state.value = ''; draw(); } }, 'Show all passages')));
+      }
+      body.appendChild(progress({ tests: d.practice }, d.done));
+      body.appendChild(h('div.finder', h('label.field', h('span', 'Search'), find), h('label.field', h('span', 'Question type'), type), h('label.field', h('span', 'Progress'), state)));
+      body.appendChild(info); body.appendChild(list); draw();
+    }).catch(function (e) { console.error(e); if (!gone) failed(body, 'The passages could not be loaded.'); });
     return function () { gone = true; };
   }
 
@@ -136,8 +172,8 @@
         return h('label.modecard', i, h('div', h('b', title), h('p', text)));
       };
       var time = { listening: 'About 30 minutes', reading: (t.reading && t.reading.minutes || 60) + ' minutes' };
-      U.clear(main);
-      main.appendChild(from ? h('a.back', { href: '#/set/' + encodeURIComponent(from.title) }, from.title) : h('a.back', { href: '#/' }, 'All tests'));
+      U.clear(main); if (t.practice) { var nav = root.querySelector('.site-head nav a[href="#/practice"]'); if (nav) nav.setAttribute('aria-current', 'page'); }
+      main.appendChild(t.practice ? h('a.back', { href: '#/practice' }, 'Practice') : from ? h('a.back', { href: '#/set/' + encodeURIComponent(from.title) }, from.title) : h('a.back', { href: '#/' }, 'All tests'));
       main.appendChild(h('div.testpage', h('div', h('h1', t.title || 'Untitled test'), h('p.muted', KIND[t.kind] || 'Academic', t.desc ? '. ' + t.desc : ''),
         h('fieldset', h('legend', 'Sections'), has.map(function (k) {
           var i = h('input', { type: 'checkbox', onchange: function () { on[k] = i.checked; } }); i.checked = true;
@@ -158,12 +194,12 @@
       if (a.status !== 'done') { location.replace('#/exam/' + id); return; }
       var t = a.test, summary = h('div.bands');
       if (a.skills.length > 1) summary.appendChild(h('div.band.main', h('span', 'Average band'), h('b', band(G.overall(a.skills.map(function (s) { return a.score[s].band; })))), h('small', 'Listening and Reading')));
-      a.skills.forEach(function (s) { summary.appendChild(h('div.band', h('span', NAMES[s]), h('b', band(a.score[s].band)), h('small', a.score[s].right + ' of ' + a.score[s].total + ' correct'))); });
+      a.skills.forEach(function (s) { summary.appendChild(h('div.band', h('span', NAMES[s]), h('b', a.score[s].band == null ? a.score[s].right + ' / ' + a.score[s].total : band(a.score[s].band)), h('small', a.score[s].right + ' of ' + a.score[s].total + ' correct'))); });
       U.clear(main);
       main.appendChild(h('a.back', { href: '#/history' }, 'My results'));
       main.appendChild(h('div.result-head', h('div', h('h1', a.title), h('p.muted', U.date(a.finishedAt) + (a.mode === 'practice' ? ', practice mode' : ', exam conditions'))), h('a.btn', { href: '#/test/' + encodeURIComponent(a.testId) }, 'Take it again')));
       main.appendChild(summary);
-      if (a.skills.some(function (s) { return a.score[s].total !== 40; })) main.appendChild(h('p.muted.small', 'This test does not have 40 questions in every section, so its band scores are only estimates.'));
+      if (a.skills.some(function (s) { return a.score[s].band != null && a.score[s].total !== 40; })) main.appendChild(h('p.muted.small', 'This test does not have 40 questions in every section, so its band scores are only estimates.'));
       a.skills.forEach(function (s) { main.appendChild(marked(a, t, s)); });
     }).catch(function (e) { console.error(e); if (!gone) failed(main, 'This result could not be opened.'); });
     return function () { gone = true; };
@@ -194,7 +230,7 @@
         var open = a.status === 'open';
         var row = h('div.hist-row', h('a', { href: (open ? '#/exam/' : '#/result/') + a.id }, h('b', a.title), h('span', U.date(a.finishedAt || a.startedAt) + (a.mode === 'practice' ? ', practice' : ''))),
           h('span.hist-score', open ? 'Not finished' : a.skills.map(function (s) {
-            return h('span', NAMES[s] + ' ', h('b', band(a.score[s].band)));
+            return h('span', NAMES[s] + ' ', h('b', a.score[s].band == null ? a.score[s].right + ' / ' + a.score[s].total : band(a.score[s].band)));
           })),
           h('button.tool', { type: 'button', 'aria-label': 'Delete result', onclick: function () {
             U.dialog({ title: 'Delete this result?', body: h('p', a.title + ', ' + U.date(a.finishedAt || a.startedAt)), buttons: [{ label: 'Cancel', value: false }, { label: 'Delete', value: true, danger: true }] }).then(function (v) { if (v) Store.deleteAttempt(a.id).then(function () { row.remove(); }); });
@@ -206,5 +242,5 @@
     return function () { gone = true; };
   }
 
-  global.Pages = { frame: frame, home: home, set: setPage, test: testPage, result: result, history: history };
+  global.Pages = { frame: frame, home: home, set: setPage, practice: practice, test: testPage, result: result, history: history };
 })(window);

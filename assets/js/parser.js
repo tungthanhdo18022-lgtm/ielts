@@ -161,6 +161,8 @@
         p = parseOptions(body.slice(0, Math.max(0, sep)));
         out.options = p.opts;
         out.html = gaps(body.slice(sep + 1).join('\n'), function (a) { return pick(a); });
+        var twice = {}; out.reuse = /\breuse\b/.test(g.args) || /more than once/i.test(out.instr);
+        out.questions.forEach(function (q) { var k = q.answers[0]; if (twice[k]) out.reuse = true; twice[k] = 1; });
       } else if (g.type === 'short') {
         items(body, function (a) { if (!a) bad('Có câu chưa có đáp án.'); return { answers: splitAnswers(a) }; });
       } else if (g.type === 'tfng' || g.type === 'ynng') {

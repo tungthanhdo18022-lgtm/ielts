@@ -456,7 +456,7 @@
     function finishAll() {
       a.status = 'done'; a.finishedAt = Date.now(); a.answers = live.answers; a.flags = live.flags; a.marks = live.marks; a.spent = live.spent; delete a.live;
       a.score = {};
-      a.skills.forEach(function (s) { var r = G.gradeSection(P.parseSection(test[s]), live.answers[s]); a.score[s] = { right: r.right, total: r.total, band: G.band(s, test.kind, r.right, r.total) }; });
+      a.skills.forEach(function (s) { var r = G.gradeSection(P.parseSection(test[s]), live.answers[s]); a.score[s] = { right: r.right, total: r.total, band: test.practice ? null : G.band(s, test.kind, r.right, r.total) }; });
       ending = true;
       Store.finishAttempt(a).then(function () { dead = dead || 2; location.replace('#/result/' + id); }).catch(function (e) {
         console.error(e); ending = false; a.status = 'open';

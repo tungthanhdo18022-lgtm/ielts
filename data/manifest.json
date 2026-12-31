@@ -776,6 +776,262 @@
    "listening": 0,
    "reading": 40,
    "writing": 0
+  },
+  {
+   "id": "practice-001",
+   "title": "Population Viability Analysis",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999999000,
+   "updatedAt": 1798723877473,
+   "listening": 0,
+   "reading": 12,
+   "practice": 1,
+   "types": [
+    "ynng",
+    "headings",
+    "gap",
+    "mcq"
+   ]
+  },
+  {
+   "id": "practice-002",
+   "title": "Visual Symbols and the Blind",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999998000,
+   "updatedAt": 1798724342154,
+   "listening": 0,
+   "reading": 14,
+   "practice": 2,
+   "types": [
+    "mcq",
+    "grid",
+    "bank"
+   ]
+  },
+  {
+   "id": "practice-003",
+   "title": "Zoo Conservation Programmes",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999997000,
+   "updatedAt": 1798723877473,
+   "listening": 0,
+   "reading": 13,
+   "practice": 3,
+   "types": [
+    "ynng",
+    "mcq",
+    "multi"
+   ]
+  },
+  {
+   "id": "practice-004",
+   "title": "A Workaholic Economy",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999996000,
+   "updatedAt": 1798723877473,
+   "listening": 0,
+   "reading": 12,
+   "practice": 4,
+   "types": [
+    "ynng",
+    "mcq",
+    "multi"
+   ]
+  },
+  {
+   "id": "practice-005",
+   "title": "The Risks of Cigarette Smoke",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999995000,
+   "updatedAt": 1798723877473,
+   "listening": 0,
+   "reading": 14,
+   "practice": 5,
+   "types": [
+    "mcq",
+    "ynng",
+    "match",
+    "grid"
+   ]
+  },
+  {
+   "id": "practice-006",
+   "title": "A Remarkable Beetle",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999994000,
+   "updatedAt": 1798724342154,
+   "listening": 0,
+   "reading": 13,
+   "practice": 6,
+   "types": [
+    "ynng",
+    "grid",
+    "gap"
+   ]
+  },
+  {
+   "id": "practice-007",
+   "title": "Alarming Rate of Loss of Tropical Rainforests",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999993000,
+   "updatedAt": 1798724168967,
+   "listening": 0,
+   "reading": 14,
+   "practice": 7,
+   "types": [
+    "tfng",
+    "match",
+    "mcq"
+   ]
+  },
+  {
+   "id": "practice-008",
+   "title": "Changing Our Understanding of Health",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999992000,
+   "updatedAt": 1798724168967,
+   "listening": 0,
+   "reading": 14,
+   "practice": 8,
+   "types": [
+    "headings",
+    "short",
+    "ynng"
+   ]
+  },
+  {
+   "id": "practice-009",
+   "title": "Paper Recycling",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999991000,
+   "updatedAt": 1798724168967,
+   "listening": 0,
+   "reading": 12,
+   "practice": 9,
+   "types": [
+    "gap"
+   ]
+  },
+  {
+   "id": "practice-010",
+   "title": "Absenteeism in Nursing: A Longitudinal Study",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999990000,
+   "updatedAt": 1798724168967,
+   "listening": 0,
+   "reading": 13,
+   "practice": 10,
+   "types": [
+    "ynng",
+    "gap"
+   ]
+  },
+  {
+   "id": "practice-011",
+   "title": "The Rocket – From East to West",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999989000,
+   "updatedAt": 1798724342154,
+   "listening": 0,
+   "reading": 14,
+   "practice": 11,
+   "types": [
+    "headings",
+    "mcq",
+    "grid"
+   ]
+  },
+  {
+   "id": "practice-012",
+   "title": "The Scientific Method",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999988000,
+   "updatedAt": 1798724168967,
+   "listening": 0,
+   "reading": 12,
+   "practice": 12,
+   "types": [
+    "headings",
+    "multi",
+    "ynng",
+    "mcq"
+   ]
+  },
+  {
+   "id": "practice-013",
+   "title": "A.D.D. – Missing Out on Learning",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999987000,
+   "updatedAt": 1798724168967,
+   "listening": 0,
+   "reading": 14,
+   "practice": 13,
+   "types": [
+    "mcq",
+    "bank",
+    "grid"
+   ]
+  },
+  {
+   "id": "practice-014",
+   "title": "The Beam-Operated Traffic System",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999986000,
+   "updatedAt": 1798724168967,
+   "listening": 0,
+   "reading": 12,
+   "practice": 14,
+   "types": [
+    "gap",
+    "match",
+    "grid"
+   ]
+  },
+  {
+   "id": "practice-015",
+   "title": "Beneath the Canopy",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999985000,
+   "updatedAt": 1798724168967,
+   "listening": 0,
+   "reading": 11,
+   "practice": 15,
+   "types": [
+    "match",
+    "short",
+    "mcq"
+   ]
+  },
+  {
+   "id": "practice-016",
+   "title": "Destinations for International English Students",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999984000,
+   "updatedAt": 1798724168967,
+   "listening": 0,
+   "reading": 15,
+   "practice": 16,
+   "types": [
+    "gap",
+    "match",
+    "tfng"
+   ]
   }
  ]
 }
