@@ -4,9 +4,9 @@
  "title": "Listening Vol 6 - Test 3",
  "kind": "academic",
  "desc": "",
- "createdAt": 1798689605475,
- "updatedAt": 1798694607475,
- "publishedAt": 1798694607475,
+ "createdAt": 1798698386122,
+ "updatedAt": 1798703388122,
+ "publishedAt": 1798703388122,
  "media": {
   "03-1.mp3": {
    "type": "audio/mpeg",
@@ -38,8 +38,8 @@
   },
   "map3.svg": {
    "type": "image/svg+xml",
-   "size": 7062,
-   "rev": 7062,
+   "size": 8683,
+   "rev": 8683,
    "path": "media/listening-vol6-03/map3.svg"
   }
  },

@@ -25,7 +25,7 @@ async function solve(page, section, o = {}) {
         else if (g.type === 'grid') await pane.locator(`tr[data-qn="${q.n}"] label.cell`, { has: page.locator(`input[value="${key}"]`) }).click();
         else if (['bank', 'match', 'headings'].includes(g.type)) {
           const slot = pane.locator(`button.slot[data-qn="${q.n}"]`), text = `^${key}(?![ivx])`;
-          const from = pane.locator('.chips', { has: page.locator('button.chip') }).locator('button.chip').filter({ has: page.locator('b', { hasText: new RegExp(`^${key}$`) }) });
+          const from = pane.locator('.chips').nth(parts[i].filter((x) => ['bank', 'match', 'headings'].includes(x.type)).indexOf(g)).locator('button.chip').filter({ has: page.locator('b', { hasText: new RegExp(`^${key}$`) }) });
           let how = turn++ % 3; const chip = await from.count() > 1 ? from.nth(0) : from;
           if (how === 0 && !(await drag(page, chip, slot))) how = 1; else if (how === 0) used.drag++;
           if (how === 1) { await chip.click(); await slot.click(); used.tap++; }
