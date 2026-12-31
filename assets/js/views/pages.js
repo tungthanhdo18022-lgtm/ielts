@@ -113,7 +113,7 @@
         var full = bands.filter(function (b) { return b != null; });
         if (a.skills.length > 1) summary.appendChild(h('div.band.main', h('span', full.length < a.skills.length ? 'Average so far' : 'Average band'), h('b', band(G.overall(bands))), h('small', full.length < a.skills.length ? 'without Writing' : 'Speaking not included')));
         a.skills.forEach(function (s, i) {
-          summary.appendChild(h('div.band', h('span', NAMES[s]), h('b', band(bands[i])), h('small', s === 'writing' ? (bands[i] == null ? 'not marked yet' : 'your own marking') : a.score[s].right + ' of ' + a.score[s].total + ' correct')));
+          summary.appendChild(h('div.band', h('span', NAMES[s]), h('b', band(bands[i])), h('small', s === 'writing' ? (bands[i] == null ? 'not marked yet' : 'estimate') : a.score[s].right + ' of ' + a.score[s].total + ' correct')));
         });
       };
       drawBands();
@@ -143,20 +143,23 @@
   function writingResult(a, t, marks, redraw) {
     var persist = function () { Store.putAttempt(a).catch(function () { U.toast('Your marks could not be saved.', 'bad'); }); };
     return h('section.res', h('div.res-head', h('h2', 'Writing')),
-      h('p.muted', 'Writing is not marked automatically. Compare your text with the sample answer, then give each criterion a band, or ask your teacher to do it.'),
+      h('p.muted', 'Mark your answer with AI below, or give each criterion a band yourself. You or your teacher can change any band.'),
       t.writing.parts.map(function (p, i) {
         var text = a.answers.writing && a.answers.writing[i] || '', n = U.wordCount(text), task = p.task || i + 1, min = p.minWords || (task === 2 ? 250 : 150);
         var prompt = h('div.rich', { html: P.markdown(p.prompt) }); Store.images(prompt, t);
         marks[i] = marks[i] || [null, null, null, null];
+        var selects = [], mk = Marking.box({ attempt: a, test: t, index: i, prompt: p.prompt, task: task, minWords: min, text: text, save: persist,
+          apply: function (bands) { bands.forEach(function (b, k) { marks[i][k] = b; selects[k].value = b; }); persist(); redraw(); } });
         return h('article.essaybox', h('h3', 'Task ' + task), h('details', h('summary', 'Question'), prompt),
           h('p', h('b', n + ' words'), n < min ? h('span.warnword', ' ' + (min - n) + ' below the minimum of ' + min) : null),
-          h('div.essaytext', text || h('i', 'No answer')),
+          mk.essay,
           text ? h('button.btn.small', { type: 'button', onclick: function () { U.copy(text).then(function () { U.toast('Copied'); }, function () { U.toast('Copying is blocked in this browser.', 'bad'); }); } }, 'Copy my text') : null,
           p.model ? h('details', h('summary', 'Sample answer'), h('div.rich', { html: P.markdown(p.model) })) : null,
+          mk.panel,
           h('div.criteria', CRITERIA.map(function (c, k) {
             var sel = h('select', { onchange: function () { marks[i][k] = sel.value === '' ? null : +sel.value; persist(); redraw(); } }, h('option', { value: '' }, '\u2013'));
             for (var b = 9; b >= 0; b--) sel.appendChild(h('option', { value: b }, b));
-            sel.value = marks[i][k] == null ? '' : marks[i][k];
+            sel.value = marks[i][k] == null ? '' : marks[i][k]; selects[k] = sel;
             return h('label', h('span', c[Math.min(task - 1, c.length - 1)]), sel);
           })));
       }));
