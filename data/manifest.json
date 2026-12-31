@@ -1472,13 +1472,174 @@
    "kind": "academic",
    "desc": "",
    "createdAt": 1699999952000,
-   "updatedAt": 1798724903477,
+   "updatedAt": 1798725092695,
    "listening": 0,
    "reading": 13,
    "practice": 48,
    "types": [
     "tfng",
     "short"
+   ]
+  },
+  {
+   "id": "practice-049",
+   "title": "Is There Anybody Out There?",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999951000,
+   "updatedAt": 1798725092695,
+   "listening": 0,
+   "reading": 13,
+   "practice": 49,
+   "types": [
+    "headings",
+    "short",
+    "ynng"
+   ]
+  },
+  {
+   "id": "practice-050",
+   "title": "The History of the Tortoise",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999950000,
+   "updatedAt": 1798725092695,
+   "listening": 0,
+   "reading": 14,
+   "practice": 50,
+   "types": [
+    "short",
+    "tfng",
+    "gap",
+    "mcq"
+   ]
+  },
+  {
+   "id": "practice-051",
+   "title": "A Neuroscientist Reveals How to Think Differently",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999949000,
+   "updatedAt": 1798725092695,
+   "listening": 0,
+   "reading": 14,
+   "practice": 51,
+   "types": [
+    "mcq",
+    "ynng",
+    "grid"
+   ]
+  },
+  {
+   "id": "practice-052",
+   "title": "Hearing Impairment and Classroom Noise",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999948000,
+   "updatedAt": 1798725092695,
+   "listening": 0,
+   "reading": 13,
+   "practice": 52,
+   "types": [
+    "grid",
+    "short",
+    "multi",
+    "mcq"
+   ]
+  },
+  {
+   "id": "practice-053",
+   "title": "Venus in Transit",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999947000,
+   "updatedAt": 1798725092695,
+   "listening": 0,
+   "reading": 13,
+   "practice": 53,
+   "types": [
+    "grid",
+    "match",
+    "tfng"
+   ]
+  },
+  {
+   "id": "practice-054",
+   "title": "Attitudes to Language",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999946000,
+   "updatedAt": 1798725092695,
+   "listening": 0,
+   "reading": 13,
+   "practice": 54,
+   "types": [
+    "ynng",
+    "bank",
+    "mcq"
+   ]
+  },
+  {
+   "id": "practice-055",
+   "title": "Tidal Power",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999945000,
+   "updatedAt": 1798725092695,
+   "listening": 0,
+   "reading": 13,
+   "practice": 55,
+   "types": [
+    "grid",
+    "multi",
+    "gap"
+   ]
+  },
+  {
+   "id": "practice-056",
+   "title": "Information Theory – the Big Data",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999944000,
+   "updatedAt": 1798725092695,
+   "listening": 0,
+   "reading": 14,
+   "practice": 56,
+   "types": [
+    "grid",
+    "gap",
+    "tfng"
+   ]
+  },
+  {
+   "id": "practice-057",
+   "title": "The Life & Work of Marie Curie",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999943000,
+   "updatedAt": 1798725092695,
+   "listening": 0,
+   "reading": 13,
+   "practice": 57,
+   "types": [
+    "tfng",
+    "gap"
+   ]
+  },
+  {
+   "id": "practice-058",
+   "title": "Young Children's Sense of Identity",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999942000,
+   "updatedAt": 1798725092695,
+   "listening": 0,
+   "reading": 13,
+   "practice": 58,
+   "types": [
+    "grid",
+    "match",
+    "gap"
    ]
   }
  ]
