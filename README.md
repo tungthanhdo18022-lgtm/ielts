@@ -12,7 +12,7 @@ Tài khoản GitHub miễn phí chỉ bật được Pages cho repo công khai (
 
 ## Đang có gì
 
-- 10 đề Reading Vol 10 (400 câu). Sau khi nộp có giải thích tiếng Việt cho từng câu và nút chỉ đúng chỗ chứa đáp án trong bài.
+- Reading Vol 10 (10 đề) và Reading Vol 9 (7 đề). Sau khi nộp có giải thích tiếng Việt cho từng câu và nút chỉ đúng chỗ chứa đáp án trong bài.
 
 ## Thêm đề và audio
 
