@@ -5,8 +5,9 @@ async function drag(page, from, to) {
   await to.scrollIntoViewIfNeeded(); let a = await box(from), b = await to.boundingBox(); const view = page.viewportSize();
   if (b.y < 135 || b.y > view.height - 90) return false; /* both ends must be on screen for a plain drag */
   await page.mouse.move(a.x + 12, a.y + a.height / 2); await page.mouse.down();
-  await page.mouse.move(a.x + 40, a.y + a.height / 2 + 6, { steps: 3 }); b = await to.boundingBox();
-  await page.mouse.move(b.x + b.width / 2, b.y + b.height / 2, { steps: 6 }); await page.mouse.up(); await page.waitForTimeout(90); return true; /* clicks within 60 ms of a drop are ignored on purpose */
+  await page.mouse.move(a.x + 40, a.y + a.height / 2 + 6, { steps: 3 }); /* the pane may scroll by itself while a chip is held near its edge, so follow the gap like a hand does */
+  for (let k = 0; k < 40; k++) { b = await to.boundingBox(); await page.mouse.move(b.x + b.width / 2, b.y + b.height / 2, { steps: k ? 1 : 6 }); await page.waitForTimeout(20); const c = await to.boundingBox(); if (Math.abs(c.y - b.y) < 2) break; }
+  await page.mouse.up(); await page.waitForTimeout(90); return true; /* clicks within 60 ms of a drop are ignored on purpose */
 }
 
 /* wrong: numbers to answer wrongly; skip: numbers to leave blank */

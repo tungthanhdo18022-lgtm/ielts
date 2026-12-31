@@ -1188,6 +1188,161 @@
     "tfng",
     "grid"
    ]
+  },
+  {
+   "id": "practice-027",
+   "title": "Secrets of the Forests",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999973000,
+   "updatedAt": 1798724633319,
+   "listening": 0,
+   "reading": 13,
+   "practice": 27,
+   "types": [
+    "headings",
+    "ynng",
+    "mcq"
+   ]
+  },
+  {
+   "id": "practice-028",
+   "title": "Cleaning up the Thames",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999972000,
+   "updatedAt": 1798724633319,
+   "listening": 0,
+   "reading": 14,
+   "practice": 28,
+   "types": [
+    "match",
+    "ynng"
+   ]
+  },
+  {
+   "id": "practice-029",
+   "title": "Hard Disk Drive Technology",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999971000,
+   "updatedAt": 1798724633319,
+   "listening": 0,
+   "reading": 12,
+   "practice": 29,
+   "types": [
+    "grid",
+    "mcq",
+    "bank"
+   ]
+  },
+  {
+   "id": "practice-030",
+   "title": "A Spark, a Flint: How Fire Leapt to Life",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999970000,
+   "updatedAt": 1798724828445,
+   "listening": 0,
+   "reading": 15,
+   "practice": 30,
+   "types": [
+    "bank",
+    "match"
+   ]
+  },
+  {
+   "id": "practice-031",
+   "title": "Architecture – Reaching for the Sky",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999969000,
+   "updatedAt": 1798724633319,
+   "listening": 0,
+   "reading": 12,
+   "practice": 31,
+   "types": [
+    "gap",
+    "grid"
+   ]
+  },
+  {
+   "id": "practice-032",
+   "title": "Right and Left-Handedness in Humans",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999968000,
+   "updatedAt": 1798724633319,
+   "listening": 0,
+   "reading": 12,
+   "practice": 32,
+   "types": [
+    "match",
+    "gap",
+    "mcq"
+   ]
+  },
+  {
+   "id": "practice-033",
+   "title": "Tourism",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999967000,
+   "updatedAt": 1798724633319,
+   "listening": 0,
+   "reading": 14,
+   "practice": 33,
+   "types": [
+    "headings",
+    "ynng",
+    "grid"
+   ]
+  },
+  {
+   "id": "practice-034",
+   "title": "Moles Happy as Homes Go Underground",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999966000,
+   "updatedAt": 1798724633319,
+   "listening": 0,
+   "reading": 14,
+   "practice": 34,
+   "types": [
+    "headings",
+    "gap"
+   ]
+  },
+  {
+   "id": "practice-035",
+   "title": "Glass: Capturing the Dance of Light",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999965000,
+   "updatedAt": 1798724633319,
+   "listening": 0,
+   "reading": 13,
+   "practice": 35,
+   "types": [
+    "headings",
+    "gap",
+    "grid"
+   ]
+  },
+  {
+   "id": "practice-036",
+   "title": "Implementing the Cycle of Success: A Case Study",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999964000,
+   "updatedAt": 1798724633319,
+   "listening": 0,
+   "reading": 13,
+   "practice": 36,
+   "types": [
+    "mcq",
+    "gap"
+   ]
   }
  ]
 }
