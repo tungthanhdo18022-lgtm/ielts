@@ -4,14 +4,14 @@
  "title": "Reading Vol 10 - Test 10",
  "kind": "academic",
  "desc": "",
- "createdAt": 1798688835049,
- "updatedAt": 1798688844049,
- "publishedAt": 1798688844049,
+ "createdAt": 1798708289048,
+ "updatedAt": 1798708298048,
+ "publishedAt": 1798708298048,
  "media": {
   "zoetrope.svg": {
    "type": "image/svg+xml",
-   "size": 3797,
-   "rev": 3797,
+   "size": 3824,
+   "rev": 3824,
    "path": "media/reading-vol10-10/zoetrope.svg"
   }
  },
