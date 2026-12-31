@@ -1641,6 +1641,220 @@
     "match",
     "gap"
    ]
+  },
+  {
+   "id": "practice-059",
+   "title": "The Development of Museums",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999941000,
+   "updatedAt": 1798725316438,
+   "listening": 0,
+   "reading": 10,
+   "practice": 59,
+   "types": [
+    "mcq",
+    "tfng"
+   ]
+  },
+  {
+   "id": "practice-060",
+   "title": "Let’s Go Bats",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999940000,
+   "updatedAt": 1798725316438,
+   "listening": 0,
+   "reading": 13,
+   "practice": 60,
+   "types": [
+    "grid",
+    "gap"
+   ]
+  },
+  {
+   "id": "practice-061",
+   "title": "The Coral Reefs of Agatti Island",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999939000,
+   "updatedAt": 1798725316438,
+   "listening": 0,
+   "reading": 9,
+   "practice": 61,
+   "types": [
+    "headings"
+   ]
+  },
+  {
+   "id": "practice-062",
+   "title": "Numeration",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999938000,
+   "updatedAt": 1798725316438,
+   "listening": 0,
+   "reading": 14,
+   "practice": 62,
+   "types": [
+    "grid",
+    "tfng"
+   ]
+  },
+  {
+   "id": "practice-063",
+   "title": "The Use of Spices",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999937000,
+   "updatedAt": 1798725316438,
+   "listening": 0,
+   "reading": 14,
+   "practice": 63,
+   "types": [
+    "grid",
+    "short",
+    "mcq"
+   ]
+  },
+  {
+   "id": "practice-064",
+   "title": "Want to Walk on the Ceiling?",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999936000,
+   "updatedAt": 1798725316438,
+   "listening": 0,
+   "reading": 13,
+   "practice": 64,
+   "types": [
+    "match",
+    "grid"
+   ]
+  },
+  {
+   "id": "practice-065",
+   "title": "Making Every Drop Count",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999935000,
+   "updatedAt": 1798725324009,
+   "listening": 0,
+   "reading": 13,
+   "practice": 65,
+   "types": [
+    "headings",
+    "ynng"
+   ]
+  },
+  {
+   "id": "practice-067",
+   "title": "Educating Psyche",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999933000,
+   "updatedAt": 1798725316438,
+   "listening": 0,
+   "reading": 14,
+   "practice": 67,
+   "types": [
+    "mcq",
+    "tfng",
+    "bank"
+   ]
+  },
+  {
+   "id": "practice-068",
+   "title": "The People of Corn",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999932000,
+   "updatedAt": 1798725316438,
+   "listening": 0,
+   "reading": 10,
+   "practice": 68,
+   "types": [
+    "ynng",
+    "gap"
+   ]
+  },
+  {
+   "id": "practice-069",
+   "title": "Light Pollution",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999931000,
+   "updatedAt": 1798725316438,
+   "listening": 0,
+   "reading": 13,
+   "practice": 69,
+   "types": [
+    "headings",
+    "gap",
+    "tfng"
+   ]
+  },
+  {
+   "id": "practice-070",
+   "title": "Urban Planning in Singapore",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999930000,
+   "updatedAt": 1798725316438,
+   "listening": 0,
+   "reading": 13,
+   "practice": 70,
+   "types": [
+    "bank",
+    "tfng"
+   ]
+  },
+  {
+   "id": "practice-071",
+   "title": "Johnson's Dictionary",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999929000,
+   "updatedAt": 1798725316438,
+   "listening": 0,
+   "reading": 13,
+   "practice": 71,
+   "types": [
+    "multi",
+    "gap",
+    "tfng"
+   ]
+  },
+  {
+   "id": "practice-072",
+   "title": "Bakelite",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999928000,
+   "updatedAt": 1798725316438,
+   "listening": 0,
+   "reading": 13,
+   "practice": 72,
+   "types": [
+    "gap",
+    "multi",
+    "tfng"
+   ]
+  },
+  {
+   "id": "practice-134",
+   "title": "The Keyless Society",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999866000,
+   "updatedAt": 1798725316438,
+   "listening": 0,
+   "reading": 14,
+   "practice": 134,
+   "types": [
+    "headings",
+    "match"
+   ]
   }
  ]
 }
