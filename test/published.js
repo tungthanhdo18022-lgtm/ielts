@@ -7,8 +7,8 @@ const server = http.createServer((q, r) => { const f = path.join(ROOT, decodeURI
   await new Promise((r) => server.listen(0, '127.0.0.1', r)); const URL0 = `http://127.0.0.1:${server.address().port}/`, only = process.argv[2] || '', errors = [], failed = [];
   if (SHOTS) fs.mkdirSync(SHOTS, { recursive: true }); const all = JSON.parse(fs.readFileSync(path.join(ROOT, 'data/manifest.json'))).tests, todo = all.filter((t) => only.split('|').some((x) => t.title.includes(x))); const browser = await chromium.launch(), n = todo.length; let places = 0;
   const shot = (p, name) => SHOTS && p.screenshot({ path: path.join(SHOTS, name + '.png') });
-  const home = await browser.newPage(); watch(home, errors, 'home'); await home.goto(URL0); await home.waitForSelector('.test'); assert.equal(await home.locator('.test').count(), all.length); await shot(home, 'home');
-  assert.ok(!/writing/i.test(await home.textContent('body'))); await home.close();
+  const home = await browser.newPage(); watch(home, errors, 'home'); await home.goto(URL0); await home.waitForSelector('.card'); await shot(home, 'home'); assert.ok(!/writing/i.test(await home.textContent('body')));
+  let listed = await home.locator('.card.test').count(); for (const h of await home.locator('.card.set').evaluateAll((l) => l.map((x) => x.getAttribute('href')))) { await home.goto(URL0 + h); await home.waitForSelector('.row'); listed += await home.locator('.row').count(); await shot(home, 'set'); } assert.equal(listed, all.length, 'every test can be reached from the home page'); await home.close();
   const reading = async (p, t) => {
     await solve(p, 'reading', { onPart: async (i, pane) => { if (SHOTS) await shot(p, `${t.id}-p${i + 1}`); assert.equal(await pane.evaluate((e) => [...e.querySelectorAll('.pane')].filter((x) => x.scrollWidth > x.clientWidth + 1).length), 0, 'sideways scrolling'); } });
     assert.equal(await p.locator('.num:not(.done)').count(), 0); await finish(p); await p.waitForSelector('.bands'); assert.match(await p.textContent('.band small'), /40 of 40/); assert.equal(await p.textContent('.band b'), '9.0');

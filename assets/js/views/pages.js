@@ -1,4 +1,4 @@
-/* Home, test page, results and history. */
+/* Home, sets of tests, test page, results and history. */
 (function (global) {
   'use strict';
   var h = U.h, NAMES = { listening: 'Listening', reading: 'Reading' }, SKILLS = ['listening', 'reading'];
@@ -9,7 +9,7 @@
     U.clear(root);
     var link = function (href, label, key) { return h('a', { href: href, 'aria-current': active === key ? 'page' : null }, label); };
     root.appendChild(h('header.site-head', h('div.wrap', h('a.brand', { href: '#/' }, h('b', APP.siteName.split(' ')[0]), ' ' + APP.siteName.split(' ').slice(1).join(' ')),
-      h('nav', { 'aria-label': 'Main' }, link('#/', 'Tests', 'home'), link('#/history', 'My results', 'history'), link('#/admin', 'Quản lý đề', 'admin')))));
+      h('nav', { 'aria-label': 'Main' }, link('#/reading', 'Reading', 'reading'), link('#/listening', 'Listening', 'listening'), link('#/history', 'My results', 'history'), link('#/admin', 'Quản lý đề', 'admin')))));
     var main = h('main.wrap.page', { id: 'main' }); root.appendChild(main);
     root.appendChild(h('footer.site-foot', h('div.wrap', 'An independent practice site. IELTS is a registered trademark of its owners, who have no connection with this site.')));
     return main;
@@ -18,56 +18,108 @@
     U.clear(main).appendChild(h('div.empty', h('h1', 'Something went wrong'), h('p', msg), h('button.btn.primary', { type: 'button', onclick: again || function () { location.reload(); } }, 'Try again')));
   }
 
-  /* ---------- home ---------- */
-  function home(root) {
-    var main = frame(root, 'home'), gone = false;
-    main.appendChild(h('div.lead', h('h1', 'Practise IELTS on computer'), h('p', 'Take Listening and Reading on the same kind of screen as in the test centre. Your answers are marked as soon as you finish.')));
+  /* ---------- sets of tests ----------
+     "Reading Vol 10 - Test 1" belongs to the set "Reading Vol 10". Two or more tests with the same beginning make a set; any other test stands alone. */
+  function split(title) {
+    var m = String(title || '').trim().replace(/\s+/g, ' ').match(/^(.+?)[\s\-\u2013\u2014:,|]+((?:test|đề)\s*\d+(?!\d).*)$/i);
+    return m ? { set: m[1], name: m[2].charAt(0).toUpperCase() + m[2].slice(1) } : null;
+  }
+  var natural = function (a, b) { return a.localeCompare(b, 'en', { numeric: true, sensitivity: 'base' }); };
+  function group(tests) {
+    var by = {}, out = [];
+    tests.forEach(function (t) { var x = split(t.title), k = x ? x.set.toLowerCase() : 'id ' + t.id; (by[k] = by[k] || { title: x ? x.set : t.title, tests: [] }).tests.push(t); });
+    Object.keys(by).forEach(function (k) {
+      var g = by[k]; g.set = g.tests.length > 1; if (!g.set) g.title = g.tests[0].title;
+      g.tests.sort(function (a, b) { return natural((split(a.title) || {}).name || a.title, (split(b.title) || {}).name || b.title); });
+      g.has = SKILLS.filter(function (s) { return g.tests.some(function (t) { return t[s]; }); }); out.push(g);
+    });
+    return out.sort(function (a, b) { return natural(a.title, b.title); });
+  }
+  /* The covers are drawn: lines of a passage with the answer marked, or the wave of a recording. */
+  var LINES = [82, 88, 76, 86, 54, 88, 80, 66], WAVE = [18, 34, 58, 30, 72, 96, 64, 40, 84, 52, 26, 60, 88, 46, 70, 36, 20, 48, 28, 14];
+  function cover(g) {
+    var kind = g.has.length > 1 ? 'full' : g.has[0], word = kind === 'full' ? 'Full test' : NAMES[kind], big = g.title.replace(new RegExp('^' + word + '\\s+', 'i'), '') || g.title;
+    var art = kind === 'reading' ? LINES.map(function (w, i) { return '<rect x="0" y="' + i * 13 + '" width="' + w * 1.6 + '" height="5"/>' + (i === 2 ? '<rect class="hot" x="28" y="' + (i * 13 - 3) + '" width="78" height="11"/>' : ''); }).join('')
+      : WAVE.map(function (v, i) { return '<rect' + (i === 5 || i === 6 ? ' class="hot"' : '') + ' x="' + i * 8 + '" y="' + (50 - v / 2) + '" width="4" height="' + v + '" rx="2"/>'; }).join('');
+    return h('div.cover-art', { class: kind, 'aria-hidden': 'true' }, h('span', word), h('b', { class: big.length > 12 ? 'long' : '' }, big), h('div.art', { html: '<svg viewBox="0 0 160 100">' + art + '</svg>' }));
+  }
+  var plural = function (n, w) { return n + ' ' + w + (n === 1 ? '' : 's'); };
+  var count = function (g) { return g.tests.reduce(function (a, t) { return a + (t.listening || 0) + (t.reading || 0); }, 0); };
+  var tag = function (t) { return t.local && !t.waiting && (!t.published || t.changed) ? h('span.tag', t.changed ? 'Draft on this device' : 'Only on this device') : null; };
+  function progress(g, done) {
+    var n = g.tests.filter(function (t) { return done[t.id]; }).length;
+    return h('div.progress', h('span.track', { 'aria-hidden': 'true' }, h('i', { style: { width: n / g.tests.length * 100 + '%' } })), h('span', n + ' of ' + g.tests.length + ' done'));
+  }
+  function card(g, done) {
+    var t = g.tests[0];
+    return h('a.card', { class: g.set ? 'set' : 'test', href: g.set ? '#/set/' + encodeURIComponent(g.title) : '#/test/' + encodeURIComponent(t.id) }, cover(g), h('h3', g.title, g.set ? null : tag(t)),
+      h('p', g.set ? plural(g.tests.length, 'test') + ', ' + plural(count(g), 'question') : t.desc || (KIND[t.kind] || 'Academic') + ', ' + plural(count(g), 'question')),
+      g.set ? progress(g, done) : done[t.id] ? h('p.good', 'Done') : null, h('span.more', g.set ? 'View tests' : 'Open test', U.icon('right')));
+  }
+  /* Tests, the best bands by test, and unfinished attempts. */
+  function load() {
+    return Promise.all([Store.list(), Store.attempts().catch(function () { return []; }), Store.persistent()]).then(function (r) {
+      var done = {};
+      r[1].forEach(function (a) { if (a.status !== 'done') return; var best = done[a.testId] = done[a.testId] || {}; SKILLS.forEach(function (s) { var x = a.score && a.score[s]; if (x && x.band != null) best[s] = Math.max(best[s] || 0, x.band); }); });
+      return { sets: group(r[0].filter(function (t) { return t.listening || t.reading; })), done: done, open: r[1].filter(function (a) { return a.status === 'open'; }), offline: r[0].offline, stored: r[2] };
+    });
+  }
+  function nothing(d, what) {
+    return h('div.empty', h('h2', d.offline ? 'The test list could not be loaded' : 'There are no ' + what + ' yet'), h('p', d.offline ? 'Check your connection and reload the page.' : 'Create the first one, or import a test file.'), d.offline ? null : h('a.btn.primary', { href: '#/admin' }, 'Tạo đề'));
+  }
+  function resume(body, d) {
+    if (!d.stored) body.appendChild(h('p.banner', 'Your browser is not storing data (private window?). Your answers will be lost when you close this tab.'));
+    d.open.slice(0, 3).forEach(function (a) {
+      var row = h('div.resume', h('div', h('b', a.title), h('span', ' Started ' + U.date(a.startedAt) + (a.mode === 'practice' ? ', practice mode' : ''))),
+        h('div.actions', h('button.btn', { type: 'button', onclick: function () {
+          U.dialog({ title: 'Delete this unfinished test?', body: h('p', 'Your answers to ' + a.title + ' will be lost.'), buttons: [{ label: 'Cancel', value: false }, { label: 'Delete', value: true, danger: true }] }).then(function (v) { if (v) Store.deleteAttempt(a.id).then(function () { row.remove(); }); });
+        } }, 'Delete'), h('a.btn.primary', { href: '#/exam/' + a.id }, 'Continue')));
+      body.appendChild(row);
+    });
+  }
+
+  /* ---------- home, and the pages of one skill ---------- */
+  function home(root, skill) {
+    var main = frame(root, skill || 'home'), gone = false;
+    main.appendChild(skill ? h('div.lead', h('h1', NAMES[skill])) : h('div.lead', h('h1', 'Practise IELTS on computer'), h('p', 'Take Listening and Reading on the same kind of screen as in the test centre. Your answers are marked as soon as you finish.')));
     var body = h('div', h('p.muted', 'Loading tests\u2026')); main.appendChild(body);
-    Promise.all([Store.list(), Store.attempts().catch(function () { return []; }), Store.persistent()]).then(function (r) {
-      if (gone) return;
-      var tests = r[0].filter(function (t) { return t.listening || t.reading; }), done = r[1].filter(function (a) { return a.status === 'done'; }), openA = r[1].filter(function (a) { return a.status === 'open'; });
-      U.clear(body);
-      if (!r[2]) body.appendChild(h('p.banner', 'Your browser is not storing data (private window?). Your answers will be lost when you close this tab.'));
-      openA.slice(0, 3).forEach(function (a) {
-        var row = h('div.resume', h('div', h('b', a.title), h('span', ' Started ' + U.date(a.startedAt) + (a.mode === 'practice' ? ', practice mode' : ''))),
-          h('div.actions', h('button.btn', { type: 'button', onclick: function () {
-            U.dialog({ title: 'Delete this unfinished test?', body: h('p', 'Your answers to ' + a.title + ' will be lost.'), buttons: [{ label: 'Cancel', value: false }, { label: 'Delete', value: true, danger: true }] }).then(function (v) { if (v) Store.deleteAttempt(a.id).then(function () { row.remove(); }); });
-          } }, 'Delete'), h('a.btn.primary', { href: '#/exam/' + a.id }, 'Continue')));
-        body.appendChild(row);
-      });
-      if (!tests.length) {
-        body.appendChild(h('div.empty', h('h2', r[0].offline ? 'The test list could not be loaded' : 'There are no tests yet'),
-          h('p', r[0].offline ? 'Check your connection and reload the page.' : 'Create the first one, or import a test file.'), r[0].offline ? null : h('a.btn.primary', { href: '#/admin' }, 'Tạo đề')));
-        return;
-      }
-      var shown = SKILLS.filter(function (s) { return tests.some(function (t) { return t[s]; }); }), pick = Store.get('ielts.filter'), list = h('div.tests');
-      if (shown.indexOf(pick) < 0 || shown.length < 2) pick = null;
-      var filter = shown.length < 2 ? null : h('div.filter', { role: 'group', 'aria-label': 'Show tests with' }, [null].concat(shown).map(function (s) {
-        return h('button', { type: 'button', 'aria-pressed': String(pick === s), onclick: function (e) {
-          pick = s; Store.set('ielts.filter', s); filter.querySelectorAll('button').forEach(function (b) { b.setAttribute('aria-pressed', String(b === e.currentTarget)); }); draw();
-        } }, s ? NAMES[s] : 'All tests', h('span', s ? tests.filter(function (t) { return t[s]; }).length : tests.length));
-      }));
-      if (filter) body.appendChild(filter);
-      body.appendChild(list);
-      var draw = function () { U.clear(list); tests.filter(function (t) { return !pick || t[pick]; }).map(testRow).forEach(function (r) { list.appendChild(r); }); };
-      var testRow = function (t) {
-        var best = {}; done.forEach(function (a) { if (a.testId === t.id) SKILLS.forEach(function (s) { var x = a.score && a.score[s]; if (x && x.band != null) best[s] = Math.max(best[s] || 0, x.band); }); });
-        return h('a.test', { href: '#/test/' + encodeURIComponent(t.id) },
-          h('div.test-name', h('h2', t.title), h('p', t.desc || KIND[t.kind] || 'Academic', t.local && !t.waiting && (!t.published || t.changed) ? h('span.tag', t.changed ? 'Draft on this device' : 'Only on this device') : null)),
-          h('dl', SKILLS.map(function (s) {
-            return t[s] ? h('div', h('dt', NAMES[s]), h('dd', best[s] != null ? h('b', 'Band ' + band(best[s])) : t[s] + ' questions')) : h('div.none', h('dt', NAMES[s]), h('dd', '\u2013'));
-          })), h('span.go', U.icon('right')));
-      };
-      draw();
+    load().then(function (d) {
+      if (gone) return; U.clear(body); if (!skill) resume(body, d);
+      var cards = function (l) { return h('div.cards', l.map(function (g) { return card(g, d.done); })); };
+      if (skill) { var l = d.sets.filter(function (g) { return g.has.indexOf(skill) >= 0; }); body.appendChild(l.length ? cards(l) : nothing(d, NAMES[skill] + ' tests')); return; }
+      if (!d.sets.length) { body.appendChild(nothing(d, 'tests')); return; }
+      var only = function (s) { return d.sets.filter(function (g) { return g.has.length === 1 && g.has[0] === s; }); };
+      [['Full tests', d.sets.filter(function (g) { return g.has.length > 1; })], ['Reading', only('reading')], ['Listening', only('listening')]].forEach(function (x) { if (x[1].length) body.appendChild(h('section.shelf', h('h2', x[0]), cards(x[1]))); });
     }).catch(function (e) { console.error(e); if (!gone) failed(body, 'The test list could not be loaded.'); });
+    return function () { gone = true; };
+  }
+
+  /* ---------- one set ---------- */
+  function setPage(root, title) {
+    var main = frame(root), gone = false; main.appendChild(h('p.muted', 'Loading tests\u2026'));
+    load().then(function (d) {
+      if (gone) return; U.clear(main);
+      var g = d.sets.filter(function (x) { return x.set && x.title.toLowerCase() === String(title).toLowerCase(); })[0];
+      if (!g) { main.appendChild(h('div.empty', h('h1', 'Tests not found'), h('p', d.offline ? 'Check your connection and reload the page.' : 'They may have been removed or renamed.'), h('a.btn.primary', { href: '#/' }, 'All tests'))); return; }
+      var one = g.has.length === 1 ? g.has[0] : null; if (one) root.querySelector('.site-head nav a[href="#/' + one + '"]').setAttribute('aria-current', 'page');
+      main.appendChild(h('a.back', { href: one ? '#/' + one : '#/' }, one ? NAMES[one] : 'All tests'));
+      main.appendChild(h('div.setpage', h('div.setside', cover(g), progress(g, d.done)), h('div', h('h1', g.title), h('p.muted', plural(g.tests.length, 'test') + ', ' + plural(count(g), 'question')),
+        h('div.tests', g.tests.map(function (t) {
+          var best = d.done[t.id], open = d.open.filter(function (a) { return a.testId === t.id; })[0], has = SKILLS.filter(function (s) { return t[s]; }), label = function (s) { return one ? '' : NAMES[s] + ' '; };
+          return h('a.row', { href: open ? '#/exam/' + open.id : '#/test/' + encodeURIComponent(t.id) }, h('b.row-name', (split(t.title) || { name: t.title }).name, tag(t)),
+            h('span.row-info', has.map(function (s) { return label(s) + plural(t[s], 'question'); }).join(', ')),
+            h('span.row-band', best ? has.filter(function (s) { return best[s] != null; }).map(function (s) { return h('b', label(s) + 'Band ' + band(best[s])); }) : null),
+            h('span.row-go', open ? 'Continue' : best ? 'Do it again' : 'Start', U.icon('right')));
+        })))));
+    }).catch(function (e) { console.error(e); if (!gone) failed(main, 'The test list could not be loaded.'); });
     return function () { gone = true; };
   }
 
   /* ---------- one test ---------- */
   function testPage(root, id) {
     var main = frame(root, 'home'), gone = false; main.appendChild(h('p.muted', 'Loading\u2026'));
-    Store.getTest(id).then(function (t) {
-      if (gone) return;
+    Promise.all([Store.getTest(id), load().catch(function () { return { sets: [] }; })]).then(function (r) {
+      if (gone) return; var t = r[0], from = r[1].sets.filter(function (g) { return g.set && g.tests.some(function (x) { return x.id === id; }); })[0];
       if (!t) { U.clear(main).appendChild(h('div.empty', h('h1', 'Test not found'), h('p', 'It may have been removed, or it was created on another device.'), h('a.btn.primary', { href: '#/' }, 'All tests'))); return; }
       var s = Store.summary(t), has = SKILLS.filter(function (k) { return s[k]; }), on = {}, mode = 'exam';
       has.forEach(function (k) { on[k] = true; });
@@ -85,7 +137,7 @@
       };
       var time = { listening: 'About 30 minutes', reading: (t.reading && t.reading.minutes || 60) + ' minutes' };
       U.clear(main);
-      main.appendChild(h('a.back', { href: '#/' }, 'All tests'));
+      main.appendChild(from ? h('a.back', { href: '#/set/' + encodeURIComponent(from.title) }, from.title) : h('a.back', { href: '#/' }, 'All tests'));
       main.appendChild(h('div.testpage', h('div', h('h1', t.title || 'Untitled test'), h('p.muted', KIND[t.kind] || 'Academic', t.desc ? '. ' + t.desc : ''),
         h('fieldset', h('legend', 'Sections'), has.map(function (k) {
           var i = h('input', { type: 'checkbox', onchange: function () { on[k] = i.checked; } }); i.checked = true;
@@ -154,5 +206,5 @@
     return function () { gone = true; };
   }
 
-  global.Pages = { frame: frame, home: home, test: testPage, result: result, history: history };
+  global.Pages = { frame: frame, home: home, set: setPage, test: testPage, result: result, history: history };
 })(window);

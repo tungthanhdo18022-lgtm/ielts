@@ -16,7 +16,7 @@ Tài khoản GitHub miễn phí chỉ bật được Pages cho repo công khai (
 
 ## Thêm đề và audio
 
-Mở web, vào **Quản lý đề**. Ở đó bạn tạo đề, dán cả đề, tải audio Listening và hình lên, rồi bấm đăng. Để đăng thẳng từ web, bạn cần một fine-grained token của GitHub có quyền **Contents: Read and write** cho riêng repo này. Token chỉ được giữ trong trình duyệt của bạn.
+Mở web, vào **Quản lý đề**. Ở đó bạn tạo đề, dán cả đề, tải audio Listening và hình lên, rồi bấm đăng. Các đề có cùng phần đầu tên, ví dụ `Listening Vol 1 - Test 1` và `Listening Vol 1 - Test 2`, tự gom thành một bộ có bìa ở trang chủ. Để đăng thẳng từ web, bạn cần một fine-grained token của GitHub có quyền **Contents: Read and write** cho riêng repo này. Token chỉ được giữ trong trình duyệt của bạn.
 
 ## Kết quả làm bài
 

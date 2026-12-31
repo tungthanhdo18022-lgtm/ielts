@@ -14,6 +14,8 @@
       if (p[0] === 'exam' && p[1]) leave = ExamView.open(root, p[1]);
       else if (p[0] === 'review' && p[1]) leave = ExamView.open(root, p[1], p[2] || 'reading', p[3]);
       else if (p[0] === 'test' && p[1]) leave = Pages.test(root, p[1]);
+      else if (p[0] === 'reading' || p[0] === 'listening') leave = Pages.home(root, p[0]);
+      else if (p[0] === 'set' && p[1]) leave = Pages.set(root, p[1]);
       else if (p[0] === 'result' && p[1]) leave = Pages.result(root, p[1]);
       else if (p[0] === 'history') leave = Pages.history(root);
       else if (p[0] === 'admin' && p[1] === 'edit' && p[2]) leave = Admin.builder(root, p[2]);

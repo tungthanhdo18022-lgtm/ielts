@@ -241,7 +241,7 @@
 
     function draw() {
       ui.saved = h('span.muted.small', { role: 'status' }, 'Đã lưu trên máy này');
-      var title = h('input.title-in', { type: 'text', value: t.title, 'aria-label': 'Tên đề', placeholder: 'Tên đề', maxlength: 120, oninput: function () { t.title = title.value; changed(); } });
+      var title = h('input.title-in', { type: 'text', value: t.title, 'aria-label': 'Tên đề', placeholder: 'Tên đề, ví dụ: Listening Vol 1 - Test 1', title: 'Các đề có cùng phần đầu tên tự gom thành một bộ, ví dụ: Listening Vol 1 - Test 1, Listening Vol 1 - Test 2', maxlength: 120, oninput: function () { t.title = title.value; changed(); } });
       var kind = h('select', { 'aria-label': 'Loại đề', onchange: function () { t.kind = kind.value; changed(); } }, h('option', { value: 'academic' }, 'Academic'), h('option', { value: 'general' }, 'General Training')); kind.value = t.kind;
       ui.pub = h('button.btn.primary', { type: 'button', onclick: function () { ui.pub.disabled = true; write().then(function () { return publish(t); }).then(function (r) { if (r && !gone) { t = normalize(r); drawEditor(); } }).then(function () { ui.pub.disabled = false; }); } }, 'Đăng lên web');
       ui.tabs = h('div.btabs', { role: 'tablist' }); ui.edit = h('section.bedit'); ui.view = h('section.bview');

@@ -24,6 +24,20 @@ T.old = async ({ page: p }) => {
   await p.goto(URL0 + '#/result/' + ids[1]); await toast(p, /Result not found/); await p.goto(URL0 + '#/exam/' + ids[3]); await p.waitForSelector('.bands'); assert.equal(await p.locator('.band').count(), 1); /* it had stopped in Writing, so Reading is marked */
 };
 
+/* Tests with the same beginning make a set; the set shows what is done and what is still open. */
+T.sets = async ({ page: p }) => {
+  const fits = async (w) => assert.ok(await p.evaluate(() => document.documentElement.scrollWidth <= innerWidth + 1), w + ': no sideways scrolling');
+  await p.goto(URL0); await p.waitForSelector('.card'); assert.equal(await p.locator('.card').count(), 1); assert.equal(await p.locator('.card.set').count(), 0);
+  const open = await p.evaluate(async () => { const full = await Store.getTest((await Store.list())[0].id), mk = (id, title, drop) => { const t = JSON.parse(JSON.stringify(full)); Object.assign(t, { id, title, desc: '' }); delete t[drop]; return Store.saveTest(t); };
+    for (const n of [10, 2, 1]) await mk('r' + n, 'Reading Vol 3 - Test ' + n, 'listening'); await mk('l1', 'Listening Vol 1 \u2013 Test 1', 'reading'); await mk('l2', 'listening vol 1: test 2', 'reading'); await mk('lone', 'Cambridge Test 9', 'listening'); let last;
+    for (const [id, fin] of [['r1', true], ['r2', false]]) { last = await Store.createAttempt(await Store.getTest(id), ['reading'], 'exam'); if (fin) { Object.assign(last, { status: 'done', finishedAt: Date.now(), answers: { reading: {} }, score: { reading: { right: 30, total: 40, band: 7 } } }); await Store.putAttempt(last); } } return last.id; });
+  await p.reload(); await p.waitForSelector('.card.set'); assert.deepEqual(await p.locator('.shelf > h2').allTextContents(), ['Full tests', 'Reading', 'Listening']); assert.equal(await p.locator('.card.set').count(), 2); assert.equal(await p.locator('.card.test').count(), 2); if (SHOTS) await p.screenshot({ path: path.join(SHOTS, 'sets-home.png'), fullPage: true });
+  await p.click('nav >> text=Listening'); await p.waitForFunction(() => document.querySelectorAll('.card').length === 2); await p.click('nav >> text=Reading'); await p.waitForFunction(() => document.querySelectorAll('.card').length === 3);
+  const c = p.locator('.card.set'); assert.match(await c.textContent(), /3 tests, 120 questions.*1 of 3 done/); await c.click(); await p.waitForSelector('.row'); assert.deepEqual(await p.locator('.row-name').evaluateAll((l) => l.map((x) => x.firstChild.textContent)), ['Test 1', 'Test 2', 'Test 10']); assert.deepEqual((await p.locator('.row-go').allTextContents()).map((x) => x.trim()), ['Do it again', 'Continue', 'Start']); assert.match(await p.locator('.row').first().textContent(), /Band 7\.0/); assert.equal(await p.locator('nav [aria-current]').textContent(), 'Reading'); await shot(p, 'sets-page');
+  assert.equal(await p.locator('.row').nth(1).getAttribute('href'), '#/exam/' + open); await p.locator('.row').nth(2).click(); await p.waitForSelector('.testpage'); assert.equal(await p.textContent('.back'), 'Reading Vol 3'); await p.click('.back'); await p.waitForSelector('.row');
+  await p.setViewportSize({ width: 390, height: 800 }); await fits('set'); await shot(p, 'sets-phone'); await p.goto(URL0); await p.waitForSelector('.card.set'); await fits('home'); await shot(p, 'sets-phone-home'); await p.goto(URL0 + '#/set/nothing'); await toast(p, /Tests not found/);
+};
+
 T.exam = async ({ page: p }) => { /* a whole test under exam conditions, with a reload in the middle of the recording */
   await p.goto(URL0); await p.click('.test'); await p.fill('.field input', 'Lan Tran'); await p.click('.btn.big');
   await p.waitForSelector('.audio-status .good', { timeout: 20000 }); await p.click('.intro-go button'); await p.click('.cover button'); await p.waitForSelector('.cover', { state: 'detached' });
