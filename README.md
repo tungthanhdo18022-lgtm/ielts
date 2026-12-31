@@ -1,1 +1,44 @@
-# ielts
+# IELTS Mock Test
+
+Web luyện thi IELTS với màn hình giống thi thật trên máy tính: Listening, Reading và Writing. Web chạy hoàn toàn bằng GitHub Pages, không cần máy chủ.
+
+## Bật web lần đầu
+
+1. Vào **Settings → Pages** của repo này.
+2. Ở **Source**, chọn **Deploy from a branch**. Chọn nhánh **main**, thư mục **/ (root)**, rồi bấm **Save**.
+3. Chờ một hai phút. Địa chỉ web hiện ở đầu trang Pages.
+
+Tài khoản GitHub miễn phí chỉ bật được Pages cho repo công khai (public).
+
+## Đang có gì
+
+- 10 đề Reading Vol 10 (400 câu). Sau khi nộp có giải thích tiếng Việt cho từng câu và nút chỉ đúng chỗ chứa đáp án trong bài.
+- 48 đề Writing năm 2026. Năm đề (tháng 12 số 1–4 và tháng 11 số 1) chỉ có Task 2 vì chưa có hình của Task 1.
+
+## Thêm đề và audio
+
+Mở web, vào **Quản lý đề**. Ở đó bạn tạo đề, dán cả đề, tải audio Listening và hình lên, rồi bấm đăng. Để đăng thẳng từ web, bạn cần một fine-grained token của GitHub có quyền **Contents: Read and write** cho riêng repo này. Token chỉ được giữ trong trình duyệt của bạn.
+
+## Kết quả làm bài
+
+Kết quả nằm trong trình duyệt của người làm. Đổi máy hoặc xóa dữ liệu trình duyệt thì sẽ không còn.
+
+## Kiểm tra (dành cho người sửa mã)
+
+```bash
+node --test test/unit.mjs
+```
+
+```bash
+node test/e2e.js
+```
+
+```bash
+node test/published.js
+```
+
+Hai lệnh sau cần Playwright và Chromium.
+
+---
+
+Đây là web luyện tập độc lập. IELTS là nhãn hiệu của chủ sở hữu, không liên quan đến web này.
