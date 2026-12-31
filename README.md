@@ -12,7 +12,7 @@ Tài khoản GitHub miễn phí chỉ bật được Pages cho repo công khai (
 
 ## Đang có gì
 
-- Reading Vol 10 (10 đề), Reading Vol 9 (7 đề) và Reading Vol 8 (12 đề). Sau khi nộp có giải thích tiếng Việt cho từng câu và nút chỉ đúng chỗ chứa đáp án trong bài.
+- Reading Vol 10 (10 đề), Vol 9 (7 đề), Vol 8 (12 đề) và Listening Vol 8 (8 đề, có audio). Sau khi nộp có giải thích tiếng Việt cho từng câu và nút chỉ đúng chỗ chứa đáp án trong bài đọc hoặc lời thoại.
 
 ## Thêm đề và audio
 
