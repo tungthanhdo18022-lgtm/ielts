@@ -1032,6 +1032,162 @@
     "match",
     "tfng"
    ]
+  },
+  {
+   "id": "practice-017",
+   "title": "The Danger of Ecstasy",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999983000,
+   "updatedAt": 1798724440028,
+   "listening": 0,
+   "reading": 9,
+   "practice": 17,
+   "types": [
+    "mcq",
+    "gap"
+   ]
+  },
+  {
+   "id": "practice-018",
+   "title": "The Discovery of Uranus",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999982000,
+   "updatedAt": 1798724440028,
+   "listening": 0,
+   "reading": 14,
+   "practice": 18,
+   "types": [
+    "gap",
+    "ynng"
+   ]
+  },
+  {
+   "id": "practice-019",
+   "title": "Creating Artificial Reefs",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999981000,
+   "updatedAt": 1798724440028,
+   "listening": 0,
+   "reading": 13,
+   "practice": 19,
+   "types": [
+    "multi",
+    "gap",
+    "mcq"
+   ]
+  },
+  {
+   "id": "practice-020",
+   "title": "The Pursuit of Happiness",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999980000,
+   "updatedAt": 1798724440028,
+   "listening": 0,
+   "reading": 13,
+   "practice": 20,
+   "types": [
+    "mcq",
+    "match",
+    "bank"
+   ]
+  },
+  {
+   "id": "practice-021",
+   "title": "Looking for a Market among Adolescents",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999979000,
+   "updatedAt": 1798724440028,
+   "listening": 0,
+   "reading": 14,
+   "practice": 21,
+   "types": [
+    "headings",
+    "ynng",
+    "gap"
+   ]
+  },
+  {
+   "id": "practice-022",
+   "title": "First Impressions Count",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999978000,
+   "updatedAt": 1798724440028,
+   "listening": 0,
+   "reading": 13,
+   "practice": 22,
+   "types": [
+    "grid",
+    "ynng"
+   ]
+  },
+  {
+   "id": "practice-023",
+   "title": "Air Pollution in the World's Cities",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999977000,
+   "updatedAt": 1798724440028,
+   "listening": 0,
+   "reading": 13,
+   "practice": 23,
+   "types": [
+    "grid",
+    "ynng",
+    "mcq"
+   ]
+  },
+  {
+   "id": "practice-024",
+   "title": "Measuring Organizational Performance",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999976000,
+   "updatedAt": 1798724440028,
+   "listening": 0,
+   "reading": 13,
+   "practice": 24,
+   "types": [
+    "mcq",
+    "gap",
+    "grid"
+   ]
+  },
+  {
+   "id": "practice-025",
+   "title": "Tracking Hurricanes",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999975000,
+   "updatedAt": 1798724440028,
+   "listening": 0,
+   "reading": 15,
+   "practice": 25,
+   "types": [
+    "short",
+    "gap",
+    "mcq"
+   ]
+  },
+  {
+   "id": "practice-026",
+   "title": "The Department of Ethnography",
+   "kind": "academic",
+   "desc": "",
+   "createdAt": 1699999974000,
+   "updatedAt": 1798724440028,
+   "listening": 0,
+   "reading": 12,
+   "practice": 26,
+   "types": [
+    "tfng",
+    "grid"
+   ]
   }
  ]
 }
