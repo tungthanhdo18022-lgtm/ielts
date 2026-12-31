@@ -231,8 +231,8 @@
         g.questions.forEach(function (q) {
           q.para = q.label.replace(/^(paragraph|section)\s+/i, '').trim();
           if (!new RegExp('^\\s*\\[' + q.para.replace(/[^A-Z]/g, '') + '\\]', 'm').test(p.passage) || !/^[A-Z]$/.test(q.para)) {
-            q.para = null;
-            r.issues.push({ level: 'warn', line: g.line, msg: 'Bài đọc không có đoạn đánh dấu "[' + q.label + ']" cho câu ' + q.n + '.' });
+            q.para = null; /* a label such as "Key Point Two" is allowed: its slot is shown next to the question */
+            if (/^(paragraph|section|part)\b/i.test(q.label) || /^[A-Z]$/.test(q.label.trim())) r.issues.push({ level: 'warn', line: g.line, msg: 'Bài đọc không có đoạn đánh dấu "[' + q.label + ']" cho câu ' + q.n + '.' });
           }
         });
       });
