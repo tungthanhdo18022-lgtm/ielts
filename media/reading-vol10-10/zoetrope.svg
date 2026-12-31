@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 400" font-family="Arial, Helvetica, sans-serif" role="img" aria-label="Diagram of a Zoetrope with parts numbered 1 to 4">
+<defs>
+<linearGradient id="d" x1="0" x2="1"><stop offset="0" stop-color="#b9c2cc"/><stop offset=".35" stop-color="#eef1f4"/><stop offset="1" stop-color="#a3adb8"/></linearGradient>
+<linearGradient id="w" x1="0" x2="1"><stop offset="0" stop-color="#8a6a48"/><stop offset=".4" stop-color="#c39c72"/><stop offset="1" stop-color="#7a5c3d"/></linearGradient>
+<clipPath id="in"><ellipse cx="310" cy="92" rx="150" ry="38"/></clipPath>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0 10 5 0 10z" fill="#222"/></marker>
+</defs>
+<rect width="640" height="400" fill="#fff"/>
+<!-- base and axle -->
+<ellipse cx="310" cy="352" rx="120" ry="24" fill="url(#w)" stroke="#4d3a26" stroke-width="2"/>
+<path d="M190 338v14a120 24 0 0 0 240 0v-14z" fill="url(#w)" stroke="#4d3a26" stroke-width="2"/>
+<ellipse cx="310" cy="338" rx="120" ry="24" fill="#d2ae86" stroke="#4d3a26" stroke-width="2"/>
+<path d="M298 236h24v100a12 4 0 0 1-24 0z" fill="url(#w)" stroke="#4d3a26" stroke-width="2"/>
+<!-- crank -->
+<path d="M322 292h108v-34" fill="none" stroke="#39424c" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="419" y="226" width="22" height="36" rx="7" fill="url(#w)" stroke="#4d3a26" stroke-width="2"/>
+<!-- drum -->
+<path d="M160 92v118a150 38 0 0 0 300 0V92z" fill="url(#d)" stroke="#2f3841" stroke-width="2.5"/>
+<ellipse cx="310" cy="92" rx="150" ry="38" fill="#59636e" stroke="#2f3841" stroke-width="2.5"/>
+<!-- paper strip with pictures, inside the drum -->
+<g clip-path="url(#in)"><path d="M160 84a150 38 0 0 1 300 0v26a150 38 0 0 0-300 0z" fill="#fffaf0" stroke="#8b8478" stroke-width="1.5"/>
+<g fill="none" stroke="#333" stroke-width="2" stroke-linecap="round">
+<g transform="translate(222 60)"><circle cy="-1" r="3.2"/><path d="M0 3v7M0 5l-5 3M0 5l5-1M0 10l-4 6M0 10l5 5"/></g>
+<g transform="translate(266 52)"><circle cy="-1" r="3.2"/><path d="M0 3v7M0 5l-5 0M0 5l5 2M0 10l-2 7M0 10l5 4"/></g>
+<g transform="translate(310 50)"><circle cy="-1" r="3.2"/><path d="M0 3v7M0 5l-5-3M0 5l5 3M0 10l-1 7M0 10l3 6"/></g>
+<g transform="translate(354 52)"><circle cy="-1" r="3.2"/><path d="M0 3v7M0 5l-5 1M0 5l5 1M0 10l-4 5M0 10l2 7"/></g>
+<g transform="translate(398 60)"><circle cy="-1" r="3.2"/><path d="M0 3v7M0 5l-4 3M0 5l5-2M0 10l-5 4M0 10l3 6"/></g></g></g>
+<!-- slits -->
+<g fill="#1f262d"><rect x="180" y="124" width="6" height="52" rx="2"/><rect x="214" y="136" width="7" height="54" rx="2"/><rect x="258" y="143" width="8" height="55" rx="2"/><rect x="306" y="146" width="8" height="55" rx="2"/><rect x="354" y="143" width="8" height="55" rx="2"/><rect x="399" y="136" width="7" height="54" rx="2"/><rect x="434" y="124" width="6" height="52" rx="2"/></g>
+<!-- turning arrow -->
+<path d="M206 262a150 34 0 0 0 150 20" fill="none" stroke="#222" stroke-width="2" marker-end="url(#a)" stroke-dasharray="6 4"/>
+<!-- labels -->
+<g stroke="#222" stroke-width="1.6" fill="none"><path d="M76 206h92"/><path d="M556 246H444"/><path d="M556 56H412"/><path d="M556 160H442"/></g>
+<g fill="#222"><circle cx="168" cy="206" r="3"/><circle cx="444" cy="246" r="3"/><circle cx="412" cy="64" r="0"/><circle cx="412" cy="56" r="3"/><circle cx="440" cy="160" r="3"/></g>
+<g fill="#fff" stroke="#222" stroke-width="1.8"><circle cx="58" cy="206" r="18"/><circle cx="574" cy="246" r="18"/><circle cx="574" cy="56" r="18"/><circle cx="574" cy="160" r="18"/></g>
+<g font-size="19" font-weight="700" text-anchor="middle" fill="#111"><text x="58" y="213">1</text><text x="574" y="253">2</text><text x="574" y="63">3</text><text x="574" y="167">4</text></g>
+</svg>

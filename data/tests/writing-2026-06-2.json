@@ -1,0 +1,33 @@
+{
+ "v": 1,
+ "id": "writing-2026-06-2",
+ "title": "Writing 6/2026 - Test 2",
+ "kind": "academic",
+ "desc": "Task 1: Leisure in urban and rural areas. Task 2: Learning from television.",
+ "createdAt": 1798687998418,
+ "updatedAt": 1798689024418,
+ "publishedAt": 1798689024418,
+ "media": {
+  "task1.png": {
+   "type": "image/png",
+   "size": 31579,
+   "rev": 31579,
+   "path": "media/writing-2026-06-2/task1.png"
+  }
+ },
+ "writing": {
+  "minutes": 60,
+  "parts": [
+   {
+    "prompt": "You should spend about 20 minutes on this task.\n\n**The graph below shows the percentage of adults living in urban and rural areas who participated in four leisure activities in 1990 and 2010.**\n\n**Provide an overview of the information by identifying and describing the key details, and include comparisons where appropriate.**\n\nWrite at least 150 words.\n\n![The graph below shows the percentage of adults living in urban and rural areas who participated in four leisure activities in 1990 and 2010.](task1.png)",
+    "model": "",
+    "minWords": 150
+   },
+   {
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\n**Children can learn effectively by watching television, so they should be encouraged to watch TV both at home and at school.**\n\n**To what extent do you agree or disagree with this belief?**\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "model": "",
+    "minWords": 250
+   }
+  ]
+ }
+}

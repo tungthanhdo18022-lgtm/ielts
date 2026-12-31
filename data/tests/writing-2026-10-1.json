@@ -1,0 +1,33 @@
+{
+ "v": 1,
+ "id": "writing-2026-10-1",
+ "title": "Writing 10/2026 - Test 1",
+ "kind": "academic",
+ "desc": "Task 1: Tertiary education by age. Task 2: Public transport or new roads.",
+ "createdAt": 1798688013418,
+ "updatedAt": 1798689024418,
+ "publishedAt": 1798689024418,
+ "media": {
+  "task1.png": {
+   "type": "image/png",
+   "size": 36536,
+   "rev": 36536,
+   "path": "media/writing-2026-10-1/task1.png"
+  }
+ },
+ "writing": {
+  "minutes": 60,
+  "parts": [
+   {
+    "prompt": "You should spend about 20 minutes on this task.\n\n**The chart below shows the percentage of people aged 55-64 and 25-34 who completed tertiary education in five countries in 2010.**\n\n**Provide an overview of the information by identifying and describing the key details, and include comparisons where appropriate.**\n\nWrite at least 150 words.\n\n![The chart below shows the percentage of people aged 55-64 and 25-34 who completed tertiary education in five countries in 2010.](task1.png)",
+    "model": "",
+    "minWords": 150
+   },
+   {
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\n**It is believed by some that governments should prioritise investment in public transportation over the construction of new roads for private vehicles.**\n\n**To what extent do you agree or disagree with this belief?**\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "model": "",
+    "minWords": 250
+   }
+  ]
+ }
+}

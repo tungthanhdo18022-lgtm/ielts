@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 580" font-family="Arial, Helvetica, sans-serif">
+<rect width="800" height="580" fill="#fff"/>
+<rect x="30" y="50" width="740" height="480" fill="#f4f6f1" stroke="#333" stroke-width="3"/>
+<g fill="none" stroke="#c9c2b2" stroke-width="16" stroke-linecap="round" stroke-linejoin="round">
+<path d="M400 528V330M150 400H650"/>
+<path d="M400 330C240 330 255 150 400 150C545 150 560 330 400 330"/>
+<path d="M500 200C560 170 590 160 622 142"/>
+</g>
+<ellipse cx="400" cy="240" rx="98" ry="68" fill="#cfe3ee" stroke="#5b7f93" stroke-width="2"/>
+<path d="M494 246C520 252 536 252 560 246" fill="none"/>
+<text x="400" y="247" text-anchor="middle" font-size="20" fill="#24485a">Lake</text>
+<g stroke="#5b7f93" stroke-width="2" fill="#cfe3ee"><path d="M486 262C530 268 590 300 768 292V310C590 318 524 288 478 276Z"/></g>
+<g transform="rotate(-10 505 274)"><rect x="488" y="258" width="34" height="32" fill="#e9dcc0" stroke="#333" stroke-width="2"/><path d="M496 258v32M505 258v32M514 258v32" stroke="#333"/></g>
+<text x="536" y="256" font-size="16" fill="#222">Bridge</text>
+<g fill="#b9cfae" stroke="#4d6b41" stroke-width="1.5">
+<circle cx="700" cy="84" r="17"/><circle cx="738" cy="92" r="17"/><circle cx="715" cy="118" r="17"/><circle cx="745" cy="136" r="17"/><circle cx="716" cy="160" r="17"/><circle cx="746" cy="182" r="17"/><circle cx="664" cy="78" r="15"/></g>
+<text x="700" y="218" text-anchor="middle" font-size="18" fill="#222">Woods</text>
+<text x="420" y="385" font-size="16" fill="#222">Crossroads</text>
+<rect x="370" y="522" width="60" height="16" fill="#fff"/>
+<path d="M370 518v24M430 518v24" stroke="#333" stroke-width="5"/>
+<text x="400" y="566" text-anchor="middle" font-size="18" fill="#222">Main entrance</text>
+<g transform="translate(76 104)"><path d="M0 26V-18M-8 -8L0 -20L8 -8" stroke="#222" stroke-width="2.5" fill="none"/><text y="-26" text-anchor="middle" font-size="18" font-weight="bold">N</text></g>
+<g fill="#fff" stroke="#222" stroke-width="2.5">
+<rect x="300" y="450" width="62" height="44"/><rect x="438" y="450" width="62" height="44"/><rect x="82" y="378" width="62" height="44"/><rect x="190" y="462" width="62" height="44"/><rect x="656" y="378" width="62" height="44"/><rect x="369" y="84" width="62" height="44"/><rect x="204" y="218" width="62" height="44"/><rect x="622" y="110" width="62" height="44"/></g>
+<g font-size="24" font-weight="bold" text-anchor="middle" fill="#111">
+<text x="331" y="481">A</text><text x="469" y="481">B</text><text x="113" y="409">C</text><text x="221" y="493">D</text><text x="687" y="409">E</text><text x="400" y="115">F</text><text x="235" y="249">G</text><text x="653" y="141">H</text></g>
+</svg>

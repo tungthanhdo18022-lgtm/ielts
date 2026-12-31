@@ -1,0 +1,26 @@
+{
+ "v": 1,
+ "id": "writing-2026-12-3",
+ "title": "Writing 12/2026 - Test 3",
+ "kind": "academic",
+ "desc": "Task 2: A more selfish society.",
+ "createdAt": 1798688023418,
+ "updatedAt": 1798689024418,
+ "publishedAt": 1798689024418,
+ "media": {},
+ "writing": {
+  "minutes": 60,
+  "parts": [
+   {
+    "prompt": "",
+    "model": "",
+    "minWords": 150
+   },
+   {
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\n**Society today has become more selfish and individualistic than in the past, with people caring less about their communities.**\n\n**To what extent do you agree or disagree with this view?**\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "model": "",
+    "minWords": 250
+   }
+  ]
+ }
+}

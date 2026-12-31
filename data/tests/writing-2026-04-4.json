@@ -1,0 +1,33 @@
+{
+ "v": 1,
+ "id": "writing-2026-04-4",
+ "title": "Writing 4/2026 - Test 4",
+ "kind": "academic",
+ "desc": "Task 1: School library plans. Task 2: Traditional food and fast food.",
+ "createdAt": 1798687992418,
+ "updatedAt": 1798689024418,
+ "publishedAt": 1798689024418,
+ "media": {
+  "task1.png": {
+   "type": "image/png",
+   "size": 89674,
+   "rev": 89674,
+   "path": "media/writing-2026-04-4/task1.png"
+  }
+ },
+ "writing": {
+  "minutes": 60,
+  "parts": [
+   {
+    "prompt": "You should spend about 20 minutes on this task.\n\n**The plans show a school library 5 years ago and the same library now.**\n\n**Provide an overview of the information by identifying and describing the key details, and include comparisons where appropriate.**\n\nWrite at least 150 words.\n\n![The plans show a school library 5 years ago and the same library now.](task1.png)",
+    "model": "",
+    "minWords": 150
+   },
+   {
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\n**In some parts of the world, traditional food is gradually being replaced by fast food, and this trend is having a negative effect on families and society.**\n\n**To what extent do you agree or disagree with this belief?**\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "model": "",
+    "minWords": 250
+   }
+  ]
+ }
+}

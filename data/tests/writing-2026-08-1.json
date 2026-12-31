@@ -1,0 +1,33 @@
+{
+ "v": 1,
+ "id": "writing-2026-08-1",
+ "title": "Writing 8/2026 - Test 1",
+ "kind": "academic",
+ "desc": "Task 1: Students’ choice of subjects. Task 2: Problems caused by private cars.",
+ "createdAt": 1798688005418,
+ "updatedAt": 1798689024418,
+ "publishedAt": 1798689024418,
+ "media": {
+  "task1.png": {
+   "type": "image/png",
+   "size": 32084,
+   "rev": 32084,
+   "path": "media/writing-2026-08-1/task1.png"
+  }
+ },
+ "writing": {
+  "minutes": 60,
+  "parts": [
+   {
+    "prompt": "You should spend about 20 minutes on this task.\n\n**The table compares the number of students choosing five different subjects in 2005, 2010, and 2015, and also shows the percentage change over the ten-year period.**\n\n**Provide an overview of the information by identifying and describing the key details, and include comparisons where appropriate.**\n\nWrite at least 150 words.\n\n![The table compares the number of students choosing five different subjects in 2005, 2010, and 2015, and also shows the percentage change over the ten-year period.](task1.png)",
+    "model": "",
+    "minWords": 150
+   },
+   {
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\n**People often rely on their cars for daily, work-related, and personal travel. However, the increasing number of private cars has led to several problems.**\n\n**What are these problems, and what measures can be taken to discourage people from using their cars?**\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "model": "",
+    "minWords": 250
+   }
+  ]
+ }
+}

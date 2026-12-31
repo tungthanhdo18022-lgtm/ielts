@@ -1,0 +1,33 @@
+{
+ "v": 1,
+ "id": "writing-2026-07-4",
+ "title": "Writing 7/2026 - Test 4",
+ "kind": "academic",
+ "desc": "Task 1: Archaeological site maps. Task 2: Why some people work harder.",
+ "createdAt": 1798688004418,
+ "updatedAt": 1798689024418,
+ "publishedAt": 1798689024418,
+ "media": {
+  "task1.png": {
+   "type": "image/png",
+   "size": 84195,
+   "rev": 84195,
+   "path": "media/writing-2026-07-4/task1.png"
+  }
+ },
+ "writing": {
+  "minutes": 60,
+  "parts": [
+   {
+    "prompt": "You should spend about 20 minutes on this task.\n\n**The maps below show recent archaeological findings at a historic site in 2004 and 2014.**\n\n**Provide an overview of the information by identifying and describing the key details, and include comparisons where appropriate.**\n\nWrite at least 150 words.\n\n![The maps below show recent archaeological findings at a historic site in 2004 and 2014.](task1.png)",
+    "model": "",
+    "minWords": 150
+   },
+   {
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\n**In both education and employment, some people work harder than others.**\n\n**Why do some people work harder than others? Is working hard always a good thing?**\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "model": "",
+    "minWords": 250
+   }
+  ]
+ }
+}

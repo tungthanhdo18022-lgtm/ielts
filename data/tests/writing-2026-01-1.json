@@ -1,0 +1,33 @@
+{
+ "v": 1,
+ "id": "writing-2026-01-1",
+ "title": "Writing 1/2026 - Test 1",
+ "kind": "academic",
+ "desc": "Task 1: Higher education by gender. Task 2: Limits on working hours.",
+ "createdAt": 1798687977418,
+ "updatedAt": 1798689024418,
+ "publishedAt": 1798689024418,
+ "media": {
+  "task1.png": {
+   "type": "image/png",
+   "size": 45600,
+   "rev": 45600,
+   "path": "media/writing-2026-01-1/task1.png"
+  }
+ },
+ "writing": {
+  "minutes": 60,
+  "parts": [
+   {
+    "prompt": "You should spend about 20 minutes on this task.\n\n**The chart below shows the percentages of males and females with higher education qualifications in five countries in 2001.**\n\n**Provide an overview of the information by identifying and describing the key details, and include comparisons where appropriate.**\n\nWrite at least 150 words.\n\n![The chart below shows the percentages of males and females with higher education qualifications in five countries in 2001.](task1.png)",
+    "model": "",
+    "minWords": 150
+   },
+   {
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\n**In some countries, laws have been passed to limit the number of hours people are allowed to work.**\n\n**What are the reasons for this policy, and do you think it is a positive or negative change?**\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "model": "",
+    "minWords": 250
+   }
+  ]
+ }
+}

@@ -1,0 +1,33 @@
+{
+ "v": 1,
+ "id": "writing-2026-02-1",
+ "title": "Writing 2/2026 - Test 1",
+ "kind": "academic",
+ "desc": "Task 1: Department store sales. Task 2: Compulsory art classes.",
+ "createdAt": 1798687981418,
+ "updatedAt": 1798689024418,
+ "publishedAt": 1798689024418,
+ "media": {
+  "task1.png": {
+   "type": "image/png",
+   "size": 56113,
+   "rev": 56113,
+   "path": "media/writing-2026-02-1/task1.png"
+  }
+ },
+ "writing": {
+  "minutes": 60,
+  "parts": [
+   {
+    "prompt": "You should spend about 20 minutes on this task.\n\n**The graph below illustrates the sales figures for five types of products across four different seasons at a department store in the United States in 2011.**\n\n**Provide an overview of the information by identifying and describing the key details, and include comparisons where appropriate.**\n\nWrite at least 150 words.\n\n![The graph below illustrates the sales figures for five types of products across four different seasons at a department store in the United States in 2011.](task1.png)",
+    "model": "",
+    "minWords": 150
+   },
+   {
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\n**Some people believe that art classes like painting and drawing are equally important as other school subjects for children’s development and should be made compulsory in high schools.**\n\n**To what extent do you agree or disagree with this belief?**\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "model": "",
+    "minWords": 250
+   }
+  ]
+ }
+}

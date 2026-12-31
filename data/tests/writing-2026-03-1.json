@@ -1,0 +1,33 @@
+{
+ "v": 1,
+ "id": "writing-2026-03-1",
+ "title": "Writing 3/2026 - Test 1",
+ "kind": "academic",
+ "desc": "Task 1: Orange juice production. Task 2: Places becoming similar.",
+ "createdAt": 1798687985418,
+ "updatedAt": 1798689024418,
+ "publishedAt": 1798689024418,
+ "media": {
+  "task1.png": {
+   "type": "image/png",
+   "size": 148166,
+   "rev": 148166,
+   "path": "media/writing-2026-03-1/task1.png"
+  }
+ },
+ "writing": {
+  "minutes": 60,
+  "parts": [
+   {
+    "prompt": "You should spend about 20 minutes on this task.\n\n**The diagram shows the production stages of fresh orange juice and orange juice made from concentrate.**\n\n**Provide an overview of the information by identifying and describing the key details, and include comparisons where appropriate.**\n\nWrite at least 150 words.\n\n![The diagram shows the production stages of fresh orange juice and orange juice made from concentrate.](task1.png)",
+    "model": "",
+    "minWords": 150
+   },
+   {
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\n**In the past, people travelled abroad to experience many differences from their home country. However, nowadays, places around the world are becoming increasingly similar.**\n\n**What are the reasons for this trend? Do the advantages of this development outweigh the disadvantages?**\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "model": "",
+    "minWords": 250
+   }
+  ]
+ }
+}

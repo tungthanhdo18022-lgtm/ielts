@@ -1,0 +1,33 @@
+{
+ "v": 1,
+ "id": "writing-2026-09-3",
+ "title": "Writing 9/2026 - Test 3",
+ "kind": "academic",
+ "desc": "Task 1: Internet use in Australia. Task 2: Mega-cities.",
+ "createdAt": 1798688011418,
+ "updatedAt": 1798689024418,
+ "publishedAt": 1798689024418,
+ "media": {
+  "task1.png": {
+   "type": "image/png",
+   "size": 78050,
+   "rev": 78050,
+   "path": "media/writing-2026-09-3/task1.png"
+  }
+ },
+ "writing": {
+  "minutes": 60,
+  "parts": [
+   {
+    "prompt": "You should spend about 20 minutes on this task.\n\n**The charts below show the percentages of Australians who used the internet for three different purposes in 2020, together with the proportions of users in five age groups.**\n\n**Provide an overview of the information by identifying and describing the key details, and include comparisons where appropriate.**\n\nWrite at least 150 words.\n\n![The charts below show the percentages of Australians who used the internet for three different purposes in 2020, together with the proportions of users in five age groups.](task1.png)",
+    "model": "",
+    "minWords": 150
+   },
+   {
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\n**Recent research suggests that growing numbers of people are residing in mega-cities with populations exceeding 20 million.**\n\n**Is this trend beneficial or detrimental?**\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "model": "",
+    "minWords": 250
+   }
+  ]
+ }
+}

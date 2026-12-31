@@ -1,0 +1,33 @@
+{
+ "v": 1,
+ "id": "writing-2026-06-1",
+ "title": "Writing 6/2026 - Test 1",
+ "kind": "academic",
+ "desc": "Task 1: Types of courses. Task 2: Cutting the use of fossil fuels.",
+ "createdAt": 1798687997418,
+ "updatedAt": 1798689024418,
+ "publishedAt": 1798689024418,
+ "media": {
+  "task1.png": {
+   "type": "image/png",
+   "size": 42276,
+   "rev": 42276,
+   "path": "media/writing-2026-06-1/task1.png"
+  }
+ },
+ "writing": {
+  "minutes": 60,
+  "parts": [
+   {
+    "prompt": "You should spend about 20 minutes on this task.\n\n**The pie charts illustrate the proportions of different course types chosen by students in the years 1984, 1994, and 2004.**\n\n**Provide an overview of the information by identifying and describing the key details, and include comparisons where appropriate.**\n\nWrite at least 150 words.\n\n![The pie charts illustrate the proportions of different course types chosen by students in the years 1984, 1994, and 2004.](task1.png)",
+    "model": "",
+    "minWords": 150
+   },
+   {
+    "prompt": "You should spend about 40 minutes on this task.\n\nWrite about the following topic:\n\n**The international community must take immediate action to ensure that all nations reduce their consumption of fossil fuels, such as gas and oil.**\n\n**To what extent do you agree or disagree with this belief?**\n\nGive reasons for your answer and include any relevant examples from your own knowledge or experience.\n\nWrite at least 250 words.",
+    "model": "",
+    "minWords": 250
+   }
+  ]
+ }
+}

@@ -1,0 +1,872 @@
+title: Practice Test 1
+kind: academic
+description: Full sample test: Listening with audio, Academic Reading and Writing.
+
+=== LISTENING 1 ===
+@gap
+Complete the notes below.
+Write **ONE WORD AND/OR A NUMBER** for each answer.
+---
+# Harbourside Pottery Studio: beginners' course
+
+## Course details
+- Classes are held every [[Thursday / Thursdays]]
+- Each class starts at [[6.45 / quarter to seven / a quarter to seven]] pm
+- The course lasts for [[8 / eight]] weeks
+- Cost: £135, including clay and the use of [[tools]]
+- Bring an old [[shirt]] and a small towel
+
+## Finding the studio
+- Address: 42 [[Kelmore]] Street
+- The entrance is next to the [[bakery]]
+- Free parking after 6 pm behind the [[library]]
+
+## Booking
+- Pay a deposit of £20
+- Bring a [[photo / photograph]] to the first class for the membership card
+- An open day will be held on 14 [[March]]
+@@ 1. **The beginners come in on Thursdays.**
+>> 1. **Dịch câu hỏi:** Lớp học diễn ra vào thứ mấy hằng tuần?
+>> **Dịch chỗ chứa đáp án:** Lớp người mới học vào thứ Năm.
+>> **Từ khóa:**
+>> - classes are held = come in
+>> **Vì sao:** Người phụ nữ nói tấm áp phích ghi thứ Ba, nhưng Martin đính chính: đó là áp phích cũ, thứ Ba nay là lớp nâng cao. Lớp cho người mới (beginners) là **Thursday**. "Tuesday" là bẫy: thông tin được nhắc trước rồi bị sửa lại ngay sau đó.
+@@ 2. **the class itself starts at a quarter to seven**
+>> 2. **Dịch câu hỏi:** Mỗi buổi học bắt đầu lúc mấy giờ tối?
+>> **Dịch chỗ chứa đáp án:** Còn buổi học thì bắt đầu lúc bảy giờ kém mười lăm.
+>> **Từ khóa:**
+>> - each class starts = the class itself starts
+>> - a quarter to seven = six forty-five (6.45)
+>> **Vì sao:** Có hai mốc giờ. 6 giờ 30 là giờ studio **mở cửa** để mọi người uống cà phê, còn **buổi học** bắt đầu lúc 6.45. Người phụ nữ cũng nhắc lại "six forty-five".
+@@ 3. It used to be six weeks, but students told us they needed more time to finish their work, so **we've made it eight**
+>> 3. **Dịch câu hỏi:** Khóa học kéo dài bao nhiêu tuần?
+>> **Dịch chỗ chứa đáp án:** Trước đây là sáu tuần, nhưng học viên nói họ cần thêm thời gian để làm xong sản phẩm, nên chúng tôi đã tăng lên tám.
+>> **Từ khóa:**
+>> - lasts for = how long does the course last
+>> **Vì sao:** "It used to be six" là chuyện **trước đây**. Hiện tại khóa học dài **8** tuần. Nghe thấy "used to be… but…" thì đáp án thường nằm sau chữ "but".
+@@ 4. The price includes all your clay, and **you can use our tools as well**
+>> 4. **Dịch câu hỏi:** Học phí 135 bảng đã gồm đất sét và việc sử dụng thứ gì?
+>> **Dịch chỗ chứa đáp án:** Giá đã gồm toàn bộ đất sét, và bạn cũng được dùng dụng cụ của chúng tôi.
+>> **Từ khóa:**
+>> - including = includes
+>> - the use of = you can use
+>> **Vì sao:** Chỗ trống đứng sau "the use of", nên cần tên thứ được dùng chung. Martin nói học viên dùng **tools** (dụng cụ) của studio, không phải mua.
+@@ 5. now we just ask everyone to **bring an old shirt** to wear over their clothes
+>> 5. **Dịch câu hỏi:** Cần mang theo một chiếc … cũ và một khăn nhỏ.
+>> **Dịch chỗ chứa đáp án:** Giờ chúng tôi chỉ nhờ mọi người mang một chiếc áo sơ mi cũ để mặc bên ngoài quần áo.
+>> **Vì sao:** Studio từng cho mượn tạp dề (aprons) nhưng nay không cho mượn nữa, nên "apron" là bẫy. Thứ phải tự mang là một chiếc **shirt** cũ.
+@@ 6. We're at forty-two **Kelmore** Street. That's K, E, L, M, O, R, E.
+>> 6. **Dịch câu hỏi:** Địa chỉ: số 42 đường gì?
+>> **Dịch chỗ chứa đáp án:** Chúng tôi ở số 42 phố Kelmore. Đánh vần là K, E, L, M, O, R, E.
+>> **Vì sao:** Tên riêng luôn được đánh vần. Viết đúng từng chữ cái nghe được: K-E-L-M-O-R-E. Chú ý không nhầm M với N.
+@@ 7. Look for the bakery, because **our door is right next to it**
+>> 7. **Dịch câu hỏi:** Lối vào nằm cạnh nơi nào?
+>> **Dịch chỗ chứa đáp án:** Hãy tìm tiệm bánh mì, vì cửa của chúng tôi ở ngay bên cạnh.
+>> **Từ khóa:**
+>> - entrance = door
+>> - next to = right next to
+>> **Vì sao:** Nhà hát (theatre) cách năm phút đi bộ, còn ngân hàng (bank) đã đóng cửa. Nơi nằm sát lối vào là **bakery** (tiệm bánh).
+@@ 8. After six o'clock, you can **park free of charge behind the library**
+>> 8. **Dịch câu hỏi:** Sau 6 giờ tối có thể đỗ xe miễn phí phía sau nơi nào?
+>> **Dịch chỗ chứa đáp án:** Sau sáu giờ, bạn có thể đỗ xe miễn phí phía sau thư viện.
+>> **Từ khóa:**
+>> - free parking = park free of charge
+>> - after 6 pm = after six o'clock
+>> **Vì sao:** Bãi xe ở bến cảng (harbour) rất đắt nên Martin khuyên không dùng. Chỗ miễn phí là phía sau **library**.
+@@ 9. when you come to the first class, please **bring a photo** with you. We need it for your membership card.
+>> 9. **Dịch câu hỏi:** Mang theo … đến buổi học đầu tiên để làm thẻ thành viên.
+>> **Dịch chỗ chứa đáp án:** Khi đến buổi học đầu tiên, bạn nhớ mang theo một tấm ảnh. Chúng tôi cần nó để làm thẻ thành viên.
+>> **Từ khóa:**
+>> - for the membership card = we need it for your membership card
+>> **Vì sao:** Cần một tấm ảnh (**photo**). Hộ chiếu (passport) được hỏi tới nhưng Martin nói không cần.
+@@ 10. we're having an open day on **the fourteenth of March**
+>> 10. **Dịch câu hỏi:** Ngày mở cửa tham quan là ngày 14 tháng mấy?
+>> **Dịch chỗ chứa đáp án:** Chúng tôi có ngày mở cửa tham quan vào 14 tháng Ba.
+>> **Từ khóa:**
+>> - will be held = we're having
+>> **Vì sao:** Tháng Tư (April) là lúc **khóa học** bắt đầu. **Ngày mở cửa** là 14 **March**. Hai mốc nói liền nhau nên dễ nhầm.
+
+=== LISTENING 2 ===
+@mcq
+Choose the correct letter, **A**, **B** or **C**.
+---
+? For most of its history, the land that is now Whitfield Park was used for
+A. a private garden.
+B. farming.
+*C. making bricks.
+? What can visitors to the park do for the first time this year?
+*A. go out on the lake
+B. join a guided walk
+C. stay until late in the evening
+? Which work are volunteers most needed for?
+A. looking after the gardens
+*B. helping with school groups
+C. leading tours
+? Before volunteers can start work, they must
+A. pay for a uniform.
+*B. attend a training day.
+C. complete a form.
+@@ 11. for most of its history, **people dug clay out of this ground and used it to make bricks**
+>> 11. **Dịch câu hỏi:** Trong phần lớn lịch sử, khu đất nay là Whitfield Park được dùng để làm gì?
+>> **Dịch chỗ chứa đáp án:** Trong phần lớn lịch sử của nơi này, người ta đào đất sét ở đây lên để làm gạch.
+>> **Từ khóa:**
+>> - making bricks = used it to make bricks
+>> **Vì sao:** **A sai:** du khách chỉ tưởng nhầm đó là vườn tư, thật ra cổng được mang từ nơi khác đến. **B sai:** có trồng trọt nhưng chỉ khoảng mười năm. **C đúng** vì làm gạch chiếm phần lớn thời gian.
+@@ 12. since last month, **visitors have been able to hire a boat and go out on the lake**
+>> 12. **Dịch câu hỏi:** Năm nay du khách lần đầu tiên được làm gì?
+>> **Dịch chỗ chứa đáp án:** Từ tháng trước, du khách đã có thể thuê thuyền ra hồ.
+>> **Từ khóa:**
+>> - for the first time this year = since last month
+>> **Vì sao:** **A đúng:** việc này mới có từ tháng trước. **B sai:** đi bộ có hướng dẫn đã có từ những ngày đầu. **C sai:** công viên xin mở đến 10 giờ tối nhưng hội đồng thành phố từ chối.
+@@ 13. **Where we really are short of people is** on weekday mornings, **when we have groups of schoolchildren visiting**
+>> 13. **Dịch câu hỏi:** Tình nguyện viên được cần nhất cho việc gì?
+>> **Dịch chỗ chứa đáp án:** Nơi chúng tôi thật sự thiếu người là các buổi sáng trong tuần, khi có những đoàn học sinh đến tham quan.
+>> **Từ khóa:**
+>> - most needed = really are short of people
+>> - school groups = groups of schoolchildren
+>> **Vì sao:** **A sai:** đội làm vườn đã đủ, còn có danh sách chờ. **C sai:** các chuyến tham quan luôn do nhân viên dẫn. Chỗ thiếu người là giúp các đoàn học sinh, tức **B**.
+@@ 14. **nobody can begin work until they've been to one of our training days**
+>> 14. **Dịch câu hỏi:** Trước khi bắt đầu làm việc, tình nguyện viên phải làm gì?
+>> **Dịch chỗ chứa đáp án:** Không ai được bắt đầu làm việc nếu chưa dự một trong các ngày tập huấn.
+>> **Từ khóa:**
+>> - must attend = nobody can begin work until they've been to
+>> **Vì sao:** **A sai:** áo khoác và huy hiệu miễn phí. **C sai:** mẫu đơn trực tuyến mọi người đã điền xong. Việc còn phải làm là dự ngày tập huấn, tức **B**.
+
+@grid
+Label the map below.
+Choose the correct letter, **A–H**, for each place.
+---
+![Map of Whitfield Park. The main entrance is at the bottom. A crossroads lies north of it, a lake in the centre, and woods in the top right corner. Places are marked A to H.](map.svg){640}
+options: A-H
+? visitor centre => B
+? bicycle hire => C
+? herb garden => E
+? café => G
+? picnic area => F
+? bird hide => H
+@@ 15. The one on the left is the old gatehouse, and that's closed to the public. **The one on the right is the visitor centre.**
+>> 15. **Dịch câu hỏi:** Trung tâm du khách nằm ở đâu trên bản đồ?
+>> **Dịch chỗ chứa đáp án:** Tòa bên trái là nhà gác cổng cũ, không mở cho công chúng. Tòa bên phải là trung tâm du khách.
+>> **Vì sao:** Đi vào từ cổng chính sẽ thấy hai tòa nhà. Tòa bên trái (A) đã đóng cửa. Trung tâm du khách ở **bên phải**, là chữ **B**.
+@@ 16. If you **turn left there, and follow that path right to the end**, you'll come to the bicycle hire shop
+>> 16. **Dịch câu hỏi:** Nơi thuê xe đạp nằm ở đâu?
+>> **Dịch chỗ chứa đáp án:** Nếu rẽ trái ở ngã tư đó và đi đến hết đường, bạn sẽ tới cửa hàng cho thuê xe đạp.
+>> **Từ khóa:**
+>> - bicycle hire = bicycle hire shop
+>> **Vì sao:** Từ ngã tư, rẽ **trái** và đi **đến cuối đường** là chữ **C**. Ở đây "right to the end" nghĩa là "đến tận cuối", không phải rẽ phải.
+@@ 17. If you go the other way at the crossroads, that's **to the right, and walk to the very end of the path**, you'll find the herb garden
+>> 17. **Dịch câu hỏi:** Vườn thảo mộc nằm ở đâu?
+>> **Dịch chỗ chứa đáp án:** Nếu ở ngã tư bạn đi hướng ngược lại, tức bên phải, và đi đến tận cuối đường, bạn sẽ thấy vườn thảo mộc.
+>> **Vì sao:** "The other way" là hướng ngược với nơi thuê xe đạp, tức rẽ **phải**. Đi đến cuối đường là chữ **E**.
+@@ 18. take the path round to the left. **The café is on the western side of the lake**
+>> 18. **Dịch câu hỏi:** Quán cà phê nằm ở đâu?
+>> **Dịch chỗ chứa đáp án:** Đi theo lối vòng sang trái. Quán cà phê ở phía tây của hồ.
+>> **Vì sao:** Nhiều người nghĩ quán ở gần cổng, nhưng quán nằm cạnh hồ. Phía **tây** là bên **trái** bản đồ, ứng với chữ **G**.
+@@ 19. That's **on the far side of the lake, on the north bank**
+>> 19. **Dịch câu hỏi:** Khu dã ngoại nằm ở đâu?
+>> **Dịch chỗ chứa đáp án:** Khu đó ở phía bên kia hồ, trên bờ bắc.
+>> **Vì sao:** Đứng ở ngã tư nhìn thẳng qua mặt nước là thấy. Bờ **bắc** là phía trên của hồ, ứng với chữ **F**.
+@@ 20. carry on along the path towards the top corner of the park. The hide is there, **right at the edge of the woods**
+>> 20. **Dịch câu hỏi:** Chòi ngắm chim nằm ở đâu?
+>> **Dịch chỗ chứa đáp án:** Đi tiếp theo lối đó về phía góc trên của công viên. Chòi ở ngay đó, sát bìa rừng.
+>> **Vì sao:** Đi vòng **bên phải** hồ, qua cây cầu nhỏ rồi lên **góc trên**, sát rừng cây. Đó là chữ **H**.
+
+=== LISTENING 3 ===
+@multi
+Choose **TWO** letters, **A–E**.
+---
+? Which **TWO** results of the survey surprised the students?
+*A. the amount of food wasted at breakfast
+B. the number of people who refused to be interviewed
+C. the total cost of the wasted food
+*D. the type of food that was left most often
+E. the difference between men and women
+@@ 21. What I hadn't seen coming was breakfast. … **nearly a third of all the waste came from breakfast**
+>> 21. **Dịch câu hỏi:** HAI kết quả khảo sát nào làm các sinh viên ngạc nhiên? (đáp án A)
+>> **Dịch chỗ chứa đáp án:** Điều tôi không ngờ tới là bữa sáng. Gần một phần ba lượng đồ ăn bỏ đi là từ bữa sáng.
+>> **Từ khóa:**
+>> - surprised = hadn't seen coming, I couldn't believe that
+>> - food wasted at breakfast = waste came from breakfast
+>> **Vì sao:** Priya tưởng bữa tối lãng phí nhất, Tom nói "I couldn't believe that, either". Cả hai đều bất ngờ về lượng đồ ăn bỏ phí ở bữa sáng, nên chọn **A**.
+@@ 22. I was sure it would be vegetables. … **it turned out to be bread and rice. That really made me think again.**
+>> 22. **Dịch câu hỏi:** HAI kết quả khảo sát nào làm các sinh viên ngạc nhiên? (đáp án D)
+>> **Dịch chỗ chứa đáp án:** Tôi cứ chắc chắn đó là rau. Hóa ra lại là bánh mì và cơm. Điều đó làm tôi phải nghĩ lại.
+>> **Từ khóa:**
+>> - the type of food left most often = what people actually leave on their plates
+>> **Vì sao:** Cả hai đoán là rau nhưng kết quả là bánh mì và cơm, nên chọn **D**. Các ý khác đều **đúng như dự đoán**: B "just as we expected", C "I expected the total cost to be high", E nam nữ như nhau, giống các nghiên cứu khác.
+
+@mcq
+Choose the correct letter, **A**, **B** or **C**.
+---
+? Why did the students weigh the waste themselves?
+*A. The canteen's own records were not complete.
+B. Their tutor recommended it.
+C. The kitchen staff refused to do it.
+? What was the problem with the photos?
+A. They were taken at the wrong time.
+B. Some people did not want to be in them.
+*C. They were not clear enough.
+? What do the students agree about using smaller plates?
+A. Students would dislike them.
+*B. The reason for the change must be explained.
+C. They would quickly save the canteen money.
+@@ 23. they'd only written down the figures for some days, and not for others. … **Half the numbers were missing**
+>> 23. **Dịch câu hỏi:** Vì sao các sinh viên tự cân lượng đồ ăn thừa?
+>> **Dịch chỗ chứa đáp án:** Họ chỉ ghi số liệu một số ngày, những ngày khác thì không. Một nửa con số bị thiếu.
+>> **Từ khóa:**
+>> - records were not complete = half the numbers were missing
+>> **Vì sao:** **A đúng:** sổ của căng tin thiếu số liệu nên không dùng được. **B sai:** thầy Howell còn cho rằng việc này quá mất thời gian. **C sai:** nhân viên bếp đã đề nghị làm giúp.
+@@ 24. **the light in there is so poor that you can't really tell what's on the plates**
+>> 24. **Dịch câu hỏi:** Những bức ảnh có vấn đề gì?
+>> **Dịch chỗ chứa đáp án:** Ánh sáng ở đó yếu đến mức không nhìn rõ trên đĩa có gì.
+>> **Từ khóa:**
+>> - not clear enough = can't really tell what's on the plates
+>> **Vì sao:** **A sai:** ảnh chụp đúng lúc ("at exactly the right moment"). **B sai:** không ai thấy phiền. Ảnh quá tối nên không rõ, tức **C**.
+@@ 25. They'd need to put up signs, to **explain why they were doing it**. … I agree. **If people don't know the reason, they'll just go back for more food.**
+>> 25. **Dịch câu hỏi:** Hai sinh viên cùng đồng ý điều gì về việc dùng đĩa nhỏ hơn?
+>> **Dịch chỗ chứa đáp án:** Họ cần đặt biển để giải thích vì sao làm vậy. Tôi đồng ý. Nếu không biết lý do, mọi người sẽ lại đi lấy thêm đồ ăn.
+>> **Từ khóa:**
+>> - the reason must be explained = explain why they were doing it
+>> **Vì sao:** Câu hỏi "agree" cần ý mà **cả hai** tán thành. **A** chỉ là kết quả ở một trường khác. **C sai:** ban đầu không tiết kiệm được vì đĩa mới không rẻ. Tom nói cần giải thích, Priya nói "I agree", nên là **B**.
+
+@match
+What comment do the students make about each part of their presentation?
+Choose **FIVE** answers from the box and drag them next to the questions.
+---
+A. It should be shorter.
+B. It should come at the end.
+C. It needs more recent figures.
+D. It will probably lead to questions.
+E. It should be presented by both students.
+F. It needs a clearer title.
+G. It is already finished.
+? introduction => A
+? background research => C
+? method => G
+? results => E
+? recommendations => D
+@@ 26. Four minutes? **That's far too long. Let's cut it down to one.**
+>> 26. **Dịch câu hỏi:** Nhận xét về phần mở đầu là gì?
+>> **Dịch chỗ chứa đáp án:** Bốn phút ư? Quá dài. Rút còn một phút thôi.
+>> **Từ khóa:**
+>> - should be shorter = far too long, cut it down
+>> **Vì sao:** Phần mở đầu dài gần bốn phút, Priya muốn rút còn một phút. Vậy là nó cần **ngắn hơn**, đáp án **A**.
+@@ 27. They're from twenty fourteen. … **that's really old. I'll look for some newer ones this evening.**
+>> 27. **Dịch câu hỏi:** Nhận xét về phần nghiên cứu nền là gì?
+>> **Dịch chỗ chứa đáp án:** Chúng từ năm 2014. Cũ thật đấy. Tối nay tôi sẽ tìm số liệu mới hơn.
+>> **Từ khóa:**
+>> - more recent figures = newer ones
+>> - figures = statistics
+>> **Vì sao:** Nguồn thì tốt nhưng số liệu thống kê đã cũ, cần **số liệu mới hơn**, đáp án **C**.
+@@ 28. we've checked all of it. … **There's nothing left to do on that one.**
+>> 28. **Dịch câu hỏi:** Nhận xét về phần phương pháp là gì?
+>> **Dịch chỗ chứa đáp án:** Chúng ta đã kiểm tra hết rồi. Phần đó không còn gì phải làm nữa.
+>> **Từ khóa:**
+>> - already finished = nothing left to do
+>> **Vì sao:** Sơ đồ có rồi, chữ có rồi, đã kiểm tra hết. Phần này **đã xong**, đáp án **G**.
+@@ 29. Why don't you explain the waste from the kitchen, and I'll explain the waste from the plates? … Good idea. **We'll share it.**
+>> 29. **Dịch câu hỏi:** Nhận xét về phần kết quả là gì?
+>> **Dịch chỗ chứa đáp án:** Sao bạn không trình bày phần đồ thừa ở bếp, còn tôi trình bày phần đồ thừa trên đĩa? Ý hay. Chúng ta sẽ chia nhau.
+>> **Từ khóa:**
+>> - presented by both students = we'll share it
+>> **Vì sao:** Lúc đầu Priya định làm một mình, sau đó cả hai chia đôi. Vậy là **cả hai cùng trình bày**, đáp án **E**.
+@@ 30. **somebody in the audience is going to want to argue about that** … We'd better think about what they might ask us, and prepare some answers
+>> 30. **Dịch câu hỏi:** Nhận xét về phần đề xuất là gì?
+>> **Dịch chỗ chứa đáp án:** Sẽ có người trong khán phòng muốn tranh luận về điều đó. Ta nên nghĩ trước xem họ có thể hỏi gì và chuẩn bị câu trả lời.
+>> **Từ khóa:**
+>> - lead to questions = what they might ask us
+>> **Vì sao:** Ý "ai bỏ thừa đồ ăn thì trả thêm tiền" dễ gây tranh cãi, nên họ chuẩn bị sẵn câu trả lời. Phần này **sẽ dẫn đến câu hỏi**, đáp án **D**.
+
+=== LISTENING 4 ===
+@gap
+Complete the notes below.
+Write **ONE WORD ONLY** for each answer.
+---
+# Bamboo as a building material
+
+## Introduction
+- Bamboo looks like a tree, but it is actually a type of [[grass]]
+- After it is cut, new stems grow from the [[roots / root]]
+
+## Advantages
+- It is ready to use after three to five years
+- The stems are hollow and light, which lowers the cost of [[transport / transportation]]
+- It bends, so bamboo buildings are suitable for places that have [[earthquakes / earthquake]]
+- In Hong Kong it is traditionally used for [[scaffolding]]
+
+## Problems
+- It contains starch, which attracts [[insects / insect]]
+  - Solution: the poles are placed in water that contains a type of [[salt]]
+- It is damaged by rain and sunlight
+  - Solution: raise the walls above the ground and build a wide [[roof]]
+- The stems are not all the same size
+  - Result: it is difficult to make strong [[joints / joint]]
+
+## The future
+- Engineered bamboo: thin strips are glued together to make [[boards / board]]
+@@ 31. people often think of it as a kind of tree. It isn't. **Bamboo is a grass**
+>> 31. **Dịch câu hỏi:** Tre trông như cây gỗ, nhưng thật ra là một loại gì?
+>> **Dịch chỗ chứa đáp án:** Người ta thường nghĩ tre là một loại cây gỗ. Không phải. Tre là một loại cỏ.
+>> **Từ khóa:**
+>> - actually = It isn't
+>> - a type of = is a
+>> **Vì sao:** Giảng viên sửa một hiểu lầm phổ biến: tre không phải "tree" mà là **grass** (cỏ).
+@@ 32. **you leave the roots in the ground, and new stems simply grow up from them**
+>> 32. **Dịch câu hỏi:** Sau khi chặt, thân mới mọc lên từ đâu?
+>> **Dịch chỗ chứa đáp án:** Bạn để rễ lại trong đất, và những thân mới cứ thế mọc lên từ đó.
+>> **Từ khóa:**
+>> - grow from = grow up from them
+>> **Vì sao:** "Them" thay cho "the roots". Vậy thân mới mọc lên từ **roots** (rễ).
+@@ 33. very light, and that means that **transport costs are much lower**
+>> 33. **Dịch câu hỏi:** Thân rỗng và nhẹ, nhờ đó giảm chi phí gì?
+>> **Dịch chỗ chứa đáp án:** Rất nhẹ, và điều đó nghĩa là chi phí vận chuyển thấp hơn nhiều.
+>> **Từ khóa:**
+>> - lowers the cost of transport = transport costs are much lower
+>> **Vì sao:** Nhẹ thì chở rẻ. Cụm "transport costs" trong bài được đổi thành "the cost of **transport**" trong câu hỏi.
+@@ 34. The third advantage is that bamboo bends. **In regions that have earthquakes, this is extremely important.**
+>> 34. **Dịch câu hỏi:** Tre uốn cong được, nên nhà tre hợp với những nơi hay có gì?
+>> **Dịch chỗ chứa đáp án:** Ưu điểm thứ ba là tre uốn cong được. Ở những vùng có động đất, điều này cực kỳ quan trọng.
+>> **Từ khóa:**
+>> - places that have = regions that have
+>> **Vì sao:** Nhà cứng có thể nứt và đổ, còn nhà tre lắc theo mặt đất rồi trở về vị trí cũ. Nơi cần điều đó là vùng có **earthquakes** (động đất).
+@@ 35. **bamboo has traditionally been used for scaffolding**, the frame that workers stand on
+>> 35. **Dịch câu hỏi:** Ở Hồng Kông, tre theo truyền thống được dùng làm gì?
+>> **Dịch chỗ chứa đáp án:** Theo truyền thống, tre được dùng làm giàn giáo, tức khung để công nhân đứng lên.
+>> **Từ khóa:**
+>> - traditionally used for = has traditionally been used for
+>> **Vì sao:** Từ này khó nhưng được giải nghĩa ngay sau đó: khung cho công nhân đứng khi xây nhà. Đó là **scaffolding** (giàn giáo).
+@@ 36. bamboo contains a lot of starch, which is a kind of sugar, and that **makes it attractive to insects**
+>> 36. **Dịch câu hỏi:** Tre chứa tinh bột, thứ thu hút loài gì?
+>> **Dịch chỗ chứa đáp án:** Tre chứa nhiều tinh bột, một dạng đường, và điều đó làm nó hấp dẫn côn trùng.
+>> **Từ khóa:**
+>> - attracts = makes it attractive to
+>> **Vì sao:** "Attract" (động từ) trong câu hỏi ứng với "attractive to" (tính từ) trong bài. Đáp án là **insects** (côn trùng).
+@@ 37. leave the poles for several days in **a bath of water that contains a mineral salt**
+>> 37. **Dịch câu hỏi:** Cách xử lý: ngâm thân tre trong nước có một loại gì?
+>> **Dịch chỗ chứa đáp án:** Ngâm thân tre vài ngày trong bể nước có chứa một loại muối khoáng.
+>> **Từ khóa:**
+>> - placed in water = in a bath of water
+>> - a type of salt = a mineral salt
+>> **Vì sao:** Nước ngâm chứa một loại muối khoáng. Chỗ trống chỉ cần một từ: **salt**.
+@@ 38. the walls should be lifted above the wet ground, and **the roof should be wide enough to keep off both the rain and the sun**
+>> 38. **Dịch câu hỏi:** Cách xử lý: nâng tường khỏi mặt đất và làm một … rộng.
+>> **Dịch chỗ chứa đáp án:** Tường nên được nâng khỏi mặt đất ẩm, và mái phải đủ rộng để che cả mưa lẫn nắng.
+>> **Từ khóa:**
+>> - raise the walls = walls should be lifted
+>> - wide = wide enough
+>> **Vì sao:** "Good boots and a good hat" là cách ví von: ủng là phần chân tường, mũ là phần mái. Đáp án là **roof** (mái nhà).
+@@ 39. As a result, **it's hard to make strong joints between them**
+>> 39. **Dịch câu hỏi:** Thân tre không đều nhau. Kết quả: khó làm được những … chắc chắn.
+>> **Dịch chỗ chứa đáp án:** Kết quả là khó làm được các mối nối chắc chắn giữa chúng.
+>> **Từ khóa:**
+>> - difficult = hard
+>> - not all the same size = every bamboo stem is different
+>> **Vì sao:** Mỗi thân to nhỏ khác nhau và không thẳng hẳn, nên khó ghép. Đáp án là **joints** (mối nối).
+@@ 40. The strips are dried, and then **glued together under pressure to form boards**
+>> 40. **Dịch câu hỏi:** Tre công nghiệp: các thanh mỏng được dán lại để làm ra gì?
+>> **Dịch chỗ chứa đáp án:** Các thanh tre được sấy khô, rồi dán lại dưới áp lực để tạo thành tấm ván.
+>> **Từ khóa:**
+>> - make = form
+>> - thin strips = long, thin strips
+>> **Vì sao:** Các thanh mỏng dán ép lại thành **boards** (tấm ván), dùng như gỗ thường để làm sàn, tường và cả cầu.
+
+=== PASSAGE 1 ===
+# The story of the umbrella
+
+Few everyday objects are as familiar as the umbrella, yet for most of its long history it had very little to do with rain. The earliest examples, which appear in the art of ancient Egypt and Assyria, were sunshades. In these societies pale skin suggested that a person did not have to work outdoors, and so shade was a sign of high rank. Carvings from Assyria show a servant holding a sunshade over the king, and it seems that nobody else in the kingdom was allowed to have one.
+
+It was in China that the idea of protection from rain was first taken seriously. Craftsmen there covered paper sunshades with wax and lacquer, a kind of varnish, so that water would run off the surface. The frames were made of bamboo or of wood from the mulberry tree, and the best ones could be folded. From China the waterproof umbrella spread to Korea and Japan, where it became an art form as well as a useful object.
+
+In ancient Greece and Rome, sunshades were carried mainly by women, and a man who used one risked being laughed at. This attitude lasted for a surprisingly long time. When the umbrella became fashionable again in Europe, from the sixteenth century onwards, it was still regarded as something for ladies. A gentleman who was caught in the rain was expected either to get wet or to call a carriage.
+
+The person who is usually given credit for changing this view in Britain is Jonas Hanway, a merchant and traveller who had seen umbrellas during his journeys abroad. From about 1750 he carried one through the streets of London for some thirty years. People stared at him and shouted insults. The strongest opposition came from the drivers of the city's horse-drawn coaches, who earned most of their money on wet days and saw the umbrella as a threat to their business. Some of them are said to have tried to run him over. Hanway did not give in, however, and by the time of his death in 1786 it was no longer unusual to see a man with an umbrella.
+
+These early umbrellas were far from practical. The ribs, the thin rods that support the cover, were made of whalebone or cane, and the cover was usually cotton or silk treated with oil. When it was wet, the whole thing was extremely heavy, and the ribs tended to crack if they were not dried with care. In 1852 an English manufacturer called Samuel Fox solved the problem with a frame that had light steel ribs. According to a popular story, he had a large stock of steel wire that had been intended for women's clothing, and he was looking for a way to use it up. Whether or not this is true, the new frame was strong, cheap and easy to produce in large numbers, and it made him a rich man.
+
+As prices fell, the umbrella became an ordinary possession, and specialist shops opened to serve every kind of customer. One of them, James Smith and Sons, was founded in London in 1830 and is still in business. Its Victorian shop front has become something of a tourist attraction.
+
+The next great step was taken in Germany. Hans Haupt, a mining engineer, had an injured leg and needed a walking stick. He found it annoying to have to carry a stick and a full-length umbrella at the same time, and so in the 1920s he designed an umbrella that could be made short enough to fit in a bag. The secret was a telescopic handle, with one section that slid inside another. His pocket umbrella was sold under the name Knirps, a German word for a small boy, and in some countries people still use this name for any folding umbrella.
+
+Since then inventors have continued to suggest improvements. Patent offices around the world receive so many applications for new types of umbrella that some have employees who deal with little else. There have been umbrellas that attach to the shoulders and leave the hands free, umbrellas that turn inside out so that the wet side is kept away from the user, and designs with an uneven shape that are intended to survive strong winds. Very few have been a commercial success. The problem may be that the ordinary umbrella is cheap and does its job reasonably well. The same low price also has a less attractive result. Huge numbers of umbrellas are thrown away every year, often after a single storm, and because each one combines metal, plastic and fabric, they are very difficult to recycle.
+
+=== QUESTIONS 1 ===
+@tfng
+Do the following statements agree with the information given in Reading Passage 1?
+Choose **TRUE** if the statement agrees with the information, **FALSE** if the statement contradicts the information, or **NOT GIVEN** if there is no information on this.
+---
+? The first umbrellas were made to keep people dry. => FALSE
+? In Assyria, ordinary people were able to own sunshades. => FALSE
+? Chinese umbrellas were more expensive than those made in Japan. => NOT GIVEN
+? Jonas Hanway had come across umbrellas in other countries. => TRUE
+? Coach drivers were afraid that umbrellas would reduce their income. => TRUE
+? James Smith and Sons sold umbrellas designed by Samuel Fox. => NOT GIVEN
+@@ 1. for most of its long history **it had very little to do with rain**. The earliest examples, which appear in the art of ancient Egypt and Assyria, **were sunshades**
+>> 1. **Dịch câu hỏi:** Những chiếc ô đầu tiên được làm ra để giữ cho người ta khỏi ướt.
+>> **Dịch chỗ chứa đáp án:** Trong phần lớn lịch sử lâu dài của mình, ô hầu như không liên quan gì đến mưa. Những chiếc đầu tiên, xuất hiện trong nghệ thuật Ai Cập và Assyria cổ đại, là dù che nắng.
+>> **Từ khóa:**
+>> - the first umbrellas = the earliest examples
+>> - keep people dry >< sunshades
+>> **Vì sao:** Câu hỏi nói ô đầu tiên dùng để **che mưa**. Bài đọc nói ngược lại: chúng là dù **che nắng**. Hai thông tin trái nhau nên là **FALSE**.
+@@ 2. **nobody else in the kingdom was allowed to have one**
+>> 2. **Dịch câu hỏi:** Ở Assyria, người dân thường có thể sở hữu dù che nắng.
+>> **Dịch chỗ chứa đáp án:** Dường như không ai khác trong vương quốc được phép có dù.
+>> **Từ khóa:**
+>> - ordinary people = nobody else in the kingdom
+>> - able to own >< not allowed to have
+>> **Vì sao:** Chỉ nhà vua được che dù, người khác **không được phép** có. Câu hỏi nói dân thường **có thể** sở hữu, trái với bài, nên là **FALSE**.
+@@ 3. **From China the waterproof umbrella spread to Korea and Japan**, where it became an art form as well as a useful object
+>> 3. **Dịch câu hỏi:** Ô của Trung Quốc đắt hơn ô làm ở Nhật Bản.
+>> **Dịch chỗ chứa đáp án:** Từ Trung Quốc, chiếc ô chống nước lan sang Hàn Quốc và Nhật Bản, nơi nó vừa là một loại hình nghệ thuật vừa là vật dụng hữu ích.
+>> **Vì sao:** Bài có nhắc cả Trung Quốc và Nhật Bản, nhưng chỉ nói ô **lan từ nước này sang nước kia**. Không có chỗ nào so sánh **giá**. Không có thông tin thì chọn **NOT GIVEN**, đừng tự suy đoán.
+@@ 4. a merchant and traveller who **had seen umbrellas during his journeys abroad**
+>> 4. **Dịch câu hỏi:** Jonas Hanway đã từng thấy ô ở các nước khác.
+>> **Dịch chỗ chứa đáp án:** Một thương nhân kiêm nhà du hành đã thấy những chiếc ô trong các chuyến đi nước ngoài.
+>> **Từ khóa:**
+>> - had come across = had seen
+>> - in other countries = during his journeys abroad
+>> **Vì sao:** Hai câu nói cùng một ý bằng từ khác nhau: "come across" là tình cờ gặp, "abroad" là ở nước ngoài. Vậy là **TRUE**.
+@@ 5. earned most of their money on wet days and **saw the umbrella as a threat to their business**
+>> 5. **Dịch câu hỏi:** Những người đánh xe ngựa sợ rằng ô sẽ làm giảm thu nhập của họ.
+>> **Dịch chỗ chứa đáp án:** Họ kiếm phần lớn tiền vào những ngày mưa và coi chiếc ô là mối đe dọa đối với việc làm ăn.
+>> **Từ khóa:**
+>> - coach drivers = the drivers of the city's horse-drawn coaches
+>> - reduce their income = a threat to their business
+>> **Vì sao:** Trời mưa thì khách mới đi xe. Nếu ai cũng có ô, họ mất khách, nên họ coi ô là mối đe dọa. Khớp với câu hỏi, nên là **TRUE**.
+@@ 6. One of them, **James Smith and Sons, was founded in London in 1830** and is still in business
+>> 6. **Dịch câu hỏi:** Cửa hàng James Smith and Sons bán ô do Samuel Fox thiết kế.
+>> **Dịch chỗ chứa đáp án:** Một trong số đó, James Smith and Sons, được thành lập ở London năm 1830 và đến nay vẫn hoạt động.
+>> **Vì sao:** Bài nhắc cả cửa hàng này và Samuel Fox, nhưng ở hai chỗ khác nhau. Không câu nào nói cửa hàng **bán ô của Fox**. Không khẳng định, cũng không phủ nhận, nên là **NOT GIVEN**.
+
+@gap
+Complete the notes below.
+Choose **ONE WORD ONLY** from the passage for each answer.
+---
+## The development of the modern umbrella
+
+**Before 1852**
+- Ribs were made of whalebone or cane
+- The cover was cotton or silk that had been treated with [[oil]]
+- When wet, the umbrella was very [[heavy]]
+
+**Samuel Fox**
+- Introduced ribs made of [[steel]]
+- He may have wanted to use up wire that was meant for making [[clothing]]
+
+**Hans Haupt**
+- Could not walk easily because of an injured [[leg]]
+- Invented an umbrella with a telescopic [[handle]]
+
+**Today**
+- Few new designs are successful
+- Umbrellas contain a mixture of materials, so it is hard to [[recycle]] them
+@@ 7. the cover was usually **cotton or silk treated with oil**
+>> 7. **Dịch câu hỏi:** Trước 1852: lớp vải che là cotton hoặc lụa đã được xử lý bằng gì?
+>> **Dịch chỗ chứa đáp án:** Lớp che thường là vải cotton hoặc lụa được tẩm dầu.
+>> **Từ khóa:**
+>> - had been treated with = treated with
+>> **Vì sao:** Chỗ trống đứng sau "treated with" nên cần một danh từ. Trong bài đó là **oil** (dầu).
+@@ 8. When it was wet, **the whole thing was extremely heavy**
+>> 8. **Dịch câu hỏi:** Khi bị ướt, chiếc ô rất như thế nào?
+>> **Dịch chỗ chứa đáp án:** Khi bị ướt, cả chiếc ô nặng vô cùng.
+>> **Từ khóa:**
+>> - very = extremely
+>> - the umbrella = the whole thing
+>> **Vì sao:** Sau "was very" cần một tính từ. "Extremely heavy" nghĩa là rất nặng, nên điền **heavy**.
+@@ 9. Samuel Fox solved the problem with **a frame that had light steel ribs**
+>> 9. **Dịch câu hỏi:** Samuel Fox giới thiệu nan ô làm bằng chất liệu gì?
+>> **Dịch chỗ chứa đáp án:** Samuel Fox giải quyết vấn đề bằng một bộ khung có nan thép nhẹ.
+>> **Từ khóa:**
+>> - introduced = solved the problem with
+>> - made of steel = steel ribs
+>> **Vì sao:** Trước đó nan làm bằng xương cá voi hoặc mây. Fox thay bằng **steel** (thép).
+@@ 10. he had a large stock of steel wire that **had been intended for women's clothing**, and he was looking for a way to use it up
+>> 10. **Dịch câu hỏi:** Có thể ông muốn dùng cho hết số dây thép vốn để làm gì?
+>> **Dịch chỗ chứa đáp án:** Ông có một lượng lớn dây thép vốn định dùng cho quần áo phụ nữ, và đang tìm cách dùng cho hết.
+>> **Từ khóa:**
+>> - was meant for = had been intended for
+>> - use up = use it up
+>> **Vì sao:** "Meant for" và "intended for" cùng nghĩa là "dự định dùng cho". Chỉ được điền một từ nên chọn **clothing**, không viết "women's clothing".
+@@ 11. Hans Haupt, a mining engineer, **had an injured leg** and needed a walking stick
+>> 11. **Dịch câu hỏi:** Hans Haupt đi lại khó khăn vì bị thương ở đâu?
+>> **Dịch chỗ chứa đáp án:** Hans Haupt, một kỹ sư mỏ, bị thương ở chân và phải dùng gậy.
+>> **Từ khóa:**
+>> - could not walk easily = needed a walking stick
+>> **Vì sao:** Tính từ "injured" có cả trong câu hỏi và trong bài. Danh từ đi sau nó là **leg** (chân).
+@@ 12. **The secret was a telescopic handle**, with one section that slid inside another
+>> 12. **Dịch câu hỏi:** Ông phát minh ra chiếc ô có … dạng ống lồng.
+>> **Dịch chỗ chứa đáp án:** Bí quyết là một chiếc cán dạng ống lồng, đoạn này trượt vào trong đoạn kia.
+>> **Từ khóa:**
+>> - telescopic = one section that slid inside another
+>> **Vì sao:** "Telescopic" là loại rút gọn được như ống nhòm. Thứ có tính chất đó là **handle** (cán ô).
+@@ 13. because each one combines metal, plastic and fabric, **they are very difficult to recycle**
+>> 13. **Dịch câu hỏi:** Ô có nhiều chất liệu trộn lẫn nên khó làm gì?
+>> **Dịch chỗ chứa đáp án:** Vì mỗi chiếc ô gồm cả kim loại, nhựa và vải nên chúng rất khó tái chế.
+>> **Từ khóa:**
+>> - a mixture of materials = combines metal, plastic and fabric
+>> - hard = difficult
+>> **Vì sao:** Sau "hard to" cần động từ nguyên mẫu. "Difficult to recycle" cho đáp án **recycle** (tái chế).
+
+=== PASSAGE 2 ===
+# Turning down the lights
+
+*Artificial light has transformed our nights, but its effects on wildlife and on people are only now becoming clear.*
+
+[A] For almost the whole of human history, nightfall meant darkness. Today, more than eight out of ten people live under a sky that is brightened by artificial light, and in the largest cities it never gets darker than twilight. Many children grow up without ever seeing the Milky Way. The change has been so gradual that it has attracted far less attention than the pollution of air or water. Yet satellite measurements suggest that the area of the Earth's surface that is lit at night continues to grow every year, and that the areas already lit are becoming brighter.
+
+[B] Astronomers were the first to complain. By the middle of the twentieth century, the glow from growing towns was making it difficult to study faint stars, and new observatories had to be built on remote mountains or in deserts. For a long time it was assumed that they were the only ones with a reason to worry. "People saw it as a problem for a few specialists," says Marta Oliveira, who studies the history of science. "Nobody was going to turn off a street lamp so that somebody else could look at a distant galaxy."
+
+[C] That view began to change when biologists started to look at what happens around the lamps themselves. Insects that fly at night are drawn to bright lights, where they circle until they are exhausted or are eaten. Every one that dies at a lamp is one that does not visit a flower or feed a bird. According to the ecologist Daniel Roth, this may be one of the overlooked reasons why insect numbers are falling. "We have spent decades discussing farm chemicals and the loss of meadows, and rightly so," he says. "But we have hardly asked what it means to light up the places that are left."
+
+[D] Larger animals are affected too. Young sea turtles, which hatch on beaches at night, find the ocean by moving towards the brightest horizon. In nature this is the sea, which reflects the moon and stars. On a developed coast it may be a hotel or a road, and the turtles crawl inland and die. Birds that migrate after dark can be confused by brightly lit buildings, and thousands are killed when they crash into the glass. In each case an ability that worked perfectly for millions of years has suddenly become a danger.
+
+[E] Humans are not as different as we might like to think. Our bodies produce a hormone called melatonin in the evening, which prepares us for sleep, and light holds back its production. The blue-white light of many modern lamps and screens has a particularly strong effect. Hannah Lindqvist, a sleep researcher, warns against drawing conclusions too quickly. "We can show in the laboratory that light in the evening delays sleep," she says. "What we can't yet say is how much harm is done by the street lamp outside your bedroom, compared with the telephone in your hand." She would like to see studies that follow large numbers of people for many years.
+
+[F] The encouraging news is that, unlike most kinds of pollution, this one disappears as soon as its source is switched off. Nor does a solution require us to sit in the dark. Lamps can be fitted with covers that direct the light down to the pavement, where it is needed, instead of up into the sky. Warmer colours can be chosen, and sensors can dim the lights when nobody is about. Flagstaff in Arizona, which has had rules on lighting since 1958, became the first International Dark Sky City in 2001, and it has shown that a town can protect the night and still be a safe and pleasant place to live. Many communities have since followed its example, and some have found that visitors will travel a long way, and pay for a hotel room, for the chance to see the stars. Oliveira finds this amusing. "For a century, towns put up lights to attract people," she says. "Now they can do it by turning them off."
+
+=== QUESTIONS 2 ===
+@headings
+Reading Passage 2 has six paragraphs, **A–F**.
+Choose the correct heading for each paragraph and drag it into the gap above the paragraph.
+---
+i. Natural skills that no longer help
+ii. Simple changes that bring results
+iii. A problem that has grown without being noticed
+iv. The high cost of lighting a city
+v. More evidence needed on human health
+vi. A cause of decline that has received little attention
+vii. Why street lamps were first introduced
+viii. A concern for just one group of experts
+ix. Disagreement about the safety of dark streets
+? Paragraph A => iii
+? Paragraph B => viii
+? Paragraph C => vi
+? Paragraph D => i
+? Paragraph E => v
+? Paragraph F => ii
+@@ 14. **The change has been so gradual that it has attracted far less attention** than the pollution of air or water
+>> 14. **Dịch câu hỏi:** Chọn tiêu đề cho đoạn A.
+>> **Dịch chỗ chứa đáp án:** Sự thay đổi diễn ra từ từ đến mức nó ít được chú ý hơn nhiều so với ô nhiễm không khí hay nước.
+>> **Từ khóa:**
+>> - a problem that has grown = continued to grow every year
+>> - without being noticed = attracted far less attention
+>> **Vì sao:** Cả đoạn nói ánh sáng ban đêm **tăng dần** mà ít ai để ý. Khớp với tiêu đề **iii: một vấn đề lớn dần mà không ai nhận ra**.
+@@ 15. it was assumed that they were **the only ones with a reason to worry**. "People saw it as **a problem for a few specialists**
+>> 15. **Dịch câu hỏi:** Chọn tiêu đề cho đoạn B.
+>> **Dịch chỗ chứa đáp án:** Người ta cho rằng chỉ họ mới có lý do để lo. "Mọi người xem đó là vấn đề của vài chuyên gia."
+>> **Từ khóa:**
+>> - just one group of experts = a few specialists, astronomers
+>> - a concern = a reason to worry
+>> **Vì sao:** Đoạn B kể rằng ban đầu chỉ **các nhà thiên văn** than phiền và công chúng coi đó là chuyện riêng của họ. Khớp với **viii: mối lo của chỉ một nhóm chuyên gia**.
+@@ 16. this may be **one of the overlooked reasons why insect numbers are falling**
+>> 16. **Dịch câu hỏi:** Chọn tiêu đề cho đoạn C.
+>> **Dịch chỗ chứa đáp án:** Đây có thể là một trong những nguyên nhân bị bỏ qua khiến số lượng côn trùng giảm.
+>> **Từ khóa:**
+>> - a cause of decline = reasons why insect numbers are falling
+>> - little attention = overlooked
+>> **Vì sao:** "Overlooked" nghĩa là bị bỏ sót. Đoạn C nói đèn là nguyên nhân làm giảm côn trùng mà ít ai nhắc đến, nên là **vi**. Tiêu đề iii nói về cả vấn đề chung, không riêng một nguyên nhân.
+@@ 17. In each case **an ability that worked perfectly for millions of years has suddenly become a danger**
+>> 17. **Dịch câu hỏi:** Chọn tiêu đề cho đoạn D.
+>> **Dịch chỗ chứa đáp án:** Trong mỗi trường hợp, một khả năng hoạt động hoàn hảo suốt hàng triệu năm bỗng trở thành mối nguy.
+>> **Từ khóa:**
+>> - natural skills = an ability
+>> - no longer help = has suddenly become a danger
+>> **Vì sao:** Rùa con và chim di cư có bản năng tìm đường, nhưng ánh đèn làm bản năng đó **phản tác dụng**. Câu cuối tóm ý cả đoạn, khớp với **i**.
+@@ 18. **warns against drawing conclusions too quickly** … **She would like to see studies that follow large numbers of people for many years.**
+>> 18. **Dịch câu hỏi:** Chọn tiêu đề cho đoạn E.
+>> **Dịch chỗ chứa đáp án:** Bà cảnh báo không nên vội kết luận. Bà muốn có những nghiên cứu theo dõi nhiều người trong nhiều năm.
+>> **Từ khóa:**
+>> - more evidence needed = would like to see studies
+>> - human health = sleep, humans
+>> **Vì sao:** Đoạn E chuyển sang con người và giấc ngủ, đồng thời nhấn mạnh là **chưa đủ bằng chứng**. Khớp với **v: cần thêm bằng chứng về sức khỏe con người**.
+@@ 19. **Lamps can be fitted with covers** … Warmer colours can be chosen, and sensors can dim the lights … **it has shown that a town can protect the night and still be a safe and pleasant place to live**
+>> 19. **Dịch câu hỏi:** Chọn tiêu đề cho đoạn F.
+>> **Dịch chỗ chứa đáp án:** Có thể lắp chụp cho đèn. Có thể chọn màu ấm hơn, và cảm biến có thể làm dịu đèn. Nơi này đã cho thấy một thị trấn có thể giữ gìn bóng đêm mà vẫn an toàn, dễ chịu.
+>> **Từ khóa:**
+>> - simple changes = covers, warmer colours, sensors
+>> - bring results = it has shown that…
+>> **Vì sao:** Đoạn F đưa ra các cách làm **đơn giản** và ví dụ Flagstaff cho thấy chúng **có hiệu quả**, nên là **ii**. Bẫy là ix: bài có chữ "safe" nhưng không nói đến tranh cãi nào.
+
+@grid
+Look at the following statements and the list of people below.
+Match each statement with the correct person, **A**, **B** or **C**.
+**NB** You may use any letter more than once.
+---
+A. Marta Oliveira
+B. Daniel Roth
+C. Hannah Lindqvist
+? It is not yet possible to compare the harm caused by different sources of light. => C
+? In the past, the public did not think that the problem concerned them. => A
+? Research has concentrated on some causes of a problem and ignored another. => B
+? A method of attracting people has now been reversed. => A
+@@ 20. **What we can't yet say is how much harm is done by the street lamp** outside your bedroom, **compared with the telephone in your hand.**
+>> 20. **Dịch câu hỏi:** Hiện chưa thể so sánh tác hại do các nguồn sáng khác nhau gây ra.
+>> **Dịch chỗ chứa đáp án:** Điều chúng tôi chưa thể nói là đèn đường ngoài phòng ngủ gây hại đến đâu so với chiếc điện thoại trên tay bạn.
+>> **Từ khóa:**
+>> - not yet possible = can't yet say
+>> - compare = compared with
+>> - different sources of light = street lamp, telephone
+>> **Vì sao:** Hai nguồn sáng là đèn đường và điện thoại. Người nói "chưa thể so sánh" là **Hannah Lindqvist**, đáp án **C**.
+@@ 21. "**People saw it as a problem for a few specialists**," says Marta Oliveira
+>> 21. **Dịch câu hỏi:** Trước đây, công chúng không nghĩ vấn đề này liên quan đến họ.
+>> **Dịch chỗ chứa đáp án:** "Mọi người xem đó là vấn đề của vài chuyên gia," Marta Oliveira nói.
+>> **Từ khóa:**
+>> - the public = people
+>> - did not concern them = a problem for a few specialists
+>> **Vì sao:** Coi đó là chuyện của vài chuyên gia nghĩa là **không phải chuyện của mình**. Người nói là **Marta Oliveira**, đáp án **A**.
+@@ 22. "**We have spent decades discussing farm chemicals and the loss of meadows**, and rightly so," he says. "But **we have hardly asked what it means to light up the places that are left.**"
+>> 22. **Dịch câu hỏi:** Nghiên cứu tập trung vào một số nguyên nhân và bỏ qua một nguyên nhân khác.
+>> **Dịch chỗ chứa đáp án:** "Chúng ta đã bỏ hàng chục năm bàn về hóa chất nông nghiệp và việc mất đồng cỏ, điều đó đúng thôi. Nhưng chúng ta hầu như chưa hỏi việc chiếu sáng những nơi còn lại có ý nghĩa gì."
+>> **Từ khóa:**
+>> - concentrated on = spent decades discussing
+>> - ignored = have hardly asked
+>> **Vì sao:** Các nguyên nhân được bàn nhiều là hóa chất và mất đồng cỏ. Nguyên nhân bị bỏ quên là **ánh sáng**. Người nói là **Daniel Roth**, đáp án **B**.
+@@ 23. "**For a century, towns put up lights to attract people**," she says. "**Now they can do it by turning them off.**"
+>> 23. **Dịch câu hỏi:** Một cách thu hút mọi người nay đã bị đảo ngược.
+>> **Dịch chỗ chứa đáp án:** "Suốt một thế kỷ, các thị trấn lắp đèn để thu hút mọi người. Giờ họ có thể làm vậy bằng cách tắt đèn đi."
+>> **Từ khóa:**
+>> - reversed = by turning them off
+>> **Vì sao:** Trước đây **bật** đèn để hút khách, nay **tắt** đèn để khách đến ngắm sao. Người nói là **Oliveira**, đáp án **A**. Nhớ rằng một chữ cái có thể dùng nhiều lần.
+
+@gap
+Complete the sentences below.
+Choose **ONE WORD ONLY** from the passage for each answer.
+---
+Newly hatched turtles head for the brightest part of the [[horizon]].
+
+The production of [[melatonin]] in the body is reduced by light in the evening.
+
+Street lamps can have [[covers]] that stop light from shining upwards.
+@@ 24. find the ocean by **moving towards the brightest horizon**
+>> 24. **Dịch câu hỏi:** Rùa mới nở hướng về phần sáng nhất của thứ gì?
+>> **Dịch chỗ chứa đáp án:** Chúng tìm ra biển bằng cách bò về phía chân trời sáng nhất.
+>> **Từ khóa:**
+>> - newly hatched turtles = young sea turtles, which hatch
+>> - head for = moving towards
+>> **Vì sao:** "Head for" nghĩa là đi về phía. Danh từ đi với "brightest" trong bài là **horizon** (đường chân trời).
+@@ 25. Our bodies produce **a hormone called melatonin** in the evening, which prepares us for sleep, and **light holds back its production**
+>> 25. **Dịch câu hỏi:** Ánh sáng buổi tối làm cơ thể giảm sản xuất chất gì?
+>> **Dịch chỗ chứa đáp án:** Buổi tối cơ thể tạo ra một loại hormone tên là melatonin, giúp ta sẵn sàng đi ngủ, và ánh sáng kìm hãm việc sản xuất đó.
+>> **Từ khóa:**
+>> - is reduced by = holds back
+>> - production = produce
+>> **Vì sao:** "Its production" là việc sản xuất **melatonin**. Chép đúng chính tả từ trong bài.
+@@ 26. **Lamps can be fitted with covers** that direct the light down to the pavement, where it is needed, instead of up into the sky
+>> 26. **Dịch câu hỏi:** Đèn đường có thể có … để ánh sáng không hắt lên trên.
+>> **Dịch chỗ chứa đáp án:** Có thể lắp chụp cho đèn để hướng ánh sáng xuống vỉa hè, nơi cần đến nó, thay vì hắt lên trời.
+>> **Từ khóa:**
+>> - street lamps = lamps
+>> - stop light from shining upwards = direct the light down … instead of up into the sky
+>> **Vì sao:** Thứ gắn vào đèn để hướng sáng xuống là **covers** (chụp đèn). Bài dùng số nhiều nên phải viết có "s".
+
+=== PASSAGE 3 ===
+# In defence of boredom
+
+Boredom has a poor reputation. Parents apologise for it, employers fear it, and a whole industry exists to make sure that we never have to experience it. Anyone who has watched the passengers in a station waiting room will know how short the gap has become between the first hint of an empty moment and the hand reaching for the telephone. It is worth asking what we lose when that gap closes altogether.
+
+Psychologists usually describe boredom as the uncomfortable feeling of wanting to do something satisfying but being unable to. The important word here is *wanting*. A person who is simply relaxed has no wish to be anywhere else, and a person who feels no interest in anything at all is suffering from something more serious. The bored person, by contrast, is full of energy that has nowhere to go. Seen in this way, boredom is less like tiredness than like hunger. It is a signal that something is missing, and its purpose is to make us go and look for it.
+
+What we do in response is another matter. In a well-known series of experiments, volunteers were asked to carry out a dull task, such as copying numbers from a telephone directory, before they were tested on their ability to think of unusual uses for a pair of plastic cups. They came up with more ideas than people who had started the test without the dull task, and those who had only read the numbers, which is even less demanding than copying them, did best of all. The likely explanation is that when the outside world offers nothing of interest, the mind turns inwards and begins to wander, and that a wandering mind makes connections that a busy one does not.
+
+It would be wrong to claim too much for these results. Thinking of things to do with a plastic cup is a long way from writing a symphony, and later attempts to repeat such experiments have produced mixed findings. Nor is boredom harmless. People who say that they are bored very often are more likely to eat badly, to gamble and to drive carelessly. In one remarkable study, participants who were left alone in an empty room for a quarter of an hour chose to give themselves small electric shocks rather than sit with their own thoughts. Such evidence is often quoted to show that boredom is a danger from which we need to be rescued.
+
+I draw a different conclusion. What these studies reveal is not that boredom is bad for us but that we are bad at it. Like any other uncomfortable feeling, it can be handled well or badly, and the ability to handle it has to be learned. This is why I am troubled by the way in which we now organise the lives of children. A child whose afternoons are filled with lessons, sports and supervised games may gain a great deal. What such a child is never required to do is to face an empty hour and decide how to fill it. The adults who have planned every minute have done so out of love, but they have also done the most interesting part of the work.
+
+The telephone, of course, plays the same role for adults. It is sometimes argued that there is nothing new in this, and that earlier generations escaped from boredom with newspapers, novels or the radio. There is some truth in that. But a novel makes demands on its reader, and a newspaper comes to an end. The stream of short films and messages that we now carry in our pockets does neither. It does not satisfy the hunger that I described earlier. It merely takes away the appetite, as sweets do before a meal, and there is some evidence that people who move quickly from one short film to the next in order to avoid boredom end up feeling more bored, not less.
+
+None of this means that we should set out to be bored, still less that dull work or dull lessons are good for people because they are dull. A worker who repeats the same action for eight hours is not being given the gift of free time, since the task takes up just enough attention to prevent the mind from wandering anywhere useful. The kind of boredom that is worth defending is the kind that comes with freedom: the long train journey, the wet Sunday, the queue. We cannot make such moments productive by planning them, for a planned moment is no longer empty. All we can do is to notice when one arrives, and to leave it alone for a while before we fill it.
+
+=== QUESTIONS 3 ===
+@mcq
+Choose the correct letter, **A**, **B**, **C** or **D**.
+---
+? What is the writer's main point in the first paragraph?
+A. People in public places have become less friendly.
+*B. We now avoid boredom almost immediately.
+C. Employers should worry less about boredom.
+D. Entertainment companies are too powerful.
+? The writer compares boredom to hunger in order to show that it
+A. is felt more strongly by some people than others.
+B. makes people weak and tired.
+*C. encourages people to search for something.
+D. is a normal part of growing up.
+? What does the writer say about the experiments with plastic cups?
+*A. The least demanding task led to the best results.
+B. The volunteers did not understand the purpose of the test.
+C. Copying numbers improved people's memory.
+D. People had fewer ideas after doing a dull task.
+? The writer mentions the study with electric shocks as an example of
+A. research that was not carried out properly.
+B. the harm that can be done by scientists.
+*C. evidence that others use to argue against boredom.
+D. the effect of loneliness on health.
+? What does the writer say about the parents of busy children?
+A. They care too much about success at school.
+B. They would like to have more free time themselves.
+C. They do not realise how expensive activities are.
+*D. They mean well but remove a useful challenge.
+@@ 27. **how short the gap has become** between the first hint of an empty moment and the hand reaching for the telephone
+>> 27. **Dịch câu hỏi:** Ý chính của tác giả ở đoạn đầu là gì?
+>> **Dịch chỗ chứa đáp án:** Khoảng cách giữa giây phút trống trải đầu tiên và lúc bàn tay với lấy điện thoại đã trở nên ngắn thế nào.
+>> **Từ khóa:**
+>> - avoid boredom almost immediately = how short the gap has become
+>> **Vì sao:** Vừa rảnh là người ta với lấy điện thoại, tức **tránh buồn chán gần như ngay lập tức**: đáp án **B**. **A:** phòng chờ chỉ là ví dụ, không nói ai kém thân thiện. **C:** bài chỉ nói chủ lao động sợ sự buồn chán. **D:** ngành giải trí được nhắc nhưng không bị chê là quá quyền lực.
+@@ 28. It is a signal that something is missing, and **its purpose is to make us go and look for it**
+>> 28. **Dịch câu hỏi:** Tác giả so sánh sự buồn chán với cơn đói để cho thấy nó…
+>> **Dịch chỗ chứa đáp án:** Đó là tín hiệu cho thấy đang thiếu một thứ gì đó, và mục đích của nó là khiến ta đi tìm thứ đó.
+>> **Từ khóa:**
+>> - encourages people to = make us
+>> - search for = look for
+>> **Vì sao:** Đói thì đi tìm đồ ăn, chán thì đi tìm việc để làm. Điểm chung là **thôi thúc ta đi tìm**: đáp án **C**. **B sai** vì tác giả nói buồn chán **ít giống** mệt mỏi. A và D không được nhắc tới.
+@@ 29. those who had only read the numbers, which is **even less demanding** than copying them, **did best of all**
+>> 29. **Dịch câu hỏi:** Tác giả nói gì về các thí nghiệm với cốc nhựa?
+>> **Dịch chỗ chứa đáp án:** Những người chỉ đọc các con số, việc còn nhẹ hơn cả chép lại chúng, đạt kết quả tốt nhất.
+>> **Từ khóa:**
+>> - the least demanding task = even less demanding
+>> - the best results = did best of all
+>> **Vì sao:** Việc nhàm chán và nhẹ nhất (đọc số) cho kết quả **tốt nhất**: đáp án **A**. **D** nói ngược: sau việc nhàm chán họ có **nhiều** ý tưởng hơn. **C** nhắc trí nhớ, bài không nói. **B** cũng không có trong bài.
+@@ 30. **Such evidence is often quoted to show that boredom is a danger** from which we need to be rescued
+>> 30. **Dịch câu hỏi:** Tác giả nhắc đến nghiên cứu sốc điện làm ví dụ cho điều gì?
+>> **Dịch chỗ chứa đáp án:** Những bằng chứng như vậy thường được trích ra để chứng minh buồn chán là mối nguy mà ta cần được cứu khỏi.
+>> **Từ khóa:**
+>> - others use = is often quoted
+>> - argue against boredom = show that boredom is a danger
+>> **Vì sao:** Đây là bằng chứng **người khác** dùng để chê sự buồn chán: đáp án **C**. Ngay đoạn sau tác giả viết "I draw a different conclusion", tức là không đồng ý với họ. Bài không chê nghiên cứu sai (A), cũng không nói về cô đơn (D).
+@@ 31. The adults who have planned every minute **have done so out of love, but they have also done the most interesting part of the work**
+>> 31. **Dịch câu hỏi:** Tác giả nói gì về cha mẹ của những đứa trẻ bận rộn?
+>> **Dịch chỗ chứa đáp án:** Người lớn lên kế hoạch từng phút là vì yêu thương, nhưng họ cũng đã làm mất phần thú vị nhất của công việc ấy.
+>> **Từ khóa:**
+>> - mean well = out of love
+>> - remove a useful challenge = have done the most interesting part of the work
+>> **Vì sao:** "Out of love" cho thấy họ **có ý tốt**. "Làm thay phần thú vị nhất" nghĩa là **lấy mất thử thách** tự nghĩ ra việc để chơi. Đáp án **D**. A, B, C không được nhắc tới.
+
+@ynng
+Do the following statements agree with the views of the writer in Reading Passage 3?
+Choose **YES** if the statement agrees with the views of the writer, **NO** if the statement contradicts the views of the writer, or **NOT GIVEN** if it is impossible to say what the writer thinks about this.
+---
+? Being bored is the same as having no interest in anything. => NO
+? The results of the plastic cup experiments should be treated with caution. => YES
+? Dealing with boredom is a skill that people need to learn. => YES
+? Children should be allowed to choose which sports they do. => NOT GIVEN
+? Reading a novel and watching short films are equally good ways to deal with boredom. => NO
+@@ 32. a person who feels no interest in anything at all is suffering from **something more serious**. **The bored person, by contrast, is full of energy** that has nowhere to go
+>> 32. **Dịch câu hỏi:** Buồn chán cũng giống như không hứng thú với bất cứ điều gì.
+>> **Dịch chỗ chứa đáp án:** Người không hứng thú với bất cứ điều gì đang mắc phải thứ nghiêm trọng hơn. Người buồn chán thì ngược lại, tràn đầy năng lượng mà không biết dùng vào đâu.
+>> **Từ khóa:**
+>> - the same as >< by contrast
+>> **Vì sao:** "By contrast" (ngược lại) cho thấy đây là **hai trạng thái khác nhau**. Câu hỏi nói chúng giống nhau, trái ý tác giả, nên là **NO**.
+@@ 33. **It would be wrong to claim too much for these results.**
+>> 33. **Dịch câu hỏi:** Cần thận trọng với kết quả của các thí nghiệm cốc nhựa.
+>> **Dịch chỗ chứa đáp án:** Sẽ là sai nếu khẳng định quá nhiều từ những kết quả này.
+>> **Từ khóa:**
+>> - treated with caution = wrong to claim too much
+>> **Vì sao:** Tác giả nói đừng đề cao quá mức kết quả này, và các lần lặp lại cho kết quả lẫn lộn ("mixed findings"). Đó chính là lời khuyên **thận trọng**, nên là **YES**.
+@@ 34. it can be handled well or badly, and **the ability to handle it has to be learned**
+>> 34. **Dịch câu hỏi:** Đối phó với sự buồn chán là một kỹ năng cần phải học.
+>> **Dịch chỗ chứa đáp án:** Nó có thể được xử lý tốt hoặc tệ, và khả năng xử lý nó phải học mới có.
+>> **Từ khóa:**
+>> - dealing with = handle
+>> - a skill = the ability
+>> - need to learn = has to be learned
+>> **Vì sao:** Từng phần của câu hỏi đều khớp với bài, chỉ khác cách diễn đạt, nên là **YES**.
+@@ 35. A child whose afternoons are filled with **lessons, sports and supervised games** may gain a great deal
+>> 35. **Dịch câu hỏi:** Trẻ em nên được phép chọn môn thể thao mà chúng chơi.
+>> **Dịch chỗ chứa đáp án:** Đứa trẻ có những buổi chiều kín lịch học, thể thao và trò chơi có người giám sát có thể thu được nhiều điều.
+>> **Vì sao:** Thể thao chỉ được nhắc như một thứ lấp đầy thời gian của trẻ. Tác giả **không nói ai nên chọn môn thể thao**, nên là **NOT GIVEN**.
+@@ 36. **a novel makes demands on its reader**, and a newspaper comes to an end. **The stream of short films** and messages that we now carry in our pockets **does neither**
+>> 36. **Dịch câu hỏi:** Đọc tiểu thuyết và xem phim ngắn là hai cách tốt ngang nhau để đối phó với buồn chán.
+>> **Dịch chỗ chứa đáp án:** Tiểu thuyết đòi hỏi người đọc phải cố gắng, và tờ báo thì có lúc hết. Dòng phim ngắn và tin nhắn trong túi ta thì không có cả hai điều đó.
+>> **Từ khóa:**
+>> - equally good >< does neither
+>> **Vì sao:** Tác giả đánh giá tiểu thuyết **cao hơn** phim ngắn. Phim ngắn còn có thể khiến người ta chán hơn. Câu hỏi nói "ngang nhau", trái ý tác giả, nên là **NO**.
+
+@bank
+Complete the summary using the list of words, **A–H**, below.
+Drag the correct word into each gap.
+---
+A. freedom
+B. planning
+C. attention
+D. sleep
+E. money
+F. appetite
+G. competition
+H. creativity
+===
+## The right kind of boredom
+
+The writer believes that modern entertainment does not satisfy us but only takes away our [[F]]. However, the writer does not claim that all boredom is valuable. Repetitive work, for example, needs enough [[C]] to stop the mind from wandering in a useful way. The best kind of boredom is connected with [[A]], as on a long journey or a rainy day. It cannot be created by [[B]]. We can only recognise such a moment and leave it empty for a time.
+@@ 37. **It merely takes away the appetite**, as sweets do before a meal
+>> 37. **Dịch câu hỏi:** Giải trí hiện đại không làm ta thỏa mãn mà chỉ lấy đi … của ta.
+>> **Dịch chỗ chứa đáp án:** Nó chỉ làm mất cảm giác thèm ăn, giống như ăn kẹo trước bữa cơm.
+>> **Từ khóa:**
+>> - only = merely
+>> - does not satisfy us = does not satisfy the hunger
+>> **Vì sao:** Tác giả ví phim ngắn như kẹo ăn trước bữa: không no nhưng làm mất ngon. Từ cần điền là **appetite**, chữ **F**.
+@@ 38. **the task takes up just enough attention to prevent the mind from wandering** anywhere useful
+>> 38. **Dịch câu hỏi:** Công việc lặp đi lặp lại cần vừa đủ … để ngăn tâm trí đi lang thang một cách có ích.
+>> **Dịch chỗ chứa đáp án:** Công việc chiếm vừa đủ sự chú ý để ngăn tâm trí đi lang thang đến nơi nào có ích.
+>> **Từ khóa:**
+>> - needs enough = takes up just enough
+>> - stop = prevent
+>> - repetitive work = repeats the same action
+>> **Vì sao:** Làm việc lặp lại vẫn phải để ý, nên đầu óc không thể tự do bay bổng. Từ cần điền là **attention**, chữ **C**.
+@@ 39. The kind of boredom that is worth defending is **the kind that comes with freedom**: the long train journey, the wet Sunday, the queue
+>> 39. **Dịch câu hỏi:** Loại buồn chán tốt nhất gắn với điều gì, như trong một chuyến đi dài hay ngày mưa?
+>> **Dịch chỗ chứa đáp án:** Loại buồn chán đáng bảo vệ là loại đi cùng với sự tự do: chuyến tàu dài, ngày Chủ nhật mưa, lúc xếp hàng.
+>> **Từ khóa:**
+>> - the best kind = the kind worth defending
+>> - connected with = comes with
+>> - a rainy day = the wet Sunday
+>> **Vì sao:** "Connected with" và "comes with" cùng nghĩa là "đi cùng với". Từ đứng sau trong bài là **freedom**, chữ **A**.
+@@ 40. **We cannot make such moments productive by planning them**, for a planned moment is no longer empty
+>> 40. **Dịch câu hỏi:** Không thể tạo ra loại buồn chán đó bằng cách nào?
+>> **Dịch chỗ chứa đáp án:** Ta không thể làm cho những khoảnh khắc ấy hữu ích bằng cách lên kế hoạch cho chúng, vì khoảnh khắc đã lên kế hoạch thì không còn trống nữa.
+>> **Từ khóa:**
+>> - cannot be created by = cannot make … by
+>> **Vì sao:** Sau "by" là cách làm. Trong bài là "by planning them", nên điền **planning**, chữ **B**.
+
+=== WRITING 1 ===
+You should spend about 20 minutes on this task.
+
+**The chart below shows the percentage of adults in one country who used four different sources of news every day in 2005, 2015 and 2025.**
+
+**Summarise the information by selecting and reporting the main features, and make comparisons where relevant.**
+
+Write at least 150 words.
+
+![Bar chart. Television: 72, 61 and 45 percent in 2005, 2015 and 2025. Newspapers: 54, 31 and 12. Radio: 38, 33 and 27. Websites and apps: 11, 42 and 76.](chart.svg){720}
+
+=== MODEL 1 ===
+The bar chart compares how many adults in one country followed the news every day through television, newspapers, radio, and websites and apps in 2005, 2015 and 2025.
+
+Overall, the three traditional sources all became less popular over the period, while the use of websites and apps rose dramatically. As a result, online news moved from being the least common source to the most common one.
+
+In 2005, television was the leading source of news, with 72% of adults using it daily, followed by newspapers at 54% and radio at 38%. Only 11% went online for news at that time.
+
+By 2015, the figure for websites and apps had almost quadrupled to 42%, overtaking both radio (33%) and newspapers (31%). Television had lost ground but still led with 61%.
+
+In the final year, websites and apps reached 76%, well ahead of television, which had fallen to 45%. The steepest decline was in newspapers, which were read by just 12% of adults. Radio was the most stable of the four, dropping by only 11 percentage points over the twenty years.
+
+=== WRITING 2 ===
+You should spend about 40 minutes on this task.
+
+Write about the following topic:
+
+**Some people think that children should learn how to manage money at school. Others believe that this is the responsibility of parents.**
+
+**Discuss both these views and give your own opinion.**
+
+Give reasons for your answer and include any relevant examples from your own knowledge or experience.
+
+Write at least 250 words.
+
+=== MODEL 2 ===
+Young people today have to make financial decisions earlier than previous generations did, and there is some debate about who should prepare them for this. While parents have an important part to play, I believe that schools should take the main responsibility.
+
+There are good reasons why many people see money as a family matter. Children learn a great deal by watching the adults around them, and a parent who saves for a holiday or compares prices in a supermarket is giving a practical lesson that no textbook can match. Parents can also decide when their child is ready for pocket money or a bank account. In addition, families have different values and incomes, and some would feel uncomfortable if a teacher told their children how to spend.
+
+On the other hand, leaving the subject entirely to parents is unfair to a large number of children. Not every adult understands interest rates or pensions, and those who are in debt themselves may be unable to give good advice, or too embarrassed to do so. Schools, by contrast, reach everyone. A few lessons on budgeting and borrowing could easily be included in mathematics, where they would also show students that the subject is useful in real life. A teenager who has calculated the true cost of a loan in class is less likely to sign an unwise contract at the age of eighteen.
+
+In my view, the two approaches support each other, but they are not equally reliable. Good habits may begin at home, yet only schools can guarantee that every child has the same basic knowledge. For this reason, I think that managing money should be a compulsory part of the curriculum, and that parents should be encouraged to give their children opportunities to practise what they have learned.
+
+In conclusion, although parents can set a valuable example, teaching children about money is too important to depend on the family they happen to be born into.
