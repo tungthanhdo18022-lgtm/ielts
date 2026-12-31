@@ -244,7 +244,8 @@
     return all;
   }
 
-  /* ---------- whole test as one text file ---------- */
+  /* ---------- whole test as one text file ----------
+     The site has no Writing section: WRITING and MODEL headings are known only so that their text is left out. */
   var HEAD = /^={3,}\s*(LISTENING|TRANSCRIPT|PASSAGE|QUESTIONS|WRITING|MODEL)\s*(\d+)\s*={3,}\s*$/i;
   function parseBundle(text) {
     var t = {}, buf = {}, key = 'HEAD';
@@ -265,7 +266,6 @@
     var i, c;
     if ((c = max(['LISTENING', 'TRANSCRIPT']))) { t.listening = { parts: [] }; for (i = 1; i <= c; i++) t.listening.parts.push({ content: get('LISTENING', i), transcript: get('TRANSCRIPT', i) }); }
     if ((c = max(['PASSAGE', 'QUESTIONS']))) { t.reading = { minutes: 60, parts: [] }; for (i = 1; i <= c; i++) t.reading.parts.push({ passage: get('PASSAGE', i), content: get('QUESTIONS', i) }); }
-    if ((c = max(['WRITING', 'MODEL']))) { t.writing = { minutes: 60, parts: [] }; for (i = 1; i <= c; i++) t.writing.parts.push({ prompt: get('WRITING', i), model: get('MODEL', i), minWords: i === 1 ? 150 : 250 }); }
     return t;
   }
 
@@ -274,7 +274,6 @@
     var put = function (name, i, s) { if (s && s.trim()) out.push('=== ' + name + ' ' + (i + 1) + ' ===', s.trim(), ''); };
     ((t.listening || {}).parts || []).forEach(function (p, i) { put('LISTENING', i, p.content); put('TRANSCRIPT', i, p.transcript); });
     ((t.reading || {}).parts || []).forEach(function (p, i) { put('PASSAGE', i, p.passage); put('QUESTIONS', i, p.content); });
-    ((t.writing || {}).parts || []).forEach(function (p, i) { put('WRITING', i, p.prompt); put('MODEL', i, p.model); });
     return out.join('\n');
   }
 

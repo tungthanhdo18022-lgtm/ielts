@@ -60,15 +60,6 @@
     bands = bands.filter(function (b) { return typeof b === 'number'; });
     return bands.length ? roundBand(bands.reduce(function (a, b) { return a + b; }, 0) / bands.length) : null;
   }
-  /* Task 2 counts twice as much as Task 1. */
-  function writingBand(marks) {
-    var avg = (marks || []).map(function (m) {
-      var v = (m || []).filter(function (x) { return typeof x === 'number'; });
-      return v.length === 4 ? v.reduce(function (a, b) { return a + b; }, 0) / 4 : null;
-    });
-    if (!avg.length || avg.some(function (x) { return x == null; })) return null;
-    return roundBand(avg.length === 2 ? (avg[0] + 2 * avg[1]) / 3 : avg.reduce(function (a, b) { return a + b; }, 0) / avg.length);
-  }
 
-  global.G = { norm: norm, expand: expand, correct: correct, gradeSection: gradeSection, band: band, overall: overall, roundBand: roundBand, writingBand: writingBand };
+  global.G = { norm: norm, expand: expand, correct: correct, gradeSection: gradeSection, band: band, overall: overall, roundBand: roundBand };
 })(typeof window === 'undefined' ? globalThis : window);

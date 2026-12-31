@@ -1,8 +1,8 @@
-/* The exam screen: Listening, Reading and Writing under exam or practice conditions, and the review of marked answers. */
+/* The exam screen: Listening and Reading under exam or practice conditions, and the review of marked answers. */
 (function (global) {
   'use strict';
   var h = U.h, CHECK_TIME = 120, NO_AUDIO_TIME = 32 * 60, OWN = '__own';
-  var NAMES = { listening: 'Listening', reading: 'Reading', writing: 'Writing' };
+  var NAMES = { listening: 'Listening', reading: 'Reading' };
 
   function audioFiles(test) {
     var s = test.listening || {}, out = [];
@@ -54,8 +54,7 @@
     function enter(s) {
       skill = s; warned = {};
       ['answers', 'flags', 'marks'].forEach(function (k) { if (!live[k][s]) live[k][s] = k === 'marks' ? [] : {}; });
-      if (s === 'writing') { parsed = test.writing.parts; qs = []; }
-      else { parsed = P.parseSection(test[s]); qs = P.questions(parsed); }
+      parsed = P.parseSection(test[s]); qs = P.questions(parsed);
       if (review) { results = {}; G.gradeSection(parsed, live.answers[s]).rows.forEach(function (r) { results[r.n] = r.ok; }); }
       cur = { part: Math.min(live.part || 0, parsed.length - 1), q: null };
       if (review) cur.part = 0;
@@ -133,12 +132,10 @@
         h('h1', 'IELTS ' + (test.kind === 'general' && skill !== 'listening' ? 'General Training ' : (skill === 'listening' ? '' : 'Academic ')) + NAMES[skill]),
         h('p.intro-time', h('b', 'Time: '), practice ? 'no limit in practice mode' : minutes),
         h('h2', 'Instructions'),
-        h('ul', skill === 'writing' ? [h('li', 'Answer ', h('b', parsed.length > 1 ? 'both' : 'the'), ' task' + (parsed.length > 1 ? 's' : '') + '.'), h('li', 'You can change your answers at any time during the test.')]
-          : [h('li', 'Answer ', h('b', 'all'), ' the questions.'), h('li', 'You can change your answers at any time during the test.')]),
+        h('ul', h('li', 'Answer ', h('b', 'all'), ' the questions.'), h('li', 'You can change your answers at any time during the test.')),
         h('h2', 'Information'),
-        h('ul', skill === 'writing' ? [parsed.length > 1 ? h('li', 'Task 2 counts twice as much as Task 1.') : null, h('li', practice ? 'Your answers are saved as you type.' : 'The test ends automatically when the time is up.')]
-          : [h('li', 'There are ' + total + ' questions in this section.'), h('li', 'Each question carries one mark.'), h('li', 'There is no penalty for a wrong answer.'),
-            listen && !practice ? h('li', 'You will hear each part ', h('b', 'once'), ' only.') : null, listen ? null : h('li', practice ? 'Your answers are saved as you work.' : 'The test ends automatically when the time is up.')]),
+        h('ul', h('li', 'There are ' + total + ' questions in this section.'), h('li', 'Each question carries one mark.'), h('li', 'There is no penalty for a wrong answer.'),
+            listen && !practice ? h('li', 'You will hear each part ', h('b', 'once'), ' only.') : null, listen ? null : h('li', practice ? 'Your answers are saved as you work.' : 'The test ends automatically when the time is up.')),
         listen ? h('div.soundcheck', h('h2', 'Test your sound'), h('p', 'Put on your headphones and play the sample sound. Adjust the volume until you can hear it clearly.'),
           h('button.btn', { type: 'button', onclick: function () { Sound.chime(prefs.volume); } }, U.icon('play'), 'Play sound'), status) : null,
         h('div.intro-go', startB));
@@ -177,7 +174,7 @@
     /* ---------- the running section ---------- */
     function run() {
       if (hl) { hl.destroy(); hl = null; }
-      ui = { withNotes: skill !== 'writing' }; panes = [];
+      ui = { withNotes: true }; panes = [];
       var strict = a.mode === 'exam' && !review;
       ui.time = h('button.ex-time', { type: 'button', title: 'Show or hide the exact time', onclick: function () { prefs.exact = !prefs.exact; Store.set('ielts.view', prefs); showTime(); } });
       ui.band = h('div.ex-band'); ui.main = h('main.ex-main'); ui.nav = h('footer.ex-nav');
@@ -189,16 +186,14 @@
       shell.appendChild(ui.band);
       if (skill === 'listening' && !strict) { ui.bar = h('div.playerbar'); shell.appendChild(ui.bar); }
       shell.appendChild(ui.main);
-      shell.appendChild(h('div.ex-arrows', skill === 'writing' || review ? null : ui.flag, ui.prev, ui.next));
+      shell.appendChild(h('div.ex-arrows', review ? null : ui.flag, ui.prev, ui.next));
       shell.appendChild(ui.nav);
-      parsed.forEach(function (p, i) { panes.push(skill === 'writing' ? writingPane(p, i) : questionPane(p, i)); ui.main.appendChild(panes[i].el); });
+      parsed.forEach(function (p, i) { panes.push(questionPane(p, i)); ui.main.appendChild(panes[i].el); });
       buildNav();
-      if (skill !== 'writing') {
-        var roots = {};
-        panes.forEach(function (p, i) { if (p.left) roots['L' + i] = p.leftText; roots['R' + i] = p.rightText; });
-        if (review && skill === 'listening') Object.keys(roots).forEach(function (k) { if (k[0] === 'L') delete roots[k]; });
-        hl = HL.create({ layer: shell, roots: roots, list: live.marks[skill], onChange: function (l) { live.marks[skill] = l; if (review) { a.marks = live.marks; persistReview(); } else save(); }, onNotes: drawNotes });
-      }
+      var roots = {};
+      panes.forEach(function (p, i) { if (p.left) roots['L' + i] = p.leftText; roots['R' + i] = p.rightText; });
+      if (review && skill === 'listening') Object.keys(roots).forEach(function (k) { if (k[0] === 'L') delete roots[k]; });
+      hl = HL.create({ layer: shell, roots: roots, list: live.marks[skill], onChange: function (l) { live.marks[skill] = l; if (review) { a.marks = live.marks; persistReview(); } else save(); }, onNotes: drawNotes });
       showPart(cur.part, true);
       if (review) {
         if (skill === 'listening') practiceAudio();
@@ -265,20 +260,6 @@
       if (!(cur.q >= n && cur.q <= to)) setCurrent(n);
     }
 
-    /* Writing can hold only one of the two tasks; it keeps its own number. */
-    function task(i) { return skill === 'writing' && parsed[i].task || i + 1; }
-    function writingPane(p, i) {
-      var ta = h('textarea.essay', { spellcheck: 'false', autocomplete: 'off', autocorrect: 'off', autocapitalize: 'off', 'aria-label': 'Your answer to Task ' + task(i), value: answers()[i] || '' });
-      var count = h('div.words', { 'aria-live': 'off' });
-      var upd = function () { count.textContent = 'Words: ' + U.wordCount(ta.value); };
-      ta.addEventListener('input', function () { answers()[i] = ta.value; upd(); save(); mark(i); });
-      upd();
-      var prompt = h('div.passage.task', { html: P.markdown(p.prompt) }); Store.images(prompt, test);
-      var out = { left: h('div.pane.scroll', prompt), right: h('div.pane.writing', ta, count), ta: ta };
-      out.el = split(out, 'Task', 'Answer');
-      return out;
-    }
-
     function split(p, leftName, rightName) {
       var el = h('div.split'), bar = h('div.divider', { role: 'separator', tabindex: 0, 'aria-orientation': 'vertical', 'aria-label': 'Resize the two panes', title: 'Drag to resize. Double-click to centre.', 'aria-valuemin': 20, 'aria-valuemax': 80 }, h('span'));
       /* The width is remembered on this device. The line at the top of each pane stays in place while the text reflows. */
@@ -337,19 +318,18 @@
       ui.nums = {}; ui.parts = [];
       var list = h('div.np-list.scroll-x');
       parsed.forEach(function (p, i) {
-        var writing = skill === 'writing', count = h('span.np-count');
-        var head = h('button.np-head', { type: 'button', onclick: function () { if (cur.part !== i) goPart(i); } }, h('b', 'Part ' + task(i)), count);
-        var row = h('div.np-nums', writing ? null : numbers(i).map(function (q) {
+        var count = h('span.np-count');
+        var head = h('button.np-head', { type: 'button', onclick: function () { if (cur.part !== i) goPart(i); } }, h('b', 'Part ' + (i + 1)), count);
+        var row = h('div.np-nums', numbers(i).map(function (q) {
           return (ui.nums[q.n] = h('button.num', { type: 'button', onclick: function () { go(q.n); } }, h('i'), h('span', q.n)));
         }));
         var el = h('div.np', head, row); ui.parts.push({ el: el, count: count }); list.appendChild(el);
       });
       ui.nav.appendChild(list);
       ui.nav.appendChild(review ? h('a.submit.btn', { href: '#/result/' + id }, 'Results') : h('button.submit', { type: 'button', 'aria-label': 'Finish section', title: 'Finish section', onclick: confirmEnd }, U.icon('check')));
-      if (skill === 'writing') parsed.forEach(function (_, i) { mark(i); }); else qs.forEach(function (q) { mark(q.n); });
+      qs.forEach(function (q) { mark(q.n); });
     }
     function mark(n) {
-      if (skill === 'writing') { ui.parts[n].count.textContent = U.wordCount(answers()[n]) + ' words'; return; }
       var b = ui.nums[n]; if (!b) return;
       var done = !!answers()[n] && !!String(answers()[n]).trim(), flag = !!live.flags[skill][n];
       b.classList.toggle('done', done); b.classList.toggle('flagged', flag);
@@ -365,17 +345,14 @@
       cur.part = i; if (!review) { live.part = i; save(); }
       panes.forEach(function (p, j) { p.el.hidden = j !== i; ui.parts[j].el.classList.toggle('open', j === i); });
       var p = panes[i]; if (p.left && p.sl) p.left.scrollTop = p.sl; if (p.sr) p.right.scrollTop = p.sr;
-      var text;
-      if (skill === 'writing') text = 'You should spend about ' + (task(i) === 2 ? 40 : 20) + ' minutes on this task. Write at least ' + (parsed[i].minWords || (task(i) === 2 ? 250 : 150)) + ' words.';
-      else text = (skill === 'listening' ? 'Listen and answer ' : 'Read the text and answer ') + R.range(parsed[i].from, parsed[i].to).toLowerCase() + '.';
-      U.clear(ui.band); ui.band.appendChild(h('b', 'Part ' + task(i))); ui.band.appendChild(h('span', text));
-      if (skill !== 'writing' && !(cur.q >= parsed[i].from && cur.q <= parsed[i].to)) setCurrent(parsed[i].from);
-      if (skill === 'writing') arrows();
+      var text = (skill === 'listening' ? 'Listen and answer ' : 'Read the text and answer ') + R.range(parsed[i].from, parsed[i].to).toLowerCase() + '.';
+      U.clear(ui.band); ui.band.appendChild(h('b', 'Part ' + (i + 1))); ui.band.appendChild(h('span', text));
+      if (!(cur.q >= parsed[i].from && cur.q <= parsed[i].to)) setCurrent(parsed[i].from);
       if (player && player.parts && player.parts.length > 1 && !player.playing() && (review || a.mode === 'practice')) {
         var t = player.parts.indexOf(i); if (t >= 0 && player.i !== t) player.seek(player.tracks[t].start);
       }
     }
-    function goPart(i) { showPart(i); if (skill !== 'writing') setCurrent(parsed[i].from); }
+    function goPart(i) { showPart(i); setCurrent(parsed[i].from); }
     function setCurrent(n) {
       if (ui.nums[cur.q]) ui.nums[cur.q].classList.remove('current');
       cur.q = n;
@@ -386,13 +363,11 @@
       arrows();
     }
     function arrows() {
-      if (skill === 'writing') { ui.prev.disabled = cur.part === 0; ui.next.disabled = cur.part === parsed.length - 1; return; }
       ui.prev.disabled = cur.q <= 1; ui.next.disabled = lastOf(cur.q) >= qs.length;
       var on = !!live.flags[skill][cur.q]; ui.flag.setAttribute('aria-pressed', on);
     }
     function lastOf(n) { var q = qs[n - 1]; return q && q.multi ? q.multi.first + q.multi.count - 1 : n; }
     function step(d) {
-      if (skill === 'writing') { goPart(cur.part + d); return; }
       var n = d > 0 ? lastOf(cur.q) + 1 : (qs[cur.q - 1].multi ? qs[cur.q - 1].multi.first : cur.q) - 1;
       if (n < 1 || n > qs.length) return;
       var q = qs[n - 1]; go(q.multi ? q.multi.first : n);
@@ -467,14 +442,10 @@
       U.dialog({ title: 'Your time is up', body: h('p', 'Your ' + NAMES[skill] + ' answers have been saved.'), dismiss: false, buttons: [{ label: 'Continue', value: true, primary: true }] }).then(function () { if (!dead) endSection(); });
     }
     function confirmEnd() {
-      var body, end = NAMES[skill];
-      if (skill === 'writing') body = h('p', parsed.map(function (_, i) { return 'Task ' + task(i) + ': ' + U.wordCount(answers()[i]) + ' words. '; }).join(''));
-      else {
-        var blank = qs.filter(function (q) { return !String(answers()[q.n] || '').trim(); }).map(function (q) { return q.n; }), fl = Object.keys(live.flags[skill]);
-        body = [h('p', blank.length ? 'You have not answered ' + (blank.length === 1 ? 'question ' : blank.length + ' questions: ') + blank.join(', ') + '.' : 'You have answered every question.'),
-          fl.length ? h('p', 'Marked for review: ' + fl.join(', ') + '.') : null];
-      }
-      U.dialog({ title: 'Finish the ' + end + ' section?', body: [].concat(body, h('p', 'You will not be able to come back to this section.')), buttons: [{ label: 'Keep working', value: false }, { label: 'Finish section', value: true, primary: true }] })
+      var blank = qs.filter(function (q) { return !String(answers()[q.n] || '').trim(); }).map(function (q) { return q.n; }), fl = Object.keys(live.flags[skill]);
+      var body = [h('p', blank.length ? 'You have not answered ' + (blank.length === 1 ? 'question ' : blank.length + ' questions: ') + blank.join(', ') + '.' : 'You have answered every question.'),
+        fl.length ? h('p', 'Marked for review: ' + fl.join(', ') + '.') : null];
+      U.dialog({ title: 'Finish the ' + NAMES[skill] + ' section?', body: body.concat(h('p', 'You will not be able to come back to this section.')), buttons: [{ label: 'Keep working', value: false }, { label: 'Finish section', value: true, primary: true }] })
         .then(function (v) { if (v && !dead && !ending) { ending = true; endSection(); } });
     }
     function endSection() {
@@ -485,7 +456,7 @@
     function finishAll() {
       a.status = 'done'; a.finishedAt = Date.now(); a.answers = live.answers; a.flags = live.flags; a.marks = live.marks; a.spent = live.spent; delete a.live;
       a.score = {};
-      a.skills.forEach(function (s) { if (s !== 'writing') { var r = G.gradeSection(P.parseSection(test[s]), live.answers[s]); a.score[s] = { right: r.right, total: r.total, band: G.band(s, test.kind, r.right, r.total) }; } });
+      a.skills.forEach(function (s) { var r = G.gradeSection(P.parseSection(test[s]), live.answers[s]); a.score[s] = { right: r.right, total: r.total, band: G.band(s, test.kind, r.right, r.total) }; });
       ending = true;
       Store.finishAttempt(a).then(function () { dead = dead || 2; location.replace('#/result/' + id); }).catch(function (e) {
         console.error(e); ending = false; a.status = 'open';

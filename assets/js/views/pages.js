@@ -1,7 +1,7 @@
 /* Home, test page, results and history. */
 (function (global) {
   'use strict';
-  var h = U.h, NAMES = { listening: 'Listening', reading: 'Reading', writing: 'Writing' }, SKILLS = ['listening', 'reading', 'writing'];
+  var h = U.h, NAMES = { listening: 'Listening', reading: 'Reading' }, SKILLS = ['listening', 'reading'];
   var KIND = { academic: 'Academic', general: 'General Training' };
   var band = function (b) { return b == null ? '\u2013' : Number(b).toFixed(1); };
 
@@ -21,11 +21,11 @@
   /* ---------- home ---------- */
   function home(root) {
     var main = frame(root, 'home'), gone = false;
-    main.appendChild(h('div.lead', h('h1', 'Practise IELTS on computer'), h('p', 'Take Listening, Reading and Writing on the same kind of screen as in the test centre. Listening and Reading are marked as soon as you finish.')));
+    main.appendChild(h('div.lead', h('h1', 'Practise IELTS on computer'), h('p', 'Take Listening and Reading on the same kind of screen as in the test centre. Your answers are marked as soon as you finish.')));
     var body = h('div', h('p.muted', 'Loading tests\u2026')); main.appendChild(body);
     Promise.all([Store.list(), Store.attempts().catch(function () { return []; }), Store.persistent()]).then(function (r) {
       if (gone) return;
-      var tests = r[0].filter(function (t) { return t.listening || t.reading || t.writing; }), done = r[1].filter(function (a) { return a.status === 'done'; }), openA = r[1].filter(function (a) { return a.status === 'open'; });
+      var tests = r[0].filter(function (t) { return t.listening || t.reading; }), done = r[1].filter(function (a) { return a.status === 'done'; }), openA = r[1].filter(function (a) { return a.status === 'open'; });
       U.clear(body);
       if (!r[2]) body.appendChild(h('p.banner', 'Your browser is not storing data (private window?). Your answers will be lost when you close this tab.'));
       openA.slice(0, 3).forEach(function (a) {
@@ -55,7 +55,7 @@
         return h('a.test', { href: '#/test/' + encodeURIComponent(t.id) },
           h('div.test-name', h('h2', t.title), h('p', t.desc || KIND[t.kind] || 'Academic', t.local && !t.waiting && (!t.published || t.changed) ? h('span.tag', t.changed ? 'Draft on this device' : 'Only on this device') : null)),
           h('dl', SKILLS.map(function (s) {
-            return t[s] ? h('div', h('dt', NAMES[s]), h('dd', best[s] != null ? h('b', 'Band ' + band(best[s])) : (s === 'writing' ? t[s] + (t[s] > 1 ? ' tasks' : ' task') : t[s] + ' questions'))) : h('div.none', h('dt', NAMES[s]), h('dd', '\u2013'));
+            return t[s] ? h('div', h('dt', NAMES[s]), h('dd', best[s] != null ? h('b', 'Band ' + band(best[s])) : t[s] + ' questions')) : h('div.none', h('dt', NAMES[s]), h('dd', '\u2013'));
           })), h('span.go', U.icon('right')));
       };
       draw();
@@ -83,13 +83,13 @@
         var i = h('input', { type: 'radio', name: 'mode', value: v, onchange: function () { mode = v; } }); i.checked = v === mode;
         return h('label.modecard', i, h('div', h('b', title), h('p', text)));
       };
-      var time = { listening: 'About 30 minutes', reading: (t.reading && t.reading.minutes || 60) + ' minutes', writing: Store.writingMinutes(t) + ' minutes' };
+      var time = { listening: 'About 30 minutes', reading: (t.reading && t.reading.minutes || 60) + ' minutes' };
       U.clear(main);
       main.appendChild(h('a.back', { href: '#/' }, 'All tests'));
       main.appendChild(h('div.testpage', h('div', h('h1', t.title || 'Untitled test'), h('p.muted', KIND[t.kind] || 'Academic', t.desc ? '. ' + t.desc : ''),
         h('fieldset', h('legend', 'Sections'), has.map(function (k) {
           var i = h('input', { type: 'checkbox', onchange: function () { on[k] = i.checked; } }); i.checked = true;
-          return h('label.sectionrow', i, h('b', NAMES[k]), h('span', k === 'writing' ? s[k] + (s[k] > 1 ? ' tasks' : ' task') : s[k] + ' questions'), h('span', time[k]), k === 'listening' && !audio ? h('span.tag', 'No recording') : h('span'));
+          return h('label.sectionrow', i, h('b', NAMES[k]), h('span', s[k] + ' questions'), h('span', time[k]), k === 'listening' && !audio ? h('span.tag', 'No recording') : h('span'));
         })),
         h('fieldset', h('legend', 'Mode'), h('div.modes', card('exam', 'Exam conditions', 'Real time limits. The recording plays once and cannot be paused.'), card('practice', 'Practice', 'No time limit. You can pause, replay and slow down the recording.'))),
         h('label.field', h('span', 'Your name (shown at the top of the screen)'), name), go)));
@@ -98,7 +98,6 @@
   }
 
   /* ---------- results ---------- */
-  var CRITERIA = [['Task achievement', 'Task response'], ['Coherence and cohesion'], ['Lexical resource'], ['Grammatical range and accuracy']];
   function result(root, id) {
     var main = frame(root, 'history'), gone = false; main.appendChild(h('p.muted', 'Loading\u2026'));
     Store.getAttempt(id).then(function (a) {
@@ -106,23 +105,14 @@
       if (!a) { U.clear(main).appendChild(h('div.empty', h('h1', 'Result not found'), h('p', 'Results are kept only in the browser that was used for the test.'), h('a.btn.primary', { href: '#/' }, 'All tests'))); return; }
       if (a.status !== 'done') { location.replace('#/exam/' + id); return; }
       var t = a.test, summary = h('div.bands');
-      var marks = a.marking || (a.marking = {});
-      var drawBands = function () {
-        U.clear(summary);
-        var bands = a.skills.map(function (s) { return s === 'writing' ? G.writingBand(t.writing.parts.map(function (_, i) { return marks[i]; })) : a.score[s].band; });
-        var full = bands.filter(function (b) { return b != null; });
-        if (a.skills.length > 1) summary.appendChild(h('div.band.main', h('span', full.length < a.skills.length ? 'Average so far' : 'Average band'), h('b', band(G.overall(bands))), h('small', full.length < a.skills.length ? 'without Writing' : 'Speaking not included')));
-        a.skills.forEach(function (s, i) {
-          summary.appendChild(h('div.band', h('span', NAMES[s]), h('b', band(bands[i])), h('small', s === 'writing' ? (bands[i] == null ? 'not marked yet' : 'estimate') : a.score[s].right + ' of ' + a.score[s].total + ' correct')));
-        });
-      };
-      drawBands();
+      if (a.skills.length > 1) summary.appendChild(h('div.band.main', h('span', 'Average band'), h('b', band(G.overall(a.skills.map(function (s) { return a.score[s].band; })))), h('small', 'Listening and Reading')));
+      a.skills.forEach(function (s) { summary.appendChild(h('div.band', h('span', NAMES[s]), h('b', band(a.score[s].band)), h('small', a.score[s].right + ' of ' + a.score[s].total + ' correct'))); });
       U.clear(main);
       main.appendChild(h('a.back', { href: '#/history' }, 'My results'));
       main.appendChild(h('div.result-head', h('div', h('h1', a.title), h('p.muted', U.date(a.finishedAt) + (a.mode === 'practice' ? ', practice mode' : ', exam conditions'))), h('a.btn', { href: '#/test/' + encodeURIComponent(a.testId) }, 'Take it again')));
       main.appendChild(summary);
-      if (a.skills.some(function (s) { return s !== 'writing' && a.score[s].total !== 40; })) main.appendChild(h('p.muted.small', 'This test does not have 40 questions in every section, so its band scores are only estimates.'));
-      a.skills.forEach(function (s) { main.appendChild(s === 'writing' ? writingResult(a, t, marks, drawBands) : marked(a, t, s)); });
+      if (a.skills.some(function (s) { return a.score[s].total !== 40; })) main.appendChild(h('p.muted.small', 'This test does not have 40 questions in every section, so its band scores are only estimates.'));
+      a.skills.forEach(function (s) { main.appendChild(marked(a, t, s)); });
     }).catch(function (e) { console.error(e); if (!gone) failed(main, 'This result could not be opened.'); });
     return function () { gone = true; };
   }
@@ -140,30 +130,6 @@
         return h('a.sheet-row', { class: r.ok ? 'ok' : 'bad', href: '#/review/' + a.id + '/' + s + '/' + r.n, 'aria-label': 'Question ' + r.n + (r.ok ? ', correct' : ', incorrect') + '. Open the explanation' }, h('b', r.n), h('span.given', r.given || h('i', 'No answer')), h('span.right', r.ok ? U.icon('check') : (r.multi ? r.answers.join(', ') : r.answers.join(' / '))));
       })));
   }
-  function writingResult(a, t, marks, redraw) {
-    var persist = function () { Store.putAttempt(a).catch(function () { U.toast('Your marks could not be saved.', 'bad'); }); };
-    return h('section.res', h('div.res-head', h('h2', 'Writing')),
-      h('p.muted', 'Mark your answer with AI below, or give each criterion a band yourself. You or your teacher can change any band.'),
-      t.writing.parts.map(function (p, i) {
-        var text = a.answers.writing && a.answers.writing[i] || '', n = U.wordCount(text), task = p.task || i + 1, min = p.minWords || (task === 2 ? 250 : 150);
-        var prompt = h('div.rich', { html: P.markdown(p.prompt) }); Store.images(prompt, t);
-        marks[i] = marks[i] || [null, null, null, null];
-        var selects = [], mk = Marking.box({ attempt: a, test: t, index: i, prompt: p.prompt, task: task, minWords: min, text: text, save: persist,
-          apply: function (bands) { bands.forEach(function (b, k) { marks[i][k] = b; selects[k].value = b; }); persist(); redraw(); } });
-        return h('article.essaybox', h('h3', 'Task ' + task), h('details', h('summary', 'Question'), prompt),
-          h('p', h('b', n + ' words'), n < min ? h('span.warnword', ' ' + (min - n) + ' below the minimum of ' + min) : null),
-          mk.essay,
-          text ? h('button.btn.small', { type: 'button', onclick: function () { U.copy(text).then(function () { U.toast('Copied'); }, function () { U.toast('Copying is blocked in this browser.', 'bad'); }); } }, 'Copy my text') : null,
-          p.model ? h('details', h('summary', 'Sample answer'), h('div.rich', { html: P.markdown(p.model) })) : null,
-          mk.panel,
-          h('div.criteria', CRITERIA.map(function (c, k) {
-            var sel = h('select', { onchange: function () { marks[i][k] = sel.value === '' ? null : +sel.value; persist(); redraw(); } }, h('option', { value: '' }, '\u2013'));
-            for (var b = 9; b >= 0; b--) sel.appendChild(h('option', { value: b }, b));
-            sel.value = marks[i][k] == null ? '' : marks[i][k]; selects[k] = sel;
-            return h('label', h('span', c[Math.min(task - 1, c.length - 1)]), sel);
-          })));
-      }));
-  }
 
   /* ---------- history ---------- */
   function history(root) {
@@ -176,8 +142,7 @@
         var open = a.status === 'open';
         var row = h('div.hist-row', h('a', { href: (open ? '#/exam/' : '#/result/') + a.id }, h('b', a.title), h('span', U.date(a.finishedAt || a.startedAt) + (a.mode === 'practice' ? ', practice' : ''))),
           h('span.hist-score', open ? 'Not finished' : a.skills.map(function (s) {
-            var b = s === 'writing' ? G.writingBand(a.test.writing.parts.map(function (_, i) { return (a.marking || {})[i]; })) : a.score[s].band;
-            return h('span', NAMES[s] + ' ', h('b', band(b)));
+            return h('span', NAMES[s] + ' ', h('b', band(a.score[s].band)));
           })),
           h('button.tool', { type: 'button', 'aria-label': 'Delete result', onclick: function () {
             U.dialog({ title: 'Delete this result?', body: h('p', a.title + ', ' + U.date(a.finishedAt || a.startedAt)), buttons: [{ label: 'Cancel', value: false }, { label: 'Delete', value: true, danger: true }] }).then(function (v) { if (v) Store.deleteAttempt(a.id).then(function () { row.remove(); }); });

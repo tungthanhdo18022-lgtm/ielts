@@ -1,6 +1,6 @@
 title: Practice Test 1
 kind: academic
-description: Full sample test: Listening with audio, Academic Reading and Writing.
+description: Full sample test: Listening with audio and Academic Reading.
 
 === LISTENING 1 ===
 @gap
@@ -824,49 +824,3 @@ The writer believes that modern entertainment does not satisfy us but only takes
 >> **Từ khóa:**
 >> - cannot be created by = cannot make … by
 >> **Vì sao:** Sau "by" là cách làm. Trong bài là "by planning them", nên điền **planning**, chữ **B**.
-
-=== WRITING 1 ===
-You should spend about 20 minutes on this task.
-
-**The chart below shows the percentage of adults in one country who used four different sources of news every day in 2005, 2015 and 2025.**
-
-**Summarise the information by selecting and reporting the main features, and make comparisons where relevant.**
-
-Write at least 150 words.
-
-![Bar chart. Television: 72, 61 and 45 percent in 2005, 2015 and 2025. Newspapers: 54, 31 and 12. Radio: 38, 33 and 27. Websites and apps: 11, 42 and 76.](chart.svg){720}
-
-=== MODEL 1 ===
-The bar chart compares how many adults in one country followed the news every day through television, newspapers, radio, and websites and apps in 2005, 2015 and 2025.
-
-Overall, the three traditional sources all became less popular over the period, while the use of websites and apps rose dramatically. As a result, online news moved from being the least common source to the most common one.
-
-In 2005, television was the leading source of news, with 72% of adults using it daily, followed by newspapers at 54% and radio at 38%. Only 11% went online for news at that time.
-
-By 2015, the figure for websites and apps had almost quadrupled to 42%, overtaking both radio (33%) and newspapers (31%). Television had lost ground but still led with 61%.
-
-In the final year, websites and apps reached 76%, well ahead of television, which had fallen to 45%. The steepest decline was in newspapers, which were read by just 12% of adults. Radio was the most stable of the four, dropping by only 11 percentage points over the twenty years.
-
-=== WRITING 2 ===
-You should spend about 40 minutes on this task.
-
-Write about the following topic:
-
-**Some people think that children should learn how to manage money at school. Others believe that this is the responsibility of parents.**
-
-**Discuss both these views and give your own opinion.**
-
-Give reasons for your answer and include any relevant examples from your own knowledge or experience.
-
-Write at least 250 words.
-
-=== MODEL 2 ===
-Young people today have to make financial decisions earlier than previous generations did, and there is some debate about who should prepare them for this. While parents have an important part to play, I believe that schools should take the main responsibility.
-
-There are good reasons why many people see money as a family matter. Children learn a great deal by watching the adults around them, and a parent who saves for a holiday or compares prices in a supermarket is giving a practical lesson that no textbook can match. Parents can also decide when their child is ready for pocket money or a bank account. In addition, families have different values and incomes, and some would feel uncomfortable if a teacher told their children how to spend.
-
-On the other hand, leaving the subject entirely to parents is unfair to a large number of children. Not every adult understands interest rates or pensions, and those who are in debt themselves may be unable to give good advice, or too embarrassed to do so. Schools, by contrast, reach everyone. A few lessons on budgeting and borrowing could easily be included in mathematics, where they would also show students that the subject is useful in real life. A teenager who has calculated the true cost of a loan in class is less likely to sign an unwise contract at the age of eighteen.
-
-In my view, the two approaches support each other, but they are not equally reliable. Good habits may begin at home, yet only schools can guarantee that every child has the same basic knowledge. For this reason, I think that managing money should be a compulsory part of the curriculum, and that parents should be encouraged to give their children opportunities to practise what they have learned.
-
-In conclusion, although parents can set a valuable example, teaching children about money is too important to depend on the family they happen to be born into.

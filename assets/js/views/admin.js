@@ -1,7 +1,7 @@
 /* Admin: danh sách đề, trình soạn đề (kèm audio và ảnh) và nút đăng lên GitHub. Phần này dành cho chủ web nên viết bằng tiếng Việt. */
 (function (global) {
   'use strict';
-  var h = U.h, SKILLS = ['listening', 'reading', 'writing'], NAMES = { listening: 'Listening', reading: 'Reading', writing: 'Writing' };
+  var h = U.h, SKILLS = ['listening', 'reading'], NAMES = { listening: 'Listening', reading: 'Reading' };
 
   /* ---------- shape of a test ---------- */
   function str(x) { return typeof x === 'string' ? x : ''; }
@@ -13,8 +13,6 @@
     o.listening = { audio: str((t.listening || {}).audio) || null, split: !!(t.listening || {}).split, parts: parts(t.listening, 4, function (p) { return { audio: str(p.audio) || null, content: str(p.content), transcript: str(p.transcript) }; }) };
     if (o.listening.parts.some(function (p) { return p.audio; })) o.listening.split = true;
     o.reading = { minutes: +(t.reading || {}).minutes || 60, parts: parts(t.reading, 3, function (p) { return { passage: str(p.passage), content: str(p.content) }; }) };
-    o.writing = { minutes: +(t.writing || {}).minutes || 60, parts: parts(t.writing, 2, function (p) { return { prompt: str(p.prompt), model: str(p.model), minWords: +p.minWords || 0 }; }) };
-    o.writing.parts.forEach(function (p, i) { if (!p.minWords) p.minWords = i ? 250 : 150; });
     return o;
   }
   function problems(t) {
@@ -28,7 +26,7 @@
     return out;
   }
   function pruneMedia(t) {
-    var text = JSON.stringify([t.listening, t.reading, t.writing]);
+    var text = JSON.stringify([t.listening, t.reading]);
     Object.keys(t.media).forEach(function (k) { if (text.indexOf(k) < 0) delete t.media[k]; });
     return t;
   }
@@ -107,7 +105,7 @@
   function importOne(item, fileName, stamp) {
     return Promise.resolve().then(function () {
       var raw = item.test, files = item.files || {};
-      if (!raw || typeof raw !== 'object' || (!raw.listening && !raw.reading && !raw.writing)) throw new Error('format');
+      if (!raw || typeof raw !== 'object' || (!raw.listening && !raw.reading)) throw new Error('format');
       var t = normalize(raw); t.id = U.uid('t'); t.createdAt = t.updatedAt = stamp; delete t.publishedAt;
       if (!t.title) t.title = fileName.replace(/\.\w+$/, '');
       var names = Object.keys(t.media);
@@ -152,7 +150,7 @@
         body.appendChild(h('div.hist', l.map(function (t) {
           var state = t.waiting ? 'Đã đăng, chờ GitHub cập nhật' : t.published ? (t.changed ? 'Đã sửa, chưa đăng lại' : 'Đã đăng') : 'Nháp trên máy này';
           var act = function (label, fn, cls) { var b = h('button.btn.small', { type: 'button', class: cls || '', onclick: function () { b.disabled = true; Promise.resolve(fn()).catch(function (e) { console.error(e); U.toast(e.message || 'Có lỗi xảy ra.', 'bad'); }).then(function () { b.disabled = false; }); } }, label); return b; };
-          return h('div.hist-row', h('a', { href: '#/admin/edit/' + encodeURIComponent(t.id) }, h('b', t.title), h('span', state + '. Listening ' + t.listening + ', Reading ' + t.reading + ', Writing ' + t.writing)),
+          return h('div.hist-row', h('a', { href: '#/admin/edit/' + encodeURIComponent(t.id) }, h('b', t.title), h('span', state + '. Listening ' + t.listening + ', Reading ' + t.reading)),
             h('div.actions', h('a.btn.small', { href: '#/admin/edit/' + encodeURIComponent(t.id) }, 'Sửa'),
               t.local && (!t.published || t.changed) && !t.waiting ? act('Đăng', function () { return Store.getTest(t.id).then(normalize).then(publish).then(function (r) { drawGH(); if (r) { return Store.loadManifest(true).catch(function () {}).then(draw); } }); }, 'primary') : null,
               act('Xuất file', function () { return exportTest(t.id); }), act('Xóa', function () { return remove(t); })));
@@ -213,7 +211,7 @@
       'If an answer key is included, use it. If an answer is missing, solve the question yourself and add " (check)" to its ">>" explanation line.', '',
       'FILE LAYOUT', 'title: …', 'kind: academic   (or: general)', '', '=== LISTENING 1 ===', '(question groups of Part 1; then LISTENING 2, 3, 4)', '=== TRANSCRIPT 1 ===', '(transcript of Part 1, one line per speaker: "Name: text"; leave the section out if there is none)',
       '=== PASSAGE 1 ===', '# Title of the passage', '(paragraphs separated by blank lines; if paragraphs are lettered, start each one with [A], [B] …)', '=== QUESTIONS 1 ===', '(question groups of Passage 1; then PASSAGE 2 / QUESTIONS 2 …)',
-      '=== WRITING 1 ===', '(task 1, then WRITING 2)', '=== MODEL 1 ===', '(sample answer, if there is one)', '',
+      'Only Listening and Reading are used: leave out any Writing or Speaking tasks.', '',
       'QUESTION GROUPS', 'Questions are numbered automatically in order, so never write question numbers. A group is "@type", the instructions, a line "---", then the questions. Do not write "Questions 1-5".', '',
       TEMPLATES.map(function (t) { return t[1]; }).join('\n'), '',
       'RULES', '- @gap: put the answer in [[ ]] where the gap is; separate accepted answers with " / ".', '- @mcq and @multi: put * before each right choice.', '- @multi: a question with two right choices counts as two question numbers.',
@@ -255,12 +253,12 @@
     }
     function parts() { return t[state.skill].parts; }
     function fields() {
-      return state.skill === 'listening' ? [['content', 'Câu hỏi'], ['transcript', 'Transcript']] : state.skill === 'reading' ? [['passage', 'Bài đọc'], ['content', 'Câu hỏi']] : [['prompt', 'Đề bài'], ['model', 'Bài mẫu']];
+      return state.skill === 'listening' ? [['content', 'Câu hỏi'], ['transcript', 'Transcript']] : [['passage', 'Bài đọc'], ['content', 'Câu hỏi']];
     }
     function drawTabs() {
       var s = Store.summary(t); U.clear(ui.tabs);
       SKILLS.forEach(function (k) {
-        ui.tabs.appendChild(h('button', { type: 'button', role: 'tab', 'aria-selected': state.skill === k, onclick: function () { if (state.skill === k) return; state.skill = k; state.part = 0; state.sub = 0; drawEditor(); } }, NAMES[k], h('small', k === 'writing' ? s[k] + ' task' : s[k] + ' câu')));
+        ui.tabs.appendChild(h('button', { type: 'button', role: 'tab', 'aria-selected': state.skill === k, onclick: function () { if (state.skill === k) return; state.skill = k; state.part = 0; state.sub = 0; drawEditor(); } }, NAMES[k], h('small', s[k] + ' câu')));
       });
     }
     function drawEditor() {
@@ -269,9 +267,9 @@
       U.clear(ui.edit);
       if (state.skill === 'listening') ui.edit.appendChild(audioBox());
       else ui.edit.appendChild(h('label.inline', 'Thời gian làm bài (phút)', (function () { var i = h('input.mini', { type: 'number', min: 1, max: 240, value: t[state.skill].minutes, onchange: function () { t[state.skill].minutes = Math.max(1, Math.min(240, Math.round(+i.value) || 60)); i.value = t[state.skill].minutes; changed(); } }); return i; })()));
-      var word = state.skill === 'writing' ? 'Task ' : state.skill === 'reading' ? 'Passage ' : 'Part ';
+      var word = state.skill === 'reading' ? 'Passage ' : 'Part ';
       ui.edit.appendChild(h('div.pills', parts().map(function (_, i) { return h('button', { type: 'button', 'aria-pressed': i === state.part, onclick: function () { state.part = i; drawEditor(); } }, word + (i + 1)); }),
-        parts().length < 8 ? h('button', { type: 'button', 'aria-label': 'Thêm ' + word, title: 'Thêm ' + word, onclick: function () { parts().push(state.skill === 'listening' ? { audio: null, content: '', transcript: '' } : state.skill === 'reading' ? { passage: '', content: '' } : { prompt: '', model: '', minWords: 250 }); state.part = parts().length - 1; changed(); drawEditor(); } }, U.icon('plus')) : null));
+        parts().length < 8 ? h('button', { type: 'button', 'aria-label': 'Thêm ' + word, title: 'Thêm ' + word, onclick: function () { parts().push(state.skill === 'listening' ? { audio: null, content: '', transcript: '' } : { passage: '', content: '' }); state.part = parts().length - 1; changed(); drawEditor(); } }, U.icon('plus')) : null));
       ui.edit.appendChild(h('div.subtabs', fs.map(function (x, i) { return h('button', { type: 'button', 'aria-pressed': i === state.sub, onclick: function () { state.sub = i; drawEditor(); } }, x[1]); })));
       ui.ta = h('textarea.code', { spellcheck: 'false', value: p[f[0]], 'aria-label': f[1], placeholder: questionsTab ? 'Bấm "Thêm dạng câu hỏi" để chèn mẫu, rồi sửa lại theo đề của bạn.' : f[0] === 'passage' ? '# Tiêu đề bài đọc\n\nDán bài đọc vào đây. Các đoạn cách nhau một dòng trống.' : f[0] === 'transcript' ? 'Woman: Hello…\nMan: Good morning…' : 'Dán nội dung vào đây.' });
       ui.ta.addEventListener('input', function () { p[f[0]] = ui.ta.value; changed(); preview(); });
@@ -283,7 +281,7 @@
         var add = h('select', { 'aria-label': 'Thêm dạng câu hỏi', onchange: function () { var x = TEMPLATES[+add.value]; add.value = ''; if (x) insert(x[1], true); } }, h('option', { value: '' }, '+ Thêm dạng câu hỏi'), TEMPLATES.map(function (x, i) { return h('option', { value: i }, x[0]); }));
         bar.appendChild(add);
       }
-      if (f[0] !== 'transcript' && f[0] !== 'model') {
+      if (f[0] !== 'transcript') {
         var img = h('input.visually-hidden', { type: 'file', accept: 'image/*', onchange: function () { var x = img.files[0]; img.value = ''; if (x) addImage(x); } });
         bar.appendChild(h('label.btn.small', img, 'Chèn ảnh'));
       }
@@ -394,10 +392,6 @@
       var keep = ui.view.querySelector('.scroll'), top = keep ? keep.scrollTop : 0, p = parts()[state.part];
       U.clear(ui.view);
       var paper = h('div.exam.sample', { 'data-size': 1, 'data-contrast': 'light' }), sc = h('div.scroll', paper);
-      if (state.skill === 'writing') {
-        paper.appendChild(h('div.rich.passage.task', { html: P.markdown(p[fields()[state.sub][0]]) })); Store.images(paper, t);
-        ui.view.appendChild(h('div.vhead', h('b', 'Xem trước'))); ui.view.appendChild(sc); sc.scrollTop = top; return;
-      }
       var all = P.parseSection(t[state.skill]), me = all[state.part], total = all.reduce(function (a, x) { return a + x.count; }, 0);
       var tick = h('input', { type: 'checkbox', onchange: function () { state.key = tick.checked; drawPreview(); } }); tick.checked = state.key;
       ui.view.appendChild(h('div.vhead', h('b', 'Xem trước'), h('span.muted.small', me.count ? 'Câu ' + me.from + '\u2013' + me.to + ', cả bài ' + total + ' câu' : 'Chưa có câu hỏi'), h('label.inline', tick, 'Hiện đáp án')));

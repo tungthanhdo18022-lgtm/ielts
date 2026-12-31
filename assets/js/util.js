@@ -73,10 +73,6 @@
     return d;
   }
 
-  function wordCount(s) {
-    var m = String(s || '').match(/[^\s]+/g);
-    return m ? m.filter(function (w) { return /[\p{L}\p{N}]/u.test(w); }).length : 0;
-  }
 
   function date(ts) {
     try { return new Date(ts).toLocaleString('en-GB', { day: 'numeric', month: 'short', year: 'numeric', hour: '2-digit', minute: '2-digit' }); }
@@ -177,6 +173,6 @@
     return s;
   }
 
-  global.U = { h: h, clear: clear, esc: esc, uid: uid, slug: slug, clock: clock, bytes: bytes, debounce: debounce, wordCount: wordCount,
+  global.U = { h: h, clear: clear, esc: esc, uid: uid, slug: slug, clock: clock, bytes: bytes, debounce: debounce,
     date: date, toast: toast, dialog: dialog, copy: copy, download: download, icon: icon, glide: glide };
 })(window);

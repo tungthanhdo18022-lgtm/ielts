@@ -56,7 +56,7 @@
   function summary(t) {
     var count = function (s) { return s && s.parts && s.parts.length ? global.P.parseSection(s).reduce(function (a, p) { return a + p.count; }, 0) : 0; };
     return { id: t.id, title: t.title || 'Untitled test', kind: t.kind || 'academic', desc: t.desc || '', updatedAt: t.updatedAt || 0, createdAt: t.createdAt || t.updatedAt || 0,
-      listening: count(t.listening), reading: count(t.reading), writing: ((t.writing || {}).parts || []).filter(function (p) { return (p.prompt || '').trim(); }).length };
+      listening: count(t.listening), reading: count(t.reading) };
   }
   /* Published and local tests in one list; for the same id the newer copy wins. */
   function list() {
@@ -180,17 +180,13 @@
   function clean(test) {
     var t = JSON.parse(JSON.stringify(test));
     ['listening', 'reading'].forEach(function (s) { if (t[s] && t[s].parts) t[s].parts = t[s].parts.filter(function (p) { return global.P.parsePart(p.content, 1).count; }); });
-    if (t.writing && t.writing.parts) {
-      t.writing.minutes = writingMinutes(t);
-      t.writing.parts.forEach(function (p, i) { p.task = p.task || i + 1; });
-      t.writing.parts = t.writing.parts.filter(function (p) { return (p.prompt || '').trim(); });
-    }
     return t;
   }
-  /* A test with only one of the two tasks gets the time recommended for that task. */
-  function writingMinutes(t) {
-    var w = t.writing || {}, m = +w.minutes || 60, on = (w.parts || []).map(function (p, i) { return (p.prompt || '').trim() ? p.task || i + 1 : 0; }).filter(Boolean);
-    return m === 60 && on.length === 1 ? (on[0] === 1 ? 20 : 40) : m;
+  /* Older attempts can hold a Writing section, which the site no longer has: that part is left out, and an attempt with nothing else is not shown. */
+  function known(a) {
+    if (!a) return null;
+    a.skills = a.skills.filter(function (s) { return s === 'listening' || s === 'reading'; });
+    return a.skills.length ? a : null;
   }
   function createAttempt(test, skills, mode) {
     test = clean(test);
@@ -198,7 +194,7 @@
     return put('attempts', a).then(function () { return a; });
   }
   function getAttempt(id) {
-    return get('attempts', id).then(function (a) { if (a && a.status === 'open') a.live = lsGet(LIVE + id) || a.live || null; return a || null; });
+    return get('attempts', id).then(function (a) { a = known(a); if (a && a.status === 'open') a.live = lsGet(LIVE + id) || a.live || null; return a; });
   }
   function saveLive(id, live) { return lsSet(LIVE + id, live); }
   function finishAttempt(a) {
@@ -206,10 +202,12 @@
   }
   function deleteAttempt(id) { lsDel(LIVE + id); return del('attempts', id); }
   function attempts() {
-    return all('attempts').then(function (l) { return l.sort(function (a, b) { return (b.finishedAt || b.startedAt) - (a.finishedAt || a.startedAt); }); });
+    return all('attempts').then(function (l) { return l.filter(known).sort(function (a, b) { return (b.finishedAt || b.startedAt) - (a.finishedAt || a.startedAt); }); });
   }
 
-  global.Store = { writingMinutes: writingMinutes,
+  lsDel('ielts.claude'); /* a key saved for the former AI marking must not stay behind */
+
+  global.Store = {
     list: list, getTest: getTest, saveTest: saveTest, deleteTest: deleteTest, localTests: function () { return all('tests'); }, localTest: function (id) { return get('tests', id); },
     loadManifest: loadManifest, summary: summary,
     putMedia: putMedia, localMedia: localMedia, delMedia: delMedia, mediaBlob: mediaBlob, images: images,
