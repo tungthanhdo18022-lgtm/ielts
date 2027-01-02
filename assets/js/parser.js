@@ -152,8 +152,8 @@
         return { answers: [key] };
       };
 
+      if (g.type === 'gap' || g.type === 'bank') out.flow = /\bflow\b/.test(g.args);
       if (g.type === 'gap') {
-        out.flow = /\bflow\b/.test(g.args);
         out.html = gaps(body.join('\n'), function (a) { if (!a) bad('Có ô trống [[ ]] chưa điền đáp án.'); return { answers: splitAnswers(a) }; });
       } else if (g.type === 'bank') {
         var sep = body.findIndex(function (l) { return /^\s*={3,}\s*$/.test(l); });
