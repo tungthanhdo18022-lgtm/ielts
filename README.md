@@ -13,7 +13,7 @@ Tài khoản GitHub miễn phí chỉ bật được Pages cho repo công khai (
 ## Đang có gì
 
 - Mục **Practice**: các bài Reading lẻ, mỗi bài 20 phút, tìm theo tên, dạng câu hỏi và tiến độ (177 bài).
-- Reading Vol 10 (10 đề), Vol 9 (7 đề), Vol 8 (12 đề), Vol 7 (16 đề), Vol 6 (6 đề), Vol 4 (10 đề), Vol 3 (10 đề), Vol 2 (10 đề), Vol 1 (9 đề), Listening Vol 8 (8 đề, có audio), Vol 7 (11 đề, có audio), Vol 6 (6 đề, có audio), Vol 4 (10 đề, có audio), Vol 3 (10 đề, có audio), Vol 2 (9 đề, có audio) và Vol 1 (10 đề, có audio). Sau khi nộp có giải thích tiếng Việt cho từng câu và nút chỉ đúng chỗ chứa đáp án trong bài đọc hoặc lời thoại.
+- Reading Vol 10 (10 đề), Vol 9 (7 đề), Vol 8 (12 đề), Vol 7 (16 đề), Vol 6 (6 đề), Vol 5 (10 đề), Vol 4 (10 đề), Vol 3 (10 đề), Vol 2 (10 đề), Vol 1 (9 đề), Listening Vol 8 (8 đề, có audio), Vol 7 (11 đề, có audio), Vol 6 (6 đề, có audio), Vol 5 (10 đề, có audio), Vol 4 (10 đề, có audio), Vol 3 (10 đề, có audio), Vol 2 (9 đề, có audio) và Vol 1 (10 đề, có audio). Sau khi nộp có giải thích tiếng Việt cho từng câu và nút chỉ đúng chỗ chứa đáp án trong bài đọc hoặc lời thoại.
 
 ## Thêm đề và audio
 
